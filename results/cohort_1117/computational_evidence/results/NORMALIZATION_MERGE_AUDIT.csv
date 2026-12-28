@@ -1,0 +1,181 @@
+normalization,task,variant_key,n_distinct_frozen_keys,frozen_keys_merged,n_items
+N1_conservative_lexical,concepts,filteredbackprojection|reconstruction,2,filtered backprojection reconstruction (130) || filtered back projection reconstruction (76),206
+N1_conservative_lexical,concepts,ct|modality,2,ct modality (185) || c t modality (1),186
+N1_conservative_lexical,concepts,gammarays|physics,2,gamma rays physics (99) || rays physics (5),104
+N1_conservative_lexical,concepts,backprojection|reconstruction,2,backprojection reconstruction (56) || back projection reconstruction (41),97
+N1_conservative_lexical,concepts,eulerformula|mathematics,2,euler s formula mathematics (83) || euler formula mathematics (4),87
+N1_conservative_lexical,concepts,halflife|physics,2,half life physics (81) || halflife physics (2),83
+N1_conservative_lexical,concepts,t1relaxation|physics,2,t1 relaxation physics (69) || t relaxation physics (4),73
+N1_conservative_lexical,concepts,90degreepulse|physics,2,90 pulse physics (50) || 90 degree pulse physics (15),65
+N1_conservative_lexical,concepts,dephasing|physics,2,dephasing physics (55) || de phasing physics (1),56
+N1_conservative_lexical,concepts,180degreepulse|physics,2,180 pulse physics (33) || 180 degree pulse physics (14),47
+N1_conservative_lexical,concepts,maxwellequations|physics,2,maxwell s equations physics (38) || maxwell equations physics (4),42
+N1_conservative_lexical,concepts,lowpassfilter|signalprocessing,2,low pass filter signal processing (39) || lowpass filter signal processing (2),41
+N1_conservative_lexical,concepts,2dfouriertransform|mathematics,2,2d fourier transform mathematics (36) || 2 d fourier transform mathematics (2),38
+N1_conservative_lexical,concepts,photonenergy|physics,2,photon energy physics (35) || photonenergy physics (1),36
+N1_conservative_lexical,concepts,bandlimitedsignal|signalprocessing,2,band limited signal signal processing (24) || bandlimited signal signal processing (6),30
+N1_conservative_lexical,concepts,alphadecay|physics,2,alpha decay physics (28) || decay physics (2),30
+N1_conservative_lexical,concepts,te|physics,2,te physics (27) || t e physics (3),30
+N1_conservative_lexical,concepts,filteredbackprojection|algorithm,2,filtered backprojection algorithm (19) || filtered back projection algorithm (10),29
+N1_conservative_lexical,concepts,tr|physics,2,tr physics (26) || t r physics (3),29
+N1_conservative_lexical,concepts,photodetector|instrumentation,2,photodetector instrumentation (22) || photo detector instrumentation (5),27
+N1_conservative_lexical,concepts,b0|physics,2,b0 physics (22) || b physics (4),26
+N1_conservative_lexical,concepts,highpassfilter|signalprocessing,2,high pass filter signal processing (23) || highpass filter signal processing (2),25
+N1_conservative_lexical,concepts,graymatter|anatomy,2,gray matter anatomy (15) || grey matter anatomy (9),24
+N1_conservative_lexical,concepts,fopen|software,2,fopen software (21) || f open software (2),23
+N1_conservative_lexical,concepts,betadecay|physics,2,beta decay physics (21) || decay physics (2),23
+N1_conservative_lexical,concepts,wavefront|physics,2,wavefront physics (18) || wave front physics (5),23
+N1_conservative_lexical,concepts,gammaphoton|physics,2,gamma photon physics (21) || photon physics (1),22
+N1_conservative_lexical,concepts,radiofrequencypulse|physics,2,radiofrequency pulse physics (11) || radio frequency pulse physics (11),22
+N1_conservative_lexical,concepts,theta|mathematics,2,theta mathematics (17) || mathematics (4),21
+N1_conservative_lexical,concepts,nonlinearsystem|mathematics,2,nonlinear system mathematics (11) || non linear system mathematics (9),20
+N1_conservative_lexical,concepts,unfilteredbackprojection|reconstruction,2,unfiltered backprojection reconstruction (12) || unfiltered back projection reconstruction (8),20
+N1_conservative_lexical,concepts,gammarayenergy|physics,2,gamma ray energy physics (17) || ray energy physics (3),20
+N1_conservative_lexical,concepts,gammarayemission|physics,2,gamma ray emission physics (18) || ray emission physics (1),19
+N1_conservative_lexical,concepts,rephasing|physics,2,re phasing physics (13) || rephasing physics (6),19
+N1_conservative_lexical,concepts,fclose|software,2,fclose software (16) || f close software (2),18
+N1_conservative_lexical,concepts,backpropagation|aiml,2,backpropagation ai ml (15) || back propagation ai ml (3),18
+N1_conservative_lexical,concepts,attenuationcoefficientmu|physics,2,attenuation coefficient mu physics (10) || attenuation coefficient physics (8),18
+N1_conservative_lexical,concepts,radiofrequencycoil|instrumentation,2,radio frequency coil instrumentation (11) || radiofrequency coil instrumentation (6),17
+N1_conservative_lexical,concepts,discretedeltafunction|mathematics,2,discrete delta function mathematics (12) || discrete function mathematics (4),16
+N1_conservative_lexical,concepts,angletheta|mathematics,2,angle mathematics (9) || angle theta mathematics (7),16
+N1_conservative_lexical,concepts,radiofrequencypulse|instrumentation,2,radio frequency pulse instrumentation (11) || radiofrequency pulse instrumentation (5),16
+N1_conservative_lexical,concepts,m0|physics,3,m0 physics (12) || m physics (3) || m 0 physics (1),16
+N1_conservative_lexical,concepts,bandlimited|signalprocessing,2,band limited signal processing (12) || bandlimited signal processing (3),15
+N1_conservative_lexical,concepts,antiparallelstate|physics,2,anti parallel state physics (10) || antiparallel state physics (5),15
+N1_conservative_lexical,concepts,radiowaves|physics,2,radio waves physics (13) || radiowaves physics (1),14
+N1_conservative_lexical,concepts,backprojectedimage|reconstruction,2,backprojected image reconstruction (12) || back projected image reconstruction (2),14
+N1_conservative_lexical,triples,additivityandhomogeneity|form|superpositionprinciple,2,additivity and homogeneity form superposition principle (13) || additivity and homogeneity form the superposition principle (1),14
+N1_conservative_lexical,concepts,fprintf|software,2,fprintf software (12) || f printf software (1),13
+N1_conservative_lexical,concepts,rotationangletheta|mathematics,2,rotation angle theta mathematics (9) || rotation angle mathematics (4),13
+N1_conservative_lexical,concepts,rephasinggradient|physics,2,re phasing gradient physics (9) || rephasing gradient physics (4),13
+N1_conservative_lexical,concepts,echotimete|physics,2,echo time te physics (9) || echo time t e physics (4),13
+N1_conservative_lexical,concepts,parallelbeambackprojection|reconstruction,2,parallel beam back projection reconstruction (9) || parallel beam backprojection reconstruction (3),12
+N1_conservative_lexical,concepts,radiofrequencycoils|instrumentation,2,radio frequency coils instrumentation (10) || radiofrequency coils instrumentation (2),12
+N1_conservative_lexical,concepts,repetitiontimetr|physics,2,repetition time tr physics (7) || repetition time t r physics (5),12
+N1_conservative_lexical,triples,gamma|is|gyromagneticratio,2,gamma is gyromagnetic ratio (10) || is gyromagnetic ratio (2),12
+N1_conservative_lexical,concepts,undersampling|signalprocessing,2,under sampling signal processing (9) || undersampling signal processing (2),11
+N1_conservative_lexical,concepts,longitudinalmagnetizationmz|physics,2,longitudinal magnetization mz physics (9) || longitudinal magnetization m z physics (2),11
+N1_conservative_lexical,concepts,mz|physics,2,mz physics (9) || m z physics (2),11
+N1_conservative_lexical,triples,phaseencoding|handles|ydimension,2,phase encoding handles y dimension (9) || phase encoding handles the y dimension (2),11
+N1_conservative_lexical,concepts,rfamplifier|instrumentation,2,rf amplifier instrumentation (8) || r f amplifier instrumentation (2),10
+N2_lemmatized,concepts,fouriertransform|mathematics,2,fourier transform mathematics (678) || fourier transforms mathematics (43),721
+N2_lemmatized,concepts,innerproduct|mathematics,2,inner product mathematics (234) || inner products mathematics (24),258
+N2_lemmatized,concepts,deltafunction|mathematics,2,delta function mathematics (170) || delta functions mathematics (73),243
+N2_lemmatized,concepts,filteredbackprojection|reconstruction,2,filtered backprojection reconstruction (130) || filtered back projection reconstruction (76),206
+N2_lemmatized,concepts,ct|modality,2,ct modality (185) || c t modality (1),186
+N2_lemmatized,concepts,lineintegral|mathematics,2,line integral mathematics (110) || line integrals mathematics (56),166
+N2_lemmatized,concepts,ctscanner|instrumentation,2,ct scanner instrumentation (154) || ct scanners instrumentation (1),155
+N2_lemmatized,concepts,linearsystem|mathematics,2,linear systems mathematics (94) || linear system mathematics (59),153
+N2_lemmatized,concepts,fouriertransform|signalprocessing,2,fourier transform signal processing (137) || fourier transforms signal processing (10),147
+N2_lemmatized,concepts,transducer|instrumentation,2,transducer instrumentation (140) || transducers instrumentation (3),143
+N2_lemmatized,concepts,impulseresponse|signalprocessing,2,impulse response signal processing (141) || impulse responses signal processing (2),143
+N2_lemmatized,concepts,xray|modality,2,x rays modality (74) || x ray modality (66),140
+N2_lemmatized,concepts,complexexponential|mathematics,2,complex exponential mathematics (72) || complex exponentials mathematics (61),133
+N2_lemmatized,concepts,sincfunction|mathematics,2,sinc function mathematics (127) || sinc functions mathematics (3),130
+N2_lemmatized,concepts,magneticmoment|physics,2,magnetic moment physics (110) || magnetic moments physics (15),125
+N2_lemmatized,concepts,fouriercoefficient|mathematics,2,fourier coefficients mathematics (90) || fourier coefficient mathematics (28),118
+N2_lemmatized,concepts,gammaray|physics,3,gamma rays physics (99) || gamma ray physics (11) || rays physics (5),115
+N2_lemmatized,concepts,gammaphoton|physics,3,gamma photons physics (93) || gamma photon physics (21) || photon physics (1),115
+N2_lemmatized,concepts,xray|physics,2,x rays physics (96) || x ray physics (12),108
+N2_lemmatized,concepts,periodicfunction|mathematics,2,periodic function mathematics (90) || periodic functions mathematics (17),107
+N2_lemmatized,concepts,magneticfield|physics,2,magnetic field physics (96) || magnetic fields physics (8),104
+N2_lemmatized,concepts,scintillationcrystal|instrumentation,2,scintillation crystal instrumentation (92) || scintillation crystals instrumentation (12),104
+N2_lemmatized,concepts,xraysource|instrumentation,2,x ray source instrumentation (85) || x ray sources instrumentation (18),103
+N2_lemmatized,concepts,backprojection|reconstruction,3,backprojection reconstruction (56) || back projection reconstruction (41) || back projections reconstruction (4),101
+N2_lemmatized,concepts,gradientcoil|instrumentation,2,gradient coils instrumentation (94) || gradient coil instrumentation (5),99
+N2_lemmatized,concepts,attenuationcoefficient|physics,2,attenuation coefficient physics (90) || attenuation coefficients physics (3),93
+N2_lemmatized,concepts,eulerformula|mathematics,3,euler s formula mathematics (83) || euler s formulas mathematics (4) || euler formula mathematics (4),91
+N2_lemmatized,concepts,photoncountingdetector|instrumentation,2,photon counting detectors instrumentation (48) || photon counting detector instrumentation (43),91
+N2_lemmatized,concepts,detector|instrumentation,2,detector instrumentation (61) || detectors instrumentation (29),90
+N2_lemmatized,concepts,collimator|instrumentation,2,collimator instrumentation (63) || collimators instrumentation (26),89
+N2_lemmatized,concepts,gammacamera|instrumentation,2,gamma camera instrumentation (82) || gamma cameras instrumentation (6),88
+N2_lemmatized,concepts,sinogram|dataprocessing,2,sinogram data processing (87) || sinograms data processing (1),88
+N2_lemmatized,concepts,torque|physics,2,torque physics (84) || torques physics (2),86
+N2_lemmatized,concepts,halflife|physics,2,half life physics (81) || halflife physics (2),83
+N2_lemmatized,concepts,frequency|physics,2,frequency physics (79) || frequencies physics (3),82
+N2_lemmatized,concepts,wavelength|physics,2,wavelength physics (79) || wavelengths physics (2),81
+N2_lemmatized,concepts,photomultipliertube|instrumentation,2,photomultiplier tubes instrumentation (61) || photomultiplier tube instrumentation (19),80
+N2_lemmatized,concepts,acousticimpedance|physics,2,acoustic impedance physics (78) || acoustic impedances physics (2),80
+N2_lemmatized,concepts,proton|physics,2,protons physics (51) || proton physics (26),77
+N2_lemmatized,concepts,t1relaxation|physics,2,t1 relaxation physics (69) || t relaxation physics (4),73
+N2_lemmatized,concepts,neuralnetwork|aiml,2,neural network ai ml (48) || neural networks ai ml (24),72
+N2_lemmatized,concepts,basisfunction|mathematics,2,basis functions mathematics (47) || basis function mathematics (22),69
+N2_lemmatized,concepts,integral|mathematics,2,integral mathematics (62) || integrals mathematics (4),66
+N2_lemmatized,concepts,vector|mathematics,2,vector mathematics (45) || vectors mathematics (21),66
+N2_lemmatized,concepts,90degreepulse|physics,2,90 pulse physics (50) || 90 degree pulse physics (15),65
+N2_lemmatized,concepts,superconductingmagnet|instrumentation,2,superconducting magnet instrumentation (52) || superconducting magnets instrumentation (10),62
+N2_lemmatized,concepts,ctscanner|modality,2,ct scanner modality (38) || ct scanners modality (22),60
+N2_lemmatized,concepts,roccurve|qualitymetric,2,roc curve quality metric (52) || roc curves quality metric (8),60
+N2_lemmatized,concepts,mriscanner|instrumentation,2,mri scanners instrumentation (46) || mri scanner instrumentation (13),59
+N2_lemmatized,concepts,impedance|physics,2,impedance physics (58) || impedances physics (1),59
+N2_lemmatized,concepts,dephasing|physics,2,dephasing physics (55) || de phasing physics (1),56
+N2_lemmatized,concepts,t1relaxationtime|physics,2,t1 relaxation time physics (52) || t1 relaxation times physics (2),54
+N2_lemmatized,concepts,continuousfunction|mathematics,2,continuous function mathematics (47) || continuous functions mathematics (6),53
+N2_lemmatized,concepts,xrayspectrum|physics,2,x ray spectrum physics (43) || x ray spectra physics (10),53
+N2_lemmatized,concepts,rfpulse|instrumentation,2,rf pulse instrumentation (34) || rf pulses instrumentation (18),52
+N2_lemmatized,concepts,frequency|signalprocessing,2,frequency signal processing (49) || frequencies signal processing (2),51
+N2_lemmatized,concepts,network|other,2,network other (48) || networks other (3),51
+N2_lemmatized,concepts,bandlimitedsignal|signalprocessing,3,band limited signal signal processing (24) || band limited signals signal processing (20) || bandlimited signal signal processing (6),50
+N2_lemmatized,concepts,energyintegratingdetector|instrumentation,2,energy integrating detectors instrumentation (30) || energy integrating detector instrumentation (20),50
+N2_lemmatized,triples,courseschedule|include|system,2,course schedule includes system (49) || course schedule includes systems (1),50
+N3_abbrev_expanded_EXPLORATORY,concepts,fouriertransform|mathematics,2,fourier transform mathematics (678) || fourier transforms mathematics (43),721
+N3_abbrev_expanded_EXPLORATORY,concepts,magneticresonanceimaging|modality,3,mri modality (398) || magnetic resonance imaging modality (40) || mr imaging modality (3),441
+N3_abbrev_expanded_EXPLORATORY,concepts,innerproduct|mathematics,2,inner product mathematics (234) || inner products mathematics (24),258
+N3_abbrev_expanded_EXPLORATORY,concepts,computedtomography|modality,2,ct modality (185) || computed tomography modality (58),243
+N3_abbrev_expanded_EXPLORATORY,concepts,deltafunction|mathematics,2,delta function mathematics (170) || delta functions mathematics (73),243
+N3_abbrev_expanded_EXPLORATORY,concepts,filteredbackprojection|reconstruction,3,filtered backprojection reconstruction (130) || filtered back projection reconstruction (76) || fbp reconstruction (14),220
+N3_abbrev_expanded_EXPLORATORY,concepts,positronemissiontomography|modality,2,pet modality (163) || positron emission tomography modality (43),206
+N3_abbrev_expanded_EXPLORATORY,concepts,lineintegral|mathematics,2,line integral mathematics (110) || line integrals mathematics (56),166
+N3_abbrev_expanded_EXPLORATORY,concepts,computedtomographyscanner|instrumentation,2,ct scanner instrumentation (154) || ct scanners instrumentation (1),155
+N3_abbrev_expanded_EXPLORATORY,concepts,linearsystem|mathematics,2,linear systems mathematics (94) || linear system mathematics (59),153
+N3_abbrev_expanded_EXPLORATORY,concepts,fouriertransform|signalprocessing,2,fourier transform signal processing (137) || fourier transforms signal processing (10),147
+N3_abbrev_expanded_EXPLORATORY,concepts,transducer|instrumentation,2,transducer instrumentation (140) || transducers instrumentation (3),143
+N3_abbrev_expanded_EXPLORATORY,concepts,impulseresponse|signalprocessing,2,impulse response signal processing (141) || impulse responses signal processing (2),143
+N3_abbrev_expanded_EXPLORATORY,concepts,xray|modality,2,x rays modality (74) || x ray modality (66),140
+N3_abbrev_expanded_EXPLORATORY,concepts,complexexponential|mathematics,2,complex exponential mathematics (72) || complex exponentials mathematics (61),133
+N3_abbrev_expanded_EXPLORATORY,concepts,sincfunction|mathematics,2,sinc function mathematics (127) || sinc functions mathematics (3),130
+N3_abbrev_expanded_EXPLORATORY,concepts,magneticmoment|physics,2,magnetic moment physics (110) || magnetic moments physics (15),125
+N3_abbrev_expanded_EXPLORATORY,concepts,fouriercoefficient|mathematics,2,fourier coefficients mathematics (90) || fourier coefficient mathematics (28),118
+N3_abbrev_expanded_EXPLORATORY,concepts,gammaray|physics,3,gamma rays physics (99) || gamma ray physics (11) || rays physics (5),115
+N3_abbrev_expanded_EXPLORATORY,concepts,gammaphoton|physics,3,gamma photons physics (93) || gamma photon physics (21) || photon physics (1),115
+N3_abbrev_expanded_EXPLORATORY,concepts,xray|physics,2,x rays physics (96) || x ray physics (12),108
+N3_abbrev_expanded_EXPLORATORY,concepts,periodicfunction|mathematics,2,periodic function mathematics (90) || periodic functions mathematics (17),107
+N3_abbrev_expanded_EXPLORATORY,concepts,magneticfield|physics,2,magnetic field physics (96) || magnetic fields physics (8),104
+N3_abbrev_expanded_EXPLORATORY,concepts,scintillationcrystal|instrumentation,2,scintillation crystal instrumentation (92) || scintillation crystals instrumentation (12),104
+N3_abbrev_expanded_EXPLORATORY,concepts,xraysource|instrumentation,2,x ray source instrumentation (85) || x ray sources instrumentation (18),103
+N3_abbrev_expanded_EXPLORATORY,concepts,backprojection|reconstruction,3,backprojection reconstruction (56) || back projection reconstruction (41) || back projections reconstruction (4),101
+N3_abbrev_expanded_EXPLORATORY,concepts,gradientcoil|instrumentation,2,gradient coils instrumentation (94) || gradient coil instrumentation (5),99
+N3_abbrev_expanded_EXPLORATORY,concepts,attenuationcoefficient|physics,2,attenuation coefficient physics (90) || attenuation coefficients physics (3),93
+N3_abbrev_expanded_EXPLORATORY,concepts,eulerformula|mathematics,3,euler s formula mathematics (83) || euler s formulas mathematics (4) || euler formula mathematics (4),91
+N3_abbrev_expanded_EXPLORATORY,concepts,photoncountingdetector|instrumentation,2,photon counting detectors instrumentation (48) || photon counting detector instrumentation (43),91
+N3_abbrev_expanded_EXPLORATORY,concepts,detector|instrumentation,2,detector instrumentation (61) || detectors instrumentation (29),90
+N3_abbrev_expanded_EXPLORATORY,concepts,collimator|instrumentation,2,collimator instrumentation (63) || collimators instrumentation (26),89
+N3_abbrev_expanded_EXPLORATORY,concepts,gammacamera|instrumentation,2,gamma camera instrumentation (82) || gamma cameras instrumentation (6),88
+N3_abbrev_expanded_EXPLORATORY,concepts,sinogram|dataprocessing,2,sinogram data processing (87) || sinograms data processing (1),88
+N3_abbrev_expanded_EXPLORATORY,concepts,torque|physics,2,torque physics (84) || torques physics (2),86
+N3_abbrev_expanded_EXPLORATORY,concepts,opticalcoherencetomography|modality,2,optical coherence tomography modality (54) || oct modality (31),85
+N3_abbrev_expanded_EXPLORATORY,concepts,halflife|physics,2,half life physics (81) || halflife physics (2),83
+N3_abbrev_expanded_EXPLORATORY,concepts,frequency|physics,2,frequency physics (79) || frequencies physics (3),82
+N3_abbrev_expanded_EXPLORATORY,concepts,wavelength|physics,2,wavelength physics (79) || wavelengths physics (2),81
+N3_abbrev_expanded_EXPLORATORY,concepts,signaltonoiseratio|qualitymetric,2,signal to noise ratio quality metric (47) || snr quality metric (33),80
+N3_abbrev_expanded_EXPLORATORY,concepts,photomultipliertube|instrumentation,2,photomultiplier tubes instrumentation (61) || photomultiplier tube instrumentation (19),80
+N3_abbrev_expanded_EXPLORATORY,concepts,acousticimpedance|physics,2,acoustic impedance physics (78) || acoustic impedances physics (2),80
+N3_abbrev_expanded_EXPLORATORY,concepts,proton|physics,2,protons physics (51) || proton physics (26),77
+N3_abbrev_expanded_EXPLORATORY,concepts,t1relaxation|physics,2,t1 relaxation physics (69) || t relaxation physics (4),73
+N3_abbrev_expanded_EXPLORATORY,concepts,neuralnetwork|aiml,2,neural network ai ml (48) || neural networks ai ml (24),72
+N3_abbrev_expanded_EXPLORATORY,concepts,basisfunction|mathematics,2,basis functions mathematics (47) || basis function mathematics (22),69
+N3_abbrev_expanded_EXPLORATORY,concepts,radiofrequencypulse|instrumentation,4,rf pulse instrumentation (34) || rf pulses instrumentation (18) || radio frequency pulse instrumentation (11) || radiofrequency pulse instrumentation (5),68
+N3_abbrev_expanded_EXPLORATORY,concepts,integral|mathematics,2,integral mathematics (62) || integrals mathematics (4),66
+N3_abbrev_expanded_EXPLORATORY,concepts,vector|mathematics,2,vector mathematics (45) || vectors mathematics (21),66
+N3_abbrev_expanded_EXPLORATORY,concepts,radiofrequencycoil|instrumentation,6,rf coil instrumentation (27) || radio frequency coil instrumentation (11) || radio frequency coils instrumentation (10) || rf coils instrumentation (10) || radiofrequency coil instrumentation (6) || radiofrequency coils instrumentation (2),66
+N3_abbrev_expanded_EXPLORATORY,concepts,90degreepulse|physics,2,90 pulse physics (50) || 90 degree pulse physics (15),65
+N3_abbrev_expanded_EXPLORATORY,concepts,radiofrequencypulse|physics,5,rf pulse physics (26) || rf pulses physics (12) || radiofrequency pulse physics (11) || radio frequency pulse physics (11) || radiofrequency pulses physics (3),63
+N3_abbrev_expanded_EXPLORATORY,concepts,superconductingmagnet|instrumentation,2,superconducting magnet instrumentation (52) || superconducting magnets instrumentation (10),62
+N3_abbrev_expanded_EXPLORATORY,concepts,computedtomographyscanner|modality,2,ct scanner modality (38) || ct scanners modality (22),60
+N3_abbrev_expanded_EXPLORATORY,concepts,roccurve|qualitymetric,2,roc curve quality metric (52) || roc curves quality metric (8),60
+N3_abbrev_expanded_EXPLORATORY,concepts,magneticresonanceimagingscanner|instrumentation,2,mri scanners instrumentation (46) || mri scanner instrumentation (13),59
+N3_abbrev_expanded_EXPLORATORY,concepts,impedance|physics,2,impedance physics (58) || impedances physics (1),59
+N3_abbrev_expanded_EXPLORATORY,concepts,dephasing|physics,2,dephasing physics (55) || de phasing physics (1),56
+N3_abbrev_expanded_EXPLORATORY,concepts,t1relaxationtime|physics,2,t1 relaxation time physics (52) || t1 relaxation times physics (2),54
+N3_abbrev_expanded_EXPLORATORY,concepts,continuousfunction|mathematics,2,continuous function mathematics (47) || continuous functions mathematics (6),53

@@ -1,0 +1,287 @@
+{
+ "identical_sets_give_1": {
+  "mpnet | p95 | primary": {
+   "sets": 18582,
+   "failures": 0
+  },
+  "mpnet | p95 | variant": {
+   "sets": 18582,
+   "failures": 0
+  },
+  "mpnet | p99 | primary": {
+   "sets": 18582,
+   "failures": 0
+  },
+  "mpnet | p99 | variant": {
+   "sets": 18582,
+   "failures": 0
+  },
+  "mpnet | p999 | primary": {
+   "sets": 18582,
+   "failures": 0
+  },
+  "mpnet | p999 | variant": {
+   "sets": 18582,
+   "failures": 0
+  },
+  "bge | p95 | primary": {
+   "sets": 18582,
+   "failures": 0
+  },
+  "bge | p95 | variant": {
+   "sets": 18582,
+   "failures": 0
+  },
+  "bge | p99 | primary": {
+   "sets": 18582,
+   "failures": 0
+  },
+  "bge | p99 | variant": {
+   "sets": 18582,
+   "failures": 0
+  },
+  "bge | p999 | primary": {
+   "sets": 18582,
+   "failures": 0
+  },
+  "bge | p999 | variant": {
+   "sets": 18582,
+   "failures": 0
+  }
+ },
+ "no_allowed_pair_gives_0": {
+  "mpnet | p95 | primary": {
+   "slide_pairs": 2708,
+   "failures": 0
+  },
+  "mpnet | p95 | variant": {
+   "slide_pairs": 5204,
+   "failures": 0
+  },
+  "mpnet | p99 | primary": {
+   "slide_pairs": 5102,
+   "failures": 0
+  },
+  "mpnet | p99 | variant": {
+   "slide_pairs": 5898,
+   "failures": 0
+  },
+  "mpnet | p999 | primary": {
+   "slide_pairs": 6260,
+   "failures": 0
+  },
+  "mpnet | p999 | variant": {
+   "slide_pairs": 6339,
+   "failures": 0
+  },
+  "bge | p95 | primary": {
+   "slide_pairs": 2762,
+   "failures": 0
+  },
+  "bge | p95 | variant": {
+   "slide_pairs": 5227,
+   "failures": 0
+  },
+  "bge | p99 | primary": {
+   "slide_pairs": 5042,
+   "failures": 0
+  },
+  "bge | p99 | variant": {
+   "slide_pairs": 5880,
+   "failures": 0
+  },
+  "bge | p999 | primary": {
+   "slide_pairs": 6239,
+   "failures": 0
+  },
+  "bge | p999 | variant": {
+   "slide_pairs": 6339,
+   "failures": 0
+  }
+ },
+ "edge_cases": {
+  "mpnet | p95 | primary": {
+   "concepts": {
+    "co_empty_is_None": true,
+    "one_empty_is_0": true
+   },
+   "triples": {
+    "co_empty_is_None": true,
+    "one_empty_is_0": true
+   }
+  },
+  "mpnet | p95 | variant": {
+   "concepts": {
+    "co_empty_is_None": true,
+    "one_empty_is_0": true
+   },
+   "triples": {
+    "co_empty_is_None": true,
+    "one_empty_is_0": true
+   }
+  },
+  "mpnet | p99 | primary": {
+   "concepts": {
+    "co_empty_is_None": true,
+    "one_empty_is_0": true
+   },
+   "triples": {
+    "co_empty_is_None": true,
+    "one_empty_is_0": true
+   }
+  },
+  "mpnet | p99 | variant": {
+   "concepts": {
+    "co_empty_is_None": true,
+    "one_empty_is_0": true
+   },
+   "triples": {
+    "co_empty_is_None": true,
+    "one_empty_is_0": true
+   }
+  },
+  "mpnet | p999 | primary": {
+   "concepts": {
+    "co_empty_is_None": true,
+    "one_empty_is_0": true
+   },
+   "triples": {
+    "co_empty_is_None": true,
+    "one_empty_is_0": true
+   }
+  },
+  "mpnet | p999 | variant": {
+   "concepts": {
+    "co_empty_is_None": true,
+    "one_empty_is_0": true
+   },
+   "triples": {
+    "co_empty_is_None": true,
+    "one_empty_is_0": true
+   }
+  },
+  "bge | p95 | primary": {
+   "concepts": {
+    "co_empty_is_None": true,
+    "one_empty_is_0": true
+   },
+   "triples": {
+    "co_empty_is_None": true,
+    "one_empty_is_0": true
+   }
+  },
+  "bge | p95 | variant": {
+   "concepts": {
+    "co_empty_is_None": true,
+    "one_empty_is_0": true
+   },
+   "triples": {
+    "co_empty_is_None": true,
+    "one_empty_is_0": true
+   }
+  },
+  "bge | p99 | primary": {
+   "concepts": {
+    "co_empty_is_None": true,
+    "one_empty_is_0": true
+   },
+   "triples": {
+    "co_empty_is_None": true,
+    "one_empty_is_0": true
+   }
+  },
+  "bge | p99 | variant": {
+   "concepts": {
+    "co_empty_is_None": true,
+    "one_empty_is_0": true
+   },
+   "triples": {
+    "co_empty_is_None": true,
+    "one_empty_is_0": true
+   }
+  },
+  "bge | p999 | primary": {
+   "concepts": {
+    "co_empty_is_None": true,
+    "one_empty_is_0": true
+   },
+   "triples": {
+    "co_empty_is_None": true,
+    "one_empty_is_0": true
+   }
+  },
+  "bge | p999 | variant": {
+   "concepts": {
+    "co_empty_is_None": true,
+    "one_empty_is_0": true
+   },
+   "triples": {
+    "co_empty_is_None": true,
+    "one_empty_is_0": true
+   }
+  }
+ },
+ "J_sem_ge_J_exact": {
+  "mpnet | p95 | primary": {
+   "slide_pairs": 26126,
+   "failures": 0,
+   "most_negative_difference": 0.0
+  },
+  "mpnet | p95 | variant": {
+   "slide_pairs": 26126,
+   "failures": 0,
+   "most_negative_difference": 0.0
+  },
+  "mpnet | p99 | primary": {
+   "slide_pairs": 26126,
+   "failures": 0,
+   "most_negative_difference": 0.0
+  },
+  "mpnet | p99 | variant": {
+   "slide_pairs": 26126,
+   "failures": 0,
+   "most_negative_difference": 0.0
+  },
+  "mpnet | p999 | primary": {
+   "slide_pairs": 26126,
+   "failures": 0,
+   "most_negative_difference": 0.0
+  },
+  "mpnet | p999 | variant": {
+   "slide_pairs": 26126,
+   "failures": 0,
+   "most_negative_difference": 0.0
+  },
+  "bge | p95 | primary": {
+   "slide_pairs": 26126,
+   "failures": 0,
+   "most_negative_difference": 0.0
+  },
+  "bge | p95 | variant": {
+   "slide_pairs": 26126,
+   "failures": 0,
+   "most_negative_difference": 0.0
+  },
+  "bge | p99 | primary": {
+   "slide_pairs": 26126,
+   "failures": 0,
+   "most_negative_difference": 0.0
+  },
+  "bge | p99 | variant": {
+   "slide_pairs": 26126,
+   "failures": 0,
+   "most_negative_difference": 0.0
+  },
+  "bge | p999 | primary": {
+   "slide_pairs": 26126,
+   "failures": 0,
+   "most_negative_difference": 0.0
+  },
+  "bge | p999 | variant": {
+   "slide_pairs": 26126,
+   "failures": 0,
+   "most_negative_difference": 0.0
+  }
+ },
+ "PASS": true
+}

@@ -1,0 +1,16 @@
+{
+ "cohort": "1117",
+ "script": "11_factor_sensitivity.py",
+ "calls": [
+  {
+   "caller": "11_factor_sensitivity.py:34:ci",
+   "frame": "22-lecture frame (original; items from the 1,062-slide cohort only)",
+   "n_calls": 326
+  },
+  {
+   "caller": "11_factor_sensitivity.py:34:ci",
+   "frame": "23-lecture frame (complete 1,117-slide cohort)",
+   "n_calls": 411
+  }
+ ]
+}

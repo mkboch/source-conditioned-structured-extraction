@@ -1,0 +1,390 @@
+[
+ {
+  "name": "InternVL3-14B__v2_full1062_P0_512__REPEAT_S1",
+  "model": "InternVL3-14B",
+  "condition": "v2_full1062_P0_512",
+  "runner": "v2",
+  "python": "@@BASE_PYTHON@@",
+  "script": "@@MILU_ROOT@@/experiment_v2/code/run_structured_extraction_v2.py",
+  "args": [
+   "--phase",
+   "full1062",
+   "--manifest",
+   "@@MILU_ROOT@@/experiment_v3_main/manifests/milu1062_manifest.csv",
+   "--selection-manifest",
+   "@@MILU_ROOT@@/experiment_v3_main/manifests/pilot100_manifest.csv",
+   "--output-root",
+   "@@OUT@@",
+   "--model-id",
+   "OpenGVLab/InternVL3-14B",
+   "--revision",
+   "419aa10d2db7da6c64382ad3124f79a60cec42aa",
+   "--max-new-tokens",
+   "512",
+   "--seed",
+   "20260815"
+  ],
+  "modes": [
+   "MM",
+   "TX",
+   "IMG"
+  ],
+  "tasks": [
+   "concepts",
+   "triples"
+  ],
+  "v2_phase": "full1062",
+  "selection_manifest": "@@MILU_ROOT@@/experiment_v3_main/manifests/pilot100_manifest.csv",
+  "n_expected": 600,
+  "gpu": 0,
+  "reference": [
+   {
+    "path": "@@MILU_ROOT@@/experiment_v2/results_full1062_internvl3_14b/full1062/records.jsonl",
+    "task": null
+   }
+  ]
+ },
+ {
+  "name": "InternVL3-14B__v2_full1062_P0_512__REPEAT_S2",
+  "model": "InternVL3-14B",
+  "condition": "v2_full1062_P0_512",
+  "runner": "v2",
+  "python": "@@BASE_PYTHON@@",
+  "script": "@@MILU_ROOT@@/experiment_v2/code/run_structured_extraction_v2.py",
+  "args": [
+   "--phase",
+   "full1062",
+   "--manifest",
+   "@@MILU_ROOT@@/experiment_v3_main/manifests/milu1062_manifest.csv",
+   "--selection-manifest",
+   "@@MILU_ROOT@@/experiment_v3_main/manifests/pilot100_manifest.csv",
+   "--output-root",
+   "@@OUT@@",
+   "--model-id",
+   "OpenGVLab/InternVL3-14B",
+   "--revision",
+   "419aa10d2db7da6c64382ad3124f79a60cec42aa",
+   "--max-new-tokens",
+   "512",
+   "--seed",
+   "20260815"
+  ],
+  "modes": [
+   "MM",
+   "TX",
+   "IMG"
+  ],
+  "tasks": [
+   "concepts",
+   "triples"
+  ],
+  "v2_phase": "full1062",
+  "selection_manifest": "@@MILU_ROOT@@/experiment_v3_main/manifests/pilot100_manifest.csv",
+  "n_expected": 600,
+  "gpu": 1,
+  "reference": [
+   {
+    "path": "@@MILU_ROOT@@/experiment_v2/results_full1062_internvl3_14b/full1062/records.jsonl",
+    "task": null
+   }
+  ]
+ },
+ {
+  "name": "InternVL3-14B__final_P0_rel1024__REPEAT_S1",
+  "model": "InternVL3-14B",
+  "condition": "final_P0_rel1024",
+  "runner": "v3",
+  "python": "@@BASE_PYTHON@@",
+  "script": "@@MILU_ROOT@@/experiment_v3_main/code/v3_runner.py",
+  "args": [
+   "--family",
+   "internvl",
+   "--model-id",
+   "OpenGVLab/InternVL3-14B",
+   "--revision",
+   "419aa10d2db7da6c64382ad3124f79a60cec42aa",
+   "--modes",
+   "MM,TX,IMG",
+   "--tasks",
+   "triples",
+   "--prompt-prefix",
+   "v2",
+   "--condition-name",
+   "final_P0_rel1024",
+   "--max-new-tokens",
+   "1024",
+   "--seed",
+   "20260815",
+   "--selection-manifest",
+   "@@MILU_ROOT@@/experiment_v3_main/manifests/pilot100_manifest.csv",
+   "--manifest",
+   "@@MILU_ROOT@@/experiment_v3_main/manifests/milu1062_manifest.csv",
+   "--output-dir",
+   "@@OUT@@"
+  ],
+  "modes": [
+   "MM",
+   "TX",
+   "IMG"
+  ],
+  "tasks": [
+   "triples"
+  ],
+  "v2_phase": null,
+  "selection_manifest": "@@MILU_ROOT@@/experiment_v3_main/manifests/pilot100_manifest.csv",
+  "n_expected": 300,
+  "gpu": 0,
+  "reference": [
+   {
+    "path": "@@MILU_ROOT@@/experiment_v3_main/results/final_task_specific/merged/InternVL3-14B.jsonl",
+    "task": "triples"
+   }
+  ]
+ },
+ {
+  "name": "InternVL3-14B__final_P0_rel1024__REPEAT_S2",
+  "model": "InternVL3-14B",
+  "condition": "final_P0_rel1024",
+  "runner": "v3",
+  "python": "@@BASE_PYTHON@@",
+  "script": "@@MILU_ROOT@@/experiment_v3_main/code/v3_runner.py",
+  "args": [
+   "--family",
+   "internvl",
+   "--model-id",
+   "OpenGVLab/InternVL3-14B",
+   "--revision",
+   "419aa10d2db7da6c64382ad3124f79a60cec42aa",
+   "--modes",
+   "MM,TX,IMG",
+   "--tasks",
+   "triples",
+   "--prompt-prefix",
+   "v2",
+   "--condition-name",
+   "final_P0_rel1024",
+   "--max-new-tokens",
+   "1024",
+   "--seed",
+   "20260815",
+   "--selection-manifest",
+   "@@MILU_ROOT@@/experiment_v3_main/manifests/pilot100_manifest.csv",
+   "--manifest",
+   "@@MILU_ROOT@@/experiment_v3_main/manifests/milu1062_manifest.csv",
+   "--output-dir",
+   "@@OUT@@"
+  ],
+  "modes": [
+   "MM",
+   "TX",
+   "IMG"
+  ],
+  "tasks": [
+   "triples"
+  ],
+  "v2_phase": null,
+  "selection_manifest": "@@MILU_ROOT@@/experiment_v3_main/manifests/pilot100_manifest.csv",
+  "n_expected": 300,
+  "gpu": 1,
+  "reference": [
+   {
+    "path": "@@MILU_ROOT@@/experiment_v3_main/results/final_task_specific/merged/InternVL3-14B.jsonl",
+    "task": "triples"
+   }
+  ]
+ },
+ {
+  "name": "Gemma-4-31B__v2_full1062_P0_512__REPEAT_S1",
+  "model": "Gemma-4-31B",
+  "condition": "v2_full1062_P0_512",
+  "runner": "v2",
+  "python": "@@GEMMA_PYTHON@@",
+  "script": "@@MILU_ROOT@@/experiment_v2/code/run_structured_extraction_gemma4_v2.py",
+  "args": [
+   "--phase",
+   "full1062",
+   "--manifest",
+   "@@MILU_ROOT@@/experiment_v3_main/manifests/milu1062_manifest.csv",
+   "--selection-manifest",
+   "@@MILU_ROOT@@/experiment_v3_main/manifests/pilot100_manifest.csv",
+   "--output-root",
+   "@@OUT@@",
+   "--model-id",
+   "google/gemma-4-31b-it",
+   "--revision",
+   "145dc2508c480a64b47242f160d286cff94a2343",
+   "--max-new-tokens",
+   "512",
+   "--seed",
+   "20260815"
+  ],
+  "modes": [
+   "MM",
+   "TX",
+   "IMG"
+  ],
+  "tasks": [
+   "concepts",
+   "triples"
+  ],
+  "v2_phase": "full1062",
+  "selection_manifest": "@@MILU_ROOT@@/experiment_v3_main/manifests/pilot100_manifest.csv",
+  "n_expected": 600,
+  "gpu": 2,
+  "reference": [
+   {
+    "path": "@@MILU_ROOT@@/experiment_v2/results_full1062_gemma4_31b/full1062/records.jsonl",
+    "task": null
+   }
+  ]
+ },
+ {
+  "name": "Gemma-4-31B__v2_full1062_P0_512__REPEAT_S2",
+  "model": "Gemma-4-31B",
+  "condition": "v2_full1062_P0_512",
+  "runner": "v2",
+  "python": "@@GEMMA_PYTHON@@",
+  "script": "@@MILU_ROOT@@/experiment_v2/code/run_structured_extraction_gemma4_v2.py",
+  "args": [
+   "--phase",
+   "full1062",
+   "--manifest",
+   "@@MILU_ROOT@@/experiment_v3_main/manifests/milu1062_manifest.csv",
+   "--selection-manifest",
+   "@@MILU_ROOT@@/experiment_v3_main/manifests/pilot100_manifest.csv",
+   "--output-root",
+   "@@OUT@@",
+   "--model-id",
+   "google/gemma-4-31b-it",
+   "--revision",
+   "145dc2508c480a64b47242f160d286cff94a2343",
+   "--max-new-tokens",
+   "512",
+   "--seed",
+   "20260815"
+  ],
+  "modes": [
+   "MM",
+   "TX",
+   "IMG"
+  ],
+  "tasks": [
+   "concepts",
+   "triples"
+  ],
+  "v2_phase": "full1062",
+  "selection_manifest": "@@MILU_ROOT@@/experiment_v3_main/manifests/pilot100_manifest.csv",
+  "n_expected": 600,
+  "gpu": 4,
+  "reference": [
+   {
+    "path": "@@MILU_ROOT@@/experiment_v2/results_full1062_gemma4_31b/full1062/records.jsonl",
+    "task": null
+   }
+  ]
+ },
+ {
+  "name": "Gemma-4-31B__final_P0_rel1024__REPEAT_S1",
+  "model": "Gemma-4-31B",
+  "condition": "final_P0_rel1024",
+  "runner": "v3",
+  "python": "@@GEMMA_PYTHON@@",
+  "script": "@@MILU_ROOT@@/experiment_v3_main/code/v3_runner.py",
+  "args": [
+   "--family",
+   "gemma4",
+   "--model-id",
+   "google/gemma-4-31b-it",
+   "--revision",
+   "145dc2508c480a64b47242f160d286cff94a2343",
+   "--modes",
+   "MM,TX,IMG",
+   "--tasks",
+   "triples",
+   "--prompt-prefix",
+   "v2",
+   "--condition-name",
+   "final_P0_rel1024",
+   "--max-new-tokens",
+   "1024",
+   "--seed",
+   "20260815",
+   "--selection-manifest",
+   "@@MILU_ROOT@@/experiment_v3_main/manifests/pilot100_manifest.csv",
+   "--manifest",
+   "@@MILU_ROOT@@/experiment_v3_main/manifests/milu1062_manifest.csv",
+   "--output-dir",
+   "@@OUT@@"
+  ],
+  "modes": [
+   "MM",
+   "TX",
+   "IMG"
+  ],
+  "tasks": [
+   "triples"
+  ],
+  "v2_phase": null,
+  "selection_manifest": "@@MILU_ROOT@@/experiment_v3_main/manifests/pilot100_manifest.csv",
+  "n_expected": 300,
+  "gpu": 3,
+  "reference": [
+   {
+    "path": "@@MILU_ROOT@@/experiment_v3_main/results/final_task_specific/merged/Gemma-4-31B.jsonl",
+    "task": "triples"
+   }
+  ]
+ },
+ {
+  "name": "Gemma-4-31B__final_P0_rel1024__REPEAT_S2",
+  "model": "Gemma-4-31B",
+  "condition": "final_P0_rel1024",
+  "runner": "v3",
+  "python": "@@GEMMA_PYTHON@@",
+  "script": "@@MILU_ROOT@@/experiment_v3_main/code/v3_runner.py",
+  "args": [
+   "--family",
+   "gemma4",
+   "--model-id",
+   "google/gemma-4-31b-it",
+   "--revision",
+   "145dc2508c480a64b47242f160d286cff94a2343",
+   "--modes",
+   "MM,TX,IMG",
+   "--tasks",
+   "triples",
+   "--prompt-prefix",
+   "v2",
+   "--condition-name",
+   "final_P0_rel1024",
+   "--max-new-tokens",
+   "1024",
+   "--seed",
+   "20260815",
+   "--selection-manifest",
+   "@@MILU_ROOT@@/experiment_v3_main/manifests/pilot100_manifest.csv",
+   "--manifest",
+   "@@MILU_ROOT@@/experiment_v3_main/manifests/milu1062_manifest.csv",
+   "--output-dir",
+   "@@OUT@@"
+  ],
+  "modes": [
+   "MM",
+   "TX",
+   "IMG"
+  ],
+  "tasks": [
+   "triples"
+  ],
+  "v2_phase": null,
+  "selection_manifest": "@@MILU_ROOT@@/experiment_v3_main/manifests/pilot100_manifest.csv",
+  "n_expected": 300,
+  "gpu": 5,
+  "reference": [
+   {
+    "path": "@@MILU_ROOT@@/experiment_v3_main/results/final_task_specific/merged/Gemma-4-31B.jsonl",
+    "task": "triples"
+   }
+  ]
+ }
+]

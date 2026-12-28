@@ -1,0 +1,9 @@
+# Encoder environment of the semantic-agreement analysis (analysis/semantic/03_embed.py only).
+# Python 3.10.20; CUDA 12.4 (torch build cu124), cuDNN 9.1.0; driver 610.43.02; captured 2026-12-27.
+torch==2.6.0+cu124
+transformers==4.46.3
+sentence-transformers==3.3.1
+tokenizers==0.20.3
+safetensors==0.7.0
+numpy==1.26.4
+huggingface_hub==0.36.2

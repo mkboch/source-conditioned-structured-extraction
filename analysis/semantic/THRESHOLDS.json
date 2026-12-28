@@ -1,0 +1,266 @@
+{
+ "seed": 20260821,
+ "similarity": "cosine; identical strings exactly 1; clipped to [-1, 1] (DEVIATIONS.md D1)",
+ "partner_map_sha256": "152ddecddb06798029192aa8a3bc3f4ef7749f36ca39603ef16bd72c09890ccc",
+ "percentiles": {
+  "p95": 0.95,
+  "p99": 0.99,
+  "p999": 0.999
+ },
+ "quantile_method": "numpy.quantile linear",
+ "partner_map": "pi(s) uniform over slides of the other lectures; manifest order",
+ "encoders": {
+  "mpnet": {
+   "concepts": {
+    "item": {
+     "tau": {
+      "p95": 0.30812496064580563,
+      "p99": 0.4909768335072294,
+      "p999": 0.8049419386664237
+     },
+     "n_item_comparisons": 307376,
+     "n_slide_pairs": {
+      "InternVL3-14B": 1101,
+      "Gemma-4-31B": 1081,
+      "Qwen3-VL-32B-Instruct": 1018
+     },
+     "n_slide_pairs_total": 3200,
+     "null_summary": {
+      "p01": -0.059991,
+      "p25": 0.047113,
+      "p50": 0.101913,
+      "p75": 0.16911,
+      "p90": 0.247414,
+      "mean": 0.118652,
+      "max": 1.0,
+      "share_equal_to_1": 0.000654
+     }
+    }
+   },
+   "triples": {
+    "item": {
+     "tau": {
+      "p95": 0.3307643866058868,
+      "p99": 0.46882907760838816,
+      "p999": 0.6692287525464503
+     },
+     "n_item_comparisons": 304511,
+     "n_slide_pairs": {
+      "InternVL3-14B": 1107,
+      "Gemma-4-31B": 1095,
+      "Qwen3-VL-32B-Instruct": 1078
+     },
+     "n_slide_pairs_total": 3280,
+     "null_summary": {
+      "p01": -0.062871,
+      "p25": 0.047832,
+      "p50": 0.107074,
+      "p75": 0.182436,
+      "p90": 0.269651,
+      "mean": 0.124865,
+      "max": 1.0,
+      "share_equal_to_1": 9.2e-05
+     }
+    },
+    "s": {
+     "tau": {
+      "p95": 0.2845263234497559,
+      "p99": 0.4977179200414891,
+      "p999": 1.0
+     },
+     "n_item_comparisons": 304511,
+     "n_slide_pairs": {
+      "InternVL3-14B": 1107,
+      "Gemma-4-31B": 1095,
+      "Qwen3-VL-32B-Instruct": 1078
+     },
+     "n_slide_pairs_total": 3280,
+     "null_summary": {
+      "p01": -0.059225,
+      "p25": 0.042926,
+      "p50": 0.093766,
+      "p75": 0.15753,
+      "p90": 0.229491,
+      "mean": 0.110683,
+      "max": 1.0,
+      "share_equal_to_1": 0.002486
+     }
+    },
+    "p": {
+     "tau": {
+      "p95": 0.44502129482719793,
+      "p99": 1.0,
+      "p999": 1.0
+     },
+     "n_item_comparisons": 304511,
+     "n_slide_pairs": {
+      "InternVL3-14B": 1107,
+      "Gemma-4-31B": 1095,
+      "Qwen3-VL-32B-Instruct": 1078
+     },
+     "n_slide_pairs_total": 3280,
+     "null_summary": {
+      "p01": 0.001074,
+      "p25": 0.147346,
+      "p50": 0.214343,
+      "p75": 0.294395,
+      "p90": 0.373219,
+      "mean": 0.2341,
+      "max": 1.0,
+      "share_equal_to_1": 0.013589
+     }
+    },
+    "o": {
+     "tau": {
+      "p95": 0.270222087724697,
+      "p99": 0.417061141770673,
+      "p999": 0.6514322209094523
+     },
+     "n_item_comparisons": 304511,
+     "n_slide_pairs": {
+      "InternVL3-14B": 1107,
+      "Gemma-4-31B": 1095,
+      "Qwen3-VL-32B-Instruct": 1078
+     },
+     "n_slide_pairs_total": 3280,
+     "null_summary": {
+      "p01": -0.07321,
+      "p25": 0.028898,
+      "p50": 0.08068,
+      "p75": 0.14428,
+      "p90": 0.217064,
+      "mean": 0.095198,
+      "max": 1.0,
+      "share_equal_to_1": 0.000151
+     }
+    }
+   }
+  },
+  "bge": {
+   "concepts": {
+    "item": {
+     "tau": {
+      "p95": 0.6670992598037055,
+      "p99": 0.7385904122844047,
+      "p999": 0.8850613605914458
+     },
+     "n_item_comparisons": 307376,
+     "n_slide_pairs": {
+      "InternVL3-14B": 1101,
+      "Gemma-4-31B": 1081,
+      "Qwen3-VL-32B-Instruct": 1018
+     },
+     "n_slide_pairs_total": 3200,
+     "null_summary": {
+      "p01": 0.426332,
+      "p25": 0.517177,
+      "p50": 0.554707,
+      "p75": 0.595822,
+      "p90": 0.637922,
+      "mean": 0.55927,
+      "max": 1.0,
+      "share_equal_to_1": 0.000654
+     }
+    }
+   },
+   "triples": {
+    "item": {
+     "tau": {
+      "p95": 0.6463870295771004,
+      "p99": 0.7088865703089355,
+      "p999": 0.8060086870337938
+     },
+     "n_item_comparisons": 304511,
+     "n_slide_pairs": {
+      "InternVL3-14B": 1107,
+      "Gemma-4-31B": 1095,
+      "Qwen3-VL-32B-Instruct": 1078
+     },
+     "n_slide_pairs_total": 3280,
+     "null_summary": {
+      "p01": 0.372548,
+      "p25": 0.473184,
+      "p50": 0.519535,
+      "p75": 0.569574,
+      "p90": 0.616958,
+      "mean": 0.523472,
+      "max": 1.0,
+      "share_equal_to_1": 9.2e-05
+     }
+    },
+    "s": {
+     "tau": {
+      "p95": 0.6511814791767485,
+      "p99": 0.728172106166141,
+      "p999": 1.0
+     },
+     "n_item_comparisons": 304511,
+     "n_slide_pairs": {
+      "InternVL3-14B": 1107,
+      "Gemma-4-31B": 1095,
+      "Qwen3-VL-32B-Instruct": 1078
+     },
+     "n_slide_pairs_total": 3280,
+     "null_summary": {
+      "p01": 0.414481,
+      "p25": 0.502565,
+      "p50": 0.537682,
+      "p75": 0.577882,
+      "p90": 0.62005,
+      "mean": 0.543635,
+      "max": 1.0,
+      "share_equal_to_1": 0.002486
+     }
+    },
+    "p": {
+     "tau": {
+      "p95": 0.7207673742533367,
+      "p99": 1.0,
+      "p999": 1.0
+     },
+     "n_item_comparisons": 304511,
+     "n_slide_pairs": {
+      "InternVL3-14B": 1107,
+      "Gemma-4-31B": 1095,
+      "Qwen3-VL-32B-Instruct": 1078
+     },
+     "n_slide_pairs_total": 3280,
+     "null_summary": {
+      "p01": 0.465674,
+      "p25": 0.566736,
+      "p50": 0.60592,
+      "p75": 0.64787,
+      "p90": 0.686031,
+      "mean": 0.612146,
+      "max": 1.0,
+      "share_equal_to_1": 0.013589
+     }
+    },
+    "o": {
+     "tau": {
+      "p95": 0.6453882279295365,
+      "p99": 0.707057254161894,
+      "p999": 0.8011661370508073
+     },
+     "n_item_comparisons": 304511,
+     "n_slide_pairs": {
+      "InternVL3-14B": 1107,
+      "Gemma-4-31B": 1095,
+      "Qwen3-VL-32B-Instruct": 1078
+     },
+     "n_slide_pairs_total": 3280,
+     "null_summary": {
+      "p01": 0.404137,
+      "p25": 0.499601,
+      "p50": 0.537457,
+      "p75": 0.577822,
+      "p90": 0.618484,
+      "mean": 0.540482,
+      "max": 1.0,
+      "share_equal_to_1": 0.000151
+     }
+    }
+   }
+  }
+ }
+}

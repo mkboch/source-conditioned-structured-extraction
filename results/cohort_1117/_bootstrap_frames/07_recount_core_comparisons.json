@@ -1,0 +1,21 @@
+{
+ "cohort": "1117",
+ "script": "07_recount_core_comparisons.py",
+ "calls": [
+  {
+   "caller": "07_recount_core_comparisons.py:33:<lambda>",
+   "frame": "23-lecture frame (complete 1,117-slide cohort)",
+   "n_calls": 84
+  },
+  {
+   "caller": "07_recount_core_comparisons.py:86:<module>",
+   "frame": "23-lecture frame (complete 1,117-slide cohort)",
+   "n_calls": 6
+  },
+  {
+   "caller": "07_recount_core_comparisons.py:94:<module>",
+   "frame": "explicit k=22 (leave-one-lecture-out refit)",
+   "n_calls": 138
+  }
+ ]
+}

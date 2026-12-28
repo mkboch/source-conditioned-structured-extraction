@@ -1,0 +1,601 @@
+{
+ "built_utc": "2026-12-23T02:38:47+00:00",
+ "source_release": {
+  "file": "reproducibility_release_anonymous.zip",
+  "sha256": "e866a83d835d0e65f6dec55459287e5a5335244be2137106b29b827ce5e03f51",
+  "files_verified": 492
+ },
+ "full_release_inventory_note": "RELEASE_INVENTORY.csv of the audited release lists 41 record files twice (identical rows); RECORDS_MANIFEST.csv lists each file once",
+ "withheld_generation_records": {
+  "files": 303,
+  "records": 91452,
+  "bytes": 294804707,
+  "listed_in": "RECORDS_MANIFEST.csv"
+ },
+ "repository_transforms": [
+  {
+   "path": "workspace/experiment_v3_main/analysis/final_strengthening_20260910/FINAL_STRENGTHENING_RESULTS.json",
+   "full_release_sha256": "0f77ce6439ee94808a2782b426ddd1d65c7ad76a018b0323d1b8a725d6e66306",
+   "repository_sha256": "94f37f2f68ce33bd200eca353dc3b73ba4e14c8d2a6f60647869de0653076de6",
+   "change": "removed top-level key 'human_transitive_closure_sensitivity' (9934 characters); all other keys byte-identical in canonical form",
+   "reason": "annotation-derived block; this repository contains no human annotation and no script reads it (14_manuscript_claim_map.py reads only 'paired_source_vs_model')"
+  },
+  {
+   "path": "workspace/computational_evidence/scripts/14_manuscript_claim_map.py",
+   "full_release_sha256": "608a97252f0eeb58a3c95ae47d79b0a73afed994f5c6530080d95616eb2e45b9",
+   "repository_sha256": "75204df3dba8bea965625e7e04cf0f3f92a0f8a1857ad3b6803e78b8ce663f5d",
+   "change": "removed the hard-coded manuscript claim table and the code that writes it; docstring updated; the numeric checks (logs/14_claim_checks.json) are byte-identical; then the label and identifier rename below",
+   "reason": "manuscript-preparation material, not study analysis"
+  },
+  {
+   "path": "workspace/complete_cohort_extension/scripts/06_compare_old_expanded.py",
+   "full_release_sha256": "c0578c4542c24482c0f136ca4cd22a2056b014b89412a953cb6e2ee94027ef69",
+   "repository_sha256": "689078acf0d3be50819f5ae1d42818272bc00415ae8cad86aeb653b2ff1bc133",
+   "change": "dropped MANUSCRIPT_CLAIM_EVIDENCE_MAP.csv from the compared files; create logs/ before writing the summary; then the label and identifier rename below",
+   "reason": "that file is not produced in the repository version; the script failed when logs/ did not exist"
+  },
+  {
+   "path": "results/cohort_1062/computational_evidence/results/MANUSCRIPT_CLAIM_EVIDENCE_MAP.csv",
+   "full_release_sha256": "5e2ef6569f26ef325795c417c610ff7312fcb7157815fdcf53f267635c0875cf",
+   "repository_sha256": null,
+   "change": "file removed",
+   "reason": "manuscript-preparation output, not study analysis"
+  },
+  {
+   "path": "results/cohort_1117/computational_evidence/results/MANUSCRIPT_CLAIM_EVIDENCE_MAP.csv",
+   "full_release_sha256": "d3ef2f8952db7a48ca5314b364ca1d2e88839960361f04e4774ca225b8b2549d",
+   "repository_sha256": null,
+   "change": "file removed",
+   "reason": "manuscript-preparation output, not study analysis"
+  },
+  {
+   "path": "results/OLD_VS_EXPANDED_RESULTS.csv",
+   "full_release_sha256": "817bd9a1f49b276e808fcad6977818d7d114d430d32a2515fdaa1306d9b0db74",
+   "repository_sha256": null,
+   "change": "removed the 245 rows of MANUSCRIPT_CLAIM_EVIDENCE_MAP.csv; all other rows byte-identical; then the label and identifier rename below",
+   "reason": "the claim map is not part of the repository",
+   "previous_repository_sha256": "21c4327b0ad11aa6646068dbb4f4cac7183c366b8e490ce2519af7162c895305",
+   "removed_2026_12_27": "file removed from the repository (scope: code, instructions and reproduction inputs only)"
+  },
+  {
+   "path": "workspace/complete_cohort_extension/scripts/16_manuscript_evidence.py",
+   "full_release_sha256": "02ddd514808accac423c91282bcdf4386c7970afb5bb45a6337fe8e1034c512b",
+   "repository_sha256": null,
+   "change": "file removed",
+   "reason": "manuscript-preparation script, not study analysis"
+  },
+  {
+   "path": "workspace/computational_evidence/scripts/13_primary_comparator.py",
+   "full_release_sha256": "1cb51ae7aa39a7499aff1000f1094c28ed1dc0a1a936efbbac888c77a40f58fe",
+   "repository_sha256": "2f9e913693c6917c8bde2459380c8e2192cace4215e934c0e2831bc2dbfeffaf",
+   "change": "label and identifier rename: 'Primary comparator for the revised manuscript: all-model-pairs mean (selected during revision, NOT preregistered).' -> 'Primary comparator: all-model-pairs mean (chosen after data inspection, NOT preregistered).' x1; 'extremal fixed (submitted; data-informed: equals the full-sample minimum)' -> 'extremal sensitivity (data-informed: equals the full-sample minimum)' x1; '  * leave-one-lecture-out verdict stability (22 refits).' -> '  * leave-one-lecture-out verdict stability (one refit per left-out lecture: 22 at 1,062 slides, 23 at 1,117).' x1; 'PRIMARY (selected during revision; not preregistered)' -> 'PRIMARY (chosen after data inspection; not preregistered)' x1; 'SENSITIVITY (submitted; data-informed: equals full-sample minimum model-pair J)' -> 'SENSITIVITY (data-informed; equals full-sample minimum model-pair J)' x1; 'extremal_fixed_submitted' -> 'extremal_sensitivity' x2",
+   "reason": "presentation-level labels and identifiers referred to an earlier manuscript version; the disclosure that the primary comparator was chosen after data inspection and that the extremal pair is data-informed is kept. No number, interval, verdict or classification changes"
+  },
+  {
+   "path": "workspace/computational_evidence/scripts/cclib.py",
+   "full_release_sha256": "da882647c7016b961fdb724b183457e390feb0af4c0f0210e00748bd2a63b161",
+   "repository_sha256": "5e9ea8784ceb98e187f7cf85c3a5ff4036047f1955f6a8b330750ac35b5f3c5e",
+   "change": "label and identifier rename: '# Fixed comparator pair used in the submitted manuscript (it equals the full-sample minimum, i.e. data-informed).' -> '# Fixed extremal comparator pair, extremal_sensitivity (it equals the full-sample minimum, i.e. data-informed).' x1; 'extremal_fixed_submitted' -> 'extremal_sensitivity' x2",
+   "reason": "presentation-level labels and identifiers referred to an earlier manuscript version; the disclosure that the primary comparator was chosen after data inspection and that the extremal pair is data-informed is kept. No number, interval, verdict or classification changes"
+  },
+  {
+   "path": "workspace/computational_evidence/scripts/12_normalization_robustness.py",
+   "full_release_sha256": "711dc7bf50d81ce86e55161a5697d4d7dd74ff7cc4e173d1e662c955a97e0af2",
+   "repository_sha256": "d21743fc8442576771ad0a9e5d84d41c7f4ba7a924eaf5d2992976a44e4384ee",
+   "change": "label and identifier rename: 'frozen v3 rule (the submitted metric)' -> 'frozen v3 rule (the primary metric)' x1; 'extremal_fixed_submitted' -> 'extremal_sensitivity' x1; 'extremal_fixed(submitted)' -> 'extremal_sensitivity' x1; 'PRIMARY (submitted metric)' -> 'PRIMARY (frozen metric)' x1",
+   "reason": "presentation-level labels and identifiers referred to an earlier manuscript version; the disclosure that the primary comparator was chosen after data inspection and that the extremal pair is data-informed is kept. No number, interval, verdict or classification changes"
+  },
+  {
+   "path": "workspace/computational_evidence/scripts/14_manuscript_claim_map.py",
+   "full_release_sha256": "608a97252f0eeb58a3c95ae47d79b0a73afed994f5c6530080d95616eb2e45b9",
+   "repository_sha256": "75204df3dba8bea965625e7e04cf0f3f92a0f8a1857ad3b6803e78b8ce663f5d",
+   "change": "label and identifier rename: 'paired source-vs-model (submitted rule):' -> 'paired source-vs-model (extremal rule):' x1; 'extremal_fixed(submitted)' -> 'extremal_sensitivity' x1; 'T2_paired_submitted_rule' -> 'T2_paired_extremal_rule' x1",
+   "reason": "presentation-level labels and identifiers referred to an earlier manuscript version; the disclosure that the primary comparator was chosen after data inspection and that the extremal pair is data-informed is kept. No number, interval, verdict or classification changes"
+  },
+  {
+   "path": "workspace/publication_evidence/scripts/07_recount_core_comparisons.py",
+   "full_release_sha256": "3a5612b3a9111d0d8d4df9c150cc86fedc4af3c5df111a2919bcf0f7c3cf5744",
+   "repository_sha256": "e9416dd74e9542bd4ae9cd54365e9b4783bcbd1c9349f2080e96a1429a18ccc0",
+   "change": "label and identifier rename: '# simultaneous max-|t| band for the submitted rule' -> '# simultaneous max-|t| band for the extremal rule' x1; '# common-slide version + leave-one-lecture-out (submitted rule)' -> '# common-slide version + leave-one-lecture-out (extremal rule)' x1; 'extremal_fixed(submitted)' -> 'extremal_sensitivity' x6; 'simultaneous_submitted' -> 'simultaneous_extremal' x2; 'common_slide_submitted' -> 'common_slide_extremal' x2; 'leave_one_lecture_out_submitted' -> 'leave_one_lecture_out_extremal' x2; 'submitted_is_fullsample_min' -> 'extremal_is_fullsample_min' x1",
+   "reason": "presentation-level labels and identifiers referred to an earlier manuscript version; the disclosure that the primary comparator was chosen after data inspection and that the extremal pair is data-informed is kept. No number, interval, verdict or classification changes"
+  },
+  {
+   "path": "workspace/complete_cohort_extension/scripts/06_compare_old_expanded.py",
+   "full_release_sha256": "c0578c4542c24482c0f136ca4cd22a2056b014b89412a953cb6e2ee94027ef69",
+   "repository_sha256": "689078acf0d3be50819f5ae1d42818272bc00415ae8cad86aeb653b2ff1bc133",
+   "change": "label and identifier rename: 'a check of the submitted manuscript's 1,062-slide numbers' -> 'a check of the earlier manuscript version's 1,062-slide numbers' x1",
+   "reason": "presentation-level labels and identifiers referred to an earlier manuscript version; the disclosure that the primary comparator was chosen after data inspection and that the extremal pair is data-informed is kept. No number, interval, verdict or classification changes"
+  },
+  {
+   "path": "workspace/complete_cohort_extension/scripts/15_bootstrap_frame_report.py",
+   "full_release_sha256": "0a619bae5a57a22eebb30094800436f6bebf7709ff35a466c6b57758df6a9588",
+   "repository_sha256": "247a70573b81bf665188f75b4975f6937b3c5073141c49a0682d7e658cb408ba",
+   "change": "label and identifier rename: 'Core recount, submitted comparator + LOLO (07)' -> 'Core recount, extremal comparator + LOLO (07)' x1",
+   "reason": "presentation-level labels and identifiers referred to an earlier manuscript version; the disclosure that the primary comparator was chosen after data inspection and that the extremal pair is data-informed is kept. No number, interval, verdict or classification changes"
+  },
+  {
+   "path": "workspace/analysis_recovery_2026_11/scripts/s11_graph_query_consistency.py",
+   "full_release_sha256": "dd4b6ead9b68a3cb4e4acd849e4b3dcdd92031c415727e9807d590940d835d33",
+   "repository_sha256": "ffe2a830de953c35f9c7b4edc4d92b859963e0aa9dc0bbcd0b86814b2bdd63f5",
+   "change": "label and identifier rename: 'ANSWER-CONSISTENCY diagnostic (added in revision).' -> 'ANSWER-CONSISTENCY diagnostic (added after the original analysis).' x1",
+   "reason": "presentation-level labels and identifiers referred to an earlier manuscript version; the disclosure that the primary comparator was chosen after data inspection and that the extremal pair is data-informed is kept. No number, interval, verdict or classification changes"
+  },
+  {
+   "path": "results/OLD_VS_EXPANDED_RESULTS.csv",
+   "full_release_sha256": "817bd9a1f49b276e808fcad6977818d7d114d430d32a2515fdaa1306d9b0db74",
+   "repository_sha256": null,
+   "change": "label and identifier rename: 'PRIMARY (selected during revision; not preregistered)' -> 'PRIMARY (chosen after data inspection; not preregistered)' x360; 'SENSITIVITY (submitted; data-informed: equals full-sample minimum model-pair J)' -> 'SENSITIVITY (data-informed; equals full-sample minimum model-pair J)' x360; 'extremal_fixed_submitted' -> 'extremal_sensitivity' x1548; 'extremal_fixed(submitted)' -> 'extremal_sensitivity' x81; 'PRIMARY (submitted metric)' -> 'PRIMARY (frozen metric)' x216; 'simultaneous_submitted' -> 'simultaneous_extremal' x25; 'common_slide_submitted' -> 'common_slide_extremal' x42; 'leave_one_lecture_out_submitted' -> 'leave_one_lecture_out_extremal' x24; 'submitted_is_fullsample_min' -> 'extremal_is_fullsample_min' x6; 'T2_paired_submitted_rule' -> 'T2_paired_extremal_rule' x54; the 2160 PRIMARY_COMPARATOR_RESULTS.csv rows re-sorted by their key columns, as 06_compare_old_expanded.py orders them (1440 rows change position; no row content changes)",
+   "reason": "presentation-level labels and identifiers referred to an earlier manuscript version; the disclosure that the primary comparator was chosen after data inspection and that the extremal pair is data-informed is kept. No number, interval, verdict or classification changes",
+   "previous_repository_sha256": "21c4327b0ad11aa6646068dbb4f4cac7183c366b8e490ce2519af7162c895305",
+   "removed_2026_12_27": "file removed from the repository (scope: code, instructions and reproduction inputs only)"
+  },
+  {
+   "path": "results/analysis_tables/Q7_RELATION_AGREEMENT_UNDER_NORMALIZATION.csv",
+   "full_release_sha256": "7b05303e7db37dadcad5fa0732ab548a6c21f591545c40146d7ed60e76c9c388",
+   "repository_sha256": "ba2da6b0c5ead4b6b9d4867f445c52dbd2b6589fdfb7843b52e96576d6aa9ecd",
+   "change": "label and identifier rename: 'PRIMARY (submitted metric)' -> 'PRIMARY (frozen metric)' x18",
+   "reason": "presentation-level labels and identifiers referred to an earlier manuscript version; the disclosure that the primary comparator was chosen after data inspection and that the extremal pair is data-informed is kept. No number, interval, verdict or classification changes"
+  },
+  {
+   "path": "results/bootstrap_frames/BOOTSTRAP_FRAME_BY_EXPERIMENT.csv",
+   "full_release_sha256": "1d99083de8b06b4f6408dcf42b4270f5b64d3acb0bc7b4059df888082dc4a622",
+   "repository_sha256": "c2c4b6cb96133b6928301c30fbfa7899c6e115d14722a8a4667ab5b9d79bec74",
+   "change": "label and identifier rename: 'Core recount, submitted comparator + LOLO (07)' -> 'Core recount, extremal comparator + LOLO (07)' x1",
+   "reason": "presentation-level labels and identifiers referred to an earlier manuscript version; the disclosure that the primary comparator was chosen after data inspection and that the extremal pair is data-informed is kept. No number, interval, verdict or classification changes"
+  },
+  {
+   "path": "results/cohort_1062/computational_evidence/results/PRIMARY_COMPARATOR_RESULTS.csv",
+   "full_release_sha256": "e4ff5f1df0dc2b03a406488172339c85bf7fafefa345aeb6a9d046f2539b9c66",
+   "repository_sha256": null,
+   "change": "label and identifier rename: 'PRIMARY (selected during revision; not preregistered)' -> 'PRIMARY (chosen after data inspection; not preregistered)' x18; 'SENSITIVITY (submitted; data-informed: equals full-sample minimum model-pair J)' -> 'SENSITIVITY (data-informed; equals full-sample minimum model-pair J)' x18; 'extremal_fixed_submitted' -> 'extremal_sensitivity' x18",
+   "reason": "presentation-level labels and identifiers referred to an earlier manuscript version; the disclosure that the primary comparator was chosen after data inspection and that the extremal pair is data-informed is kept. No number, interval, verdict or classification changes",
+   "previous_repository_sha256": "68fb9e16a88bfa8f4de1ab4dd40fb0e01be72a3b963ccf6de8c8b1fd7e3f24a4",
+   "removed_2026_12_27": "file removed from the repository (scope: code, instructions and reproduction inputs only)"
+  },
+  {
+   "path": "results/cohort_1062/computational_evidence/results/NORMALIZATION_ROBUSTNESS.csv",
+   "full_release_sha256": "2f48527aec483ffb6ef84b82bad76761454163f046457bd9234ea9d7121dc4f9",
+   "repository_sha256": null,
+   "change": "label and identifier rename: 'extremal_fixed_submitted' -> 'extremal_sensitivity' x99; 'PRIMARY (submitted metric)' -> 'PRIMARY (frozen metric)' x108",
+   "reason": "presentation-level labels and identifiers referred to an earlier manuscript version; the disclosure that the primary comparator was chosen after data inspection and that the extremal pair is data-informed is kept. No number, interval, verdict or classification changes",
+   "previous_repository_sha256": "76065529332235cd9e9a5340e7cc59d9f0c3602f011b5e539cf894fd933041ec",
+   "removed_2026_12_27": "file removed from the repository (scope: code, instructions and reproduction inputs only)"
+  },
+  {
+   "path": "results/cohort_1062/computational_evidence/logs/12_normalization_log.json",
+   "full_release_sha256": "30118a104b23efd97420cc6455a80e49fe11926558aeef79d183e13939d47425",
+   "repository_sha256": null,
+   "change": "label and identifier rename: 'extremal_fixed_submitted' -> 'extremal_sensitivity' x18",
+   "reason": "presentation-level labels and identifiers referred to an earlier manuscript version; the disclosure that the primary comparator was chosen after data inspection and that the extremal pair is data-informed is kept. No number, interval, verdict or classification changes",
+   "previous_repository_sha256": "cd535dbbcd4a1a628ca5077cdf3a4eeb54565f4a911b09b5f4094223d6fcd643",
+   "removed_2026_12_27": "file removed from the repository (scope: code, instructions and reproduction inputs only)"
+  },
+  {
+   "path": "results/cohort_1062/computational_evidence/logs/13_primary_comparator_log.json",
+   "full_release_sha256": "30cf538bc7688ccb150703464b6c97a7876ed071927215e30cd448f187ab7bd7",
+   "repository_sha256": null,
+   "change": "label and identifier rename: 'extremal_fixed_submitted' -> 'extremal_sensitivity' x3",
+   "reason": "presentation-level labels and identifiers referred to an earlier manuscript version; the disclosure that the primary comparator was chosen after data inspection and that the extremal pair is data-informed is kept. No number, interval, verdict or classification changes",
+   "previous_repository_sha256": "a3b636fae6a32a1155893be5a306d9f796cba0d39f8c3945a45fed9660e2668e",
+   "removed_2026_12_27": "file removed from the repository (scope: code, instructions and reproduction inputs only)"
+  },
+  {
+   "path": "results/cohort_1062/publication_evidence/results/CORE_RECOUNT.json",
+   "full_release_sha256": "599e19bd728466df3578485eac62eb8a86c361680960436212088797abac5a77",
+   "repository_sha256": "4e19c5d297ca700daaad8bb8b42eab9d5ce364109ad4ea13412f0d03b0ea396f",
+   "change": "label and identifier rename: 'extremal_fixed(submitted)' -> 'extremal_sensitivity' x27; 'simultaneous_submitted' -> 'simultaneous_extremal' x1; 'common_slide_submitted' -> 'common_slide_extremal' x1; 'leave_one_lecture_out_submitted' -> 'leave_one_lecture_out_extremal' x1; 'submitted_is_fullsample_min' -> 'extremal_is_fullsample_min' x6",
+   "reason": "presentation-level labels and identifiers referred to an earlier manuscript version; the disclosure that the primary comparator was chosen after data inspection and that the extremal pair is data-informed is kept. No number, interval, verdict or classification changes"
+  },
+  {
+   "path": "results/cohort_1062/computational_evidence/logs/14_claim_checks.json",
+   "full_release_sha256": "aff187108fd3dbd33dccc5731a1b60367a4d59595b69a146c8c3e6ffb1465f5b",
+   "repository_sha256": null,
+   "change": "label and identifier rename: 'T2_paired_submitted_rule' -> 'T2_paired_extremal_rule' x1",
+   "reason": "presentation-level labels and identifiers referred to an earlier manuscript version; the disclosure that the primary comparator was chosen after data inspection and that the extremal pair is data-informed is kept. No number, interval, verdict or classification changes",
+   "previous_repository_sha256": "383dd40b11c70cf064ef76fa957955de2de473c484fa1fd90084bf8645b54a26",
+   "removed_2026_12_27": "file removed from the repository (scope: code, instructions and reproduction inputs only)"
+  },
+  {
+   "path": "results/cohort_1117/computational_evidence/results/PRIMARY_COMPARATOR_RESULTS.csv",
+   "full_release_sha256": "1a73fc50d7594b45dd9d467f894c44195594c0fc3a7fe9e79f32c329a8e5c67e",
+   "repository_sha256": "7524f65b2b857da43ceaf75301b2d653e125c8231b24912c45474a9587c65673",
+   "change": "label and identifier rename: 'PRIMARY (selected during revision; not preregistered)' -> 'PRIMARY (chosen after data inspection; not preregistered)' x18; 'SENSITIVITY (submitted; data-informed: equals full-sample minimum model-pair J)' -> 'SENSITIVITY (data-informed; equals full-sample minimum model-pair J)' x18; 'extremal_fixed_submitted' -> 'extremal_sensitivity' x18",
+   "reason": "presentation-level labels and identifiers referred to an earlier manuscript version; the disclosure that the primary comparator was chosen after data inspection and that the extremal pair is data-informed is kept. No number, interval, verdict or classification changes"
+  },
+  {
+   "path": "results/cohort_1117/computational_evidence/results/NORMALIZATION_ROBUSTNESS.csv",
+   "full_release_sha256": "d6720449556de9fbdc373c7be551944e6ee3df49853422a407613bd2a051a114",
+   "repository_sha256": "1891ac2bc034bdb0f090ec19e92297c125bbecbd30940ac16ebd8a26de6bc01e",
+   "change": "label and identifier rename: 'extremal_fixed_submitted' -> 'extremal_sensitivity' x99; 'PRIMARY (submitted metric)' -> 'PRIMARY (frozen metric)' x108",
+   "reason": "presentation-level labels and identifiers referred to an earlier manuscript version; the disclosure that the primary comparator was chosen after data inspection and that the extremal pair is data-informed is kept. No number, interval, verdict or classification changes"
+  },
+  {
+   "path": "results/cohort_1117/computational_evidence/logs/12_normalization_log.json",
+   "full_release_sha256": "b3517109afb34e8d1af2643dd3eba80aa48bd1c88a657f3848f50bf427e7d32e",
+   "repository_sha256": "3914ff33aea466807b20da904a2cd88ea3db4034c59c3565a9bd1ead81243e9c",
+   "change": "label and identifier rename: 'extremal_fixed_submitted' -> 'extremal_sensitivity' x18",
+   "reason": "presentation-level labels and identifiers referred to an earlier manuscript version; the disclosure that the primary comparator was chosen after data inspection and that the extremal pair is data-informed is kept. No number, interval, verdict or classification changes"
+  },
+  {
+   "path": "results/cohort_1117/computational_evidence/logs/13_primary_comparator_log.json",
+   "full_release_sha256": "8338ef7970b1e131a2ebb3c22dfeabb59feba31a85b533c960468a515f972c5d",
+   "repository_sha256": "12e3c6a483c6ade41b08f5f1699987269820728eccb8393854b83a1c27f5ca94",
+   "change": "label and identifier rename: 'extremal_fixed_submitted' -> 'extremal_sensitivity' x3",
+   "reason": "presentation-level labels and identifiers referred to an earlier manuscript version; the disclosure that the primary comparator was chosen after data inspection and that the extremal pair is data-informed is kept. No number, interval, verdict or classification changes"
+  },
+  {
+   "path": "results/cohort_1117/publication_evidence/results/CORE_RECOUNT.json",
+   "full_release_sha256": "b8972a113ed231654a688166d426ae21898f4470a6313ee2f9ef2986c6bec80a",
+   "repository_sha256": "d11978b1a99a4e784a1379b86db38101d981fab172b8f9884a0190c9bedb2aef",
+   "change": "label and identifier rename: 'extremal_fixed(submitted)' -> 'extremal_sensitivity' x27; 'simultaneous_submitted' -> 'simultaneous_extremal' x1; 'common_slide_submitted' -> 'common_slide_extremal' x1; 'leave_one_lecture_out_submitted' -> 'leave_one_lecture_out_extremal' x1; 'submitted_is_fullsample_min' -> 'extremal_is_fullsample_min' x6",
+   "reason": "presentation-level labels and identifiers referred to an earlier manuscript version; the disclosure that the primary comparator was chosen after data inspection and that the extremal pair is data-informed is kept. No number, interval, verdict or classification changes"
+  },
+  {
+   "path": "results/cohort_1117/computational_evidence/logs/14_claim_checks.json",
+   "full_release_sha256": "aba4b96b7bf833e34f5e9d4c9f08d3e7e376e6a8a26441b32668a23a4766cd60",
+   "repository_sha256": "f8921aba45ad649659ed9f2937ed0c9642c6501cc0945f42cef75c50e4a5d604",
+   "change": "label and identifier rename: 'T2_paired_submitted_rule' -> 'T2_paired_extremal_rule' x1",
+   "reason": "presentation-level labels and identifiers referred to an earlier manuscript version; the disclosure that the primary comparator was chosen after data inspection and that the extremal pair is data-informed is kept. No number, interval, verdict or classification changes"
+  }
+ ],
+ "repository_additions": [
+  {
+   "path": "workspace/complete_cohort_extension/generation/regen_jobs_original1062.json",
+   "repository_sha256": "b7b2bd7155cb11e13211895fc03d63d832fab1dd838f206d44431055d641d661",
+   "derivation": "each of the 41 Lecture 20 jobs with --manifest and --selection-manifest set to the frozen 1,062-slide manifest; 39 jobs verified equal to the corresponding canary job except the slide selection; references: canary job references, or the original records listed in results/EXPERIMENT_PROVENANCE.csv",
+   "jobs": 41,
+   "generations": 62658
+  }
+ ],
+ "replaced_by_repository_versions": [
+  "LICENSES_AND_PERMISSIONS.md",
+  "README.md",
+  "RELEASE_BUILD_LOG.json",
+  "RELEASE_INVENTORY.csv",
+  "README.md",
+  "dataset/DATASET.md",
+  "models/MODELS.md",
+  "tests/run_tests.py",
+  "tools/make_tables_figures.py",
+  "tools/regenerate.py",
+  "tools/setup_workspace.py"
+ ],
+ "full_release_build": {
+  "n_inventoried_workspace_files": 413,
+  "template_and_rename_round_trip": {
+   "checked": 69,
+   "mismatches": 0
+  },
+  "generation_records": {
+   "records": 94697,
+   "output_fields_checked": 189394,
+   "output_fields_changed_other_than_email_redaction": 0,
+   "output_fields_with_email_redaction": 1170
+  },
+  "email_redaction": {
+   "distinct_addresses": 7,
+   "occurrences": 1204,
+   "files_with_redaction": 0
+  },
+  "identity_scan_hits": {
+   "home_path": 0,
+   "user": 0,
+   "host": 0,
+   "ip": 0,
+   "agent_dirs": 0,
+   "project_root": 0,
+   "other_user": 0,
+   "email": 0,
+   "review_ids": 0,
+   "venue_package_names": 0
+  },
+  "institution_domain_in_dataset_content": {
+   "files": 34,
+   "occurrences": 90
+  }
+ },
+ "repository_edits_2026_12_27": {
+  "purpose": "documentation consistency with the final paper; no result file, computation or test logic changed",
+  "edits": [
+   {
+    "item": "1 README title",
+    "path": "README.md",
+    "before_sha256": "95805db80a9ccd25fb947b6a5b1e6a0104f62c82c670f537d3978ce8752c7654",
+    "after_sha256": "db944d6603575d648a963378edad3b0e2d5244647f0f714b70a949c082b0295b",
+    "change": "'# Source-Conditioned Structured Extraction: A Matched Audit of Vision\u2013Language Model Stability' -> '# How Stable Is Structured Multimodal Extraction? A Matched Audit of Vision\u2013Language Models'"
+   },
+   {
+    "item": "2+3 plan wording and snapshot note (README semantic-analysis bullet)",
+    "path": "README.md",
+    "before_sha256": "db944d6603575d648a963378edad3b0e2d5244647f0f714b70a949c082b0295b",
+    "after_sha256": "d48c26043938f7e56176dc8283e0dbca8081da4ba16ea93ee5bd123e3c0ddb26",
+    "change": "'3. **Semantic-agreement robustness analysis.** It was pre-registered in `analysis/semantic/ANALYSIS_PLAN.md` before any\\n   result was computed.' -> \"3. **Semantic-agreement robustness analysis.** Its plan, `analysis/semantic/ANALYSIS_PLAN.md`, was recorded before any semantic result was computed (an internal analysis plan, not registered with an external registry).\\n   This public repository is a single snapshot. The plan's separate commit is in the archived development history (available on request); test S7 verifies that the file is byte-identical to that commit.\""
+   },
+   {
+    "item": "2 plan wording",
+    "path": "analysis/semantic/METHODS.md",
+    "before_sha256": "26866010175f13e661c4a445f380a7dba502c20c6d72217ade0ea573e835afe6",
+    "after_sha256": "06c90c783195ecc705910987d82029f8fd1740e7809db901427e768d115298de",
+    "change": "'The pre-registered plan is\\n`ANALYSIS_PLAN.md`.' -> 'The analysis plan,\\n`ANALYSIS_PLAN.md`, was recorded before any semantic result was computed (an internal analysis plan, not registered with an external registry).'"
+   },
+   {
+    "item": "2 plan wording",
+    "path": "analysis/semantic/METHODS.md",
+    "before_sha256": "06c90c783195ecc705910987d82029f8fd1740e7809db901427e768d115298de",
+    "after_sha256": "c9bdb4b5a1e73b842a58ef3b3019c91a00dda2cb310b91b975d9b9d1638a5393",
+    "change": "'- **Cross-lecture (pre-registered; `07_checks_and_chance.py`' -> '- **Cross-lecture (specified in the analysis plan; `07_checks_and_chance.py`'"
+   },
+   {
+    "item": "2 plan wording",
+    "path": "analysis/semantic/REPRODUCE.md",
+    "before_sha256": "86b89f874885e106acd3a16a7798eedc477073b82d512701c7146c1f79211781",
+    "after_sha256": "ac405835d4d6a19dba1602aaf04b681417c09f6cd884b65963bc68e16b0d22f4",
+    "change": "'the pre-registered plan in `ANALYSIS_PLAN.md`,' -> 'the analysis plan (recorded before any semantic result was computed (an internal analysis plan, not registered with an external registry)) in `ANALYSIS_PLAN.md`,'"
+   },
+   {
+    "item": "2 consistency: S7 description for the single-snapshot repository",
+    "path": "analysis/semantic/REPRODUCE.md",
+    "before_sha256": "ac405835d4d6a19dba1602aaf04b681417c09f6cd884b65963bc68e16b0d22f4",
+    "after_sha256": "faada68b8723fcb2097c7cf633d3c08dbeb61b8de5e3f28909c2dc9dd1205073",
+    "change": "'- that the analysis plan is unchanged since its own commit.' -> \"- that `ANALYSIS_PLAN.md` is byte-identical to the plan's own commit in the archived development history (SHA-256).\""
+   },
+   {
+    "item": "2 plan wording (docstring only)",
+    "path": "analysis/semantic/10_topic_control.py",
+    "before_sha256": "db00d4b7ca6dc876fd64194924ddfb9192d6e54d0bbcebf60b188264e5b96898",
+    "after_sha256": "44daf9ff3fc41e0db8caad60b2e82145a9b12eba7f3cf4cd0ea4fbcc96c909e2",
+    "change": "'The pre-registered chance baseline (07_checks_and_chance.py)' -> 'The chance baseline specified in the analysis plan (07_checks_and_chance.py)'"
+   },
+   {
+    "item": "2 plan wording",
+    "path": "docs/CHANGES.md",
+    "before_sha256": "38a8e2b8cdbf96647ad1912e1f090525b63fd7677432c2a5a548bf414ef9d50c",
+    "after_sha256": "7ae06b45e542469b84bdbbe245dacc8e4dbe45ac8b3e1e7f80654fdf6e2737ca",
+    "change": "'  - The pre-registered plan is byte-identical to the plan of commit `f19d7e0`:' -> '  - The analysis plan, recorded before any semantic result was computed (an internal analysis plan, not registered with an external registry), is byte-identical to the plan of commit `f19d7e0`:'"
+   },
+   {
+    "item": "2 plan wording",
+    "path": "docs/CHANGES.md",
+    "before_sha256": "7ae06b45e542469b84bdbbe245dacc8e4dbe45ac8b3e1e7f80654fdf6e2737ca",
+    "after_sha256": "1099b01655c29856d18359a38cb21014d130a95750997f1fd841c25cde9edb11",
+    "change": "'- **Plan and thresholds.** A pre-registered analysis plan, committed alone in the development history (`ANALYSIS_PLAN.md`),' -> '- **Plan and thresholds.** An analysis plan recorded before any semantic result was computed (an internal analysis plan, not registered with an external registry), committed alone in the development history (`ANALYSIS_PLAN.md`),'"
+   },
+   {
+    "item": "2 S7 message (docstring)",
+    "path": "tests/run_semantic_tests.py",
+    "before_sha256": "f0ce1c45f64fd81d5da37c2f4d49d3abf92b07e6c0b4288586ab63c1ec73cd6e",
+    "after_sha256": "19d447166543bd5e5ade32b9fd9b51e3733c1a08e44e62c32037300e697450c6",
+    "change": "'S7  the analysis plan is byte-identical to the pre-registered plan (SHA-256 pinned);' -> 'S7  the analysis plan is byte-identical to the plan recorded before any semantic result was computed (SHA-256 pinned);'"
+   },
+   {
+    "item": "2 S7 message (output text only; logic unchanged)",
+    "path": "tests/run_semantic_tests.py",
+    "before_sha256": "19d447166543bd5e5ade32b9fd9b51e3733c1a08e44e62c32037300e697450c6",
+    "after_sha256": "c4ceaa82aa9139957896c4661cbd45381039e2551918702c81a9d1fdb4ec9960",
+    "change": "'check(\"S7 ANALYSIS_PLAN.md is byte-identical to the pre-registered plan (SHA-256)\"' -> 'check(\"S7 ANALYSIS_PLAN.md is byte-identical to the analysis plan recorded before any semantic result was computed (an internal analysis plan, not registered with an external registry); SHA-256\"'"
+   },
+   {
+    "item": "3 D6 note (+ cclib exception, item 10)",
+    "path": "analysis/semantic/DEVIATIONS.md",
+    "before_sha256": "5b596b1b1727e813243b89000293727308aad8805d14ee544c8606d502bd1086",
+    "after_sha256": "efce90ab0848f72b9495c48a8a672ccc334d50c47ee08dfa3d6b7efe96a3563d",
+    "change": "'  `REPOSITORY_BUILD_LOG.json`, and to the archived development history.\\n' -> \"  `REPOSITORY_BUILD_LOG.json`, and to the archived development history.\\n  - Exception: `workspace/computational_evidence/scripts/cclib.py` is not hash-verified by any runner. Its docstring\\n    no longer names a venue; the edit and the new hash are recorded in `REPOSITORY_BUILD_LOG.json` and\\n    `RELEASE_INVENTORY.csv`.\\n- **Single snapshot.** This public repository is a single snapshot. The plan's separate commit is in the archived development history (available on request); test S7 verifies that the file is byte-identical to that commit.\\n\""
+   },
+   {
+    "item": "4 D4 amendment wording",
+    "path": "analysis/semantic/DEVIATIONS.md",
+    "before_sha256": "efce90ab0848f72b9495c48a8a672ccc334d50c47ee08dfa3d6b7efe96a3563d",
+    "after_sha256": "08e1948f0ec337ed2527ab03e1583aae289ec28f6691e06711cb783779e20662",
+    "change": "\"  - That restriction came from the author's instruction for the export.\" -> '  - The restriction had been specified for the export without a documented methodological reason.'"
+   },
+   {
+    "item": "5 STUDY_DESIGN name map",
+    "path": "docs/STUDY_DESIGN.md",
+    "before_sha256": "243fafcf1cc70de1be311913825664ac8f2eca49c08abb1522b80cea09bb1e6a",
+    "after_sha256": "acda250a7377b6d770e9deb5baddd5a7e1989603253ae669ab963aa03709e3db",
+    "change": "'Pilot-100 and Human-100 share 9 slides.\\n' -> 'Pilot-100 and Human-100 share 9 slides.\\n\\n**Names used in the paper.**\\n\\n| Repository name | Name in the paper | Role in the paper |\\n|---|---|---|\\n| Human-100 | the paper\\'s 100-slide subset | Table 3: temperature subset and larger-model check |\\n| Pilot-100 | the screening pilot | screening pilot |\\n\\nNo human judgement is used anywhere in this repository. \"Human-100\" is a historical file name only.\\n'"
+   },
+   {
+    "item": "6 MODELS top_k row",
+    "path": "models/MODELS.md",
+    "before_sha256": "31fa21b6ee084e7820c01b4b98abc8aaa1567fa91b010919f24dd3dcdaa0f353",
+    "after_sha256": "87dab5eb73a60d042a7e54a7343c14e4ca258fd3fc3a3a2ce2bf52435e488700",
+    "change": "'| `top_p` | 1.0 | 1.0 |\\n' -> '| `top_p` | 1.0 | 1.0 |\\n| `top_k` | not logged (library default) | not logged (library default) |\\n'"
+   },
+   {
+    "item": "6 MODELS top_k note (recorded facts)",
+    "path": "models/MODELS.md",
+    "before_sha256": "87dab5eb73a60d042a7e54a7343c14e4ca258fd3fc3a3a2ce2bf52435e488700",
+    "after_sha256": "c1fae7b49ed70f09cf62e9bddf3108ef141416ea63900ffd5a8ee3f89f37c9ee",
+    "change": "'| dtype | bfloat16 | bfloat16 |\\n' -> \"| dtype | bfloat16 | bfloat16 |\\n\\n`top_k` is not set by the runners and is not stored in the study's `generation_config` records. Two diagnostic files\\nrecord a resolved value. The Lecture 20 and canary `RESOLVED_GENERATION_CONFIG.jsonl` files record `top_k = 20` for\\nQwen3-VL-32B-Instruct, which is the checkpoint's generation default. The vLLM records of the bounded larger-model\\nexperiment record `top_k = -1` (disabled).\\n\""
+   },
+   {
+    "item": "7 LIMITATIONS exact matching",
+    "path": "docs/LIMITATIONS.md",
+    "before_sha256": "a7f050968373ef36890cbccdc23f154c5bb41a1ecc8d640b2e875cdcc64989b5",
+    "after_sha256": "b11f4e455ac165c1843284041ca08ffcdf61588b0b0a7d52bc56638f6338c43b",
+    "change": "'  not establish semantic equivalence. The N3 abbreviation dictionary was extracted automatically and is not\\n  human-verified.\\n' -> '  not establish semantic equivalence. The N3 abbreviation dictionary was extracted automatically and is not\\n  human-verified. `analysis/semantic/` adds embedding-based matching. It is a proxy for semantic agreement, not a\\n  validated equivalence measure.\\n'"
+   },
+   {
+    "item": "10 cclib docstring (not hash-verified by any runner)",
+    "path": "workspace/computational_evidence/scripts/cclib.py",
+    "before_sha256": "33795a4ea821753260b6c100e63a29cc34ccc232d165c57f865b94c942eda4b2",
+    "after_sha256": "5e9ea8784ceb98e187f7cf85c3a5ff4036047f1955f6a8b330750ac35b5f3c5e",
+    "change": "docstring line 1: the venue name and year before 'final CPU-only analyses' removed; no code changed"
+   },
+   {
+    "item": "10 record",
+    "path": "RELEASE_INVENTORY.csv",
+    "change": "cclib.py release_sha256 33795a4ea821753260b6c100e63a29cc34ccc232d165c57f865b94c942eda4b2 -> 5e9ea8784ceb98e187f7cf85c3a5ff4036047f1955f6a8b330750ac35b5f3c5e"
+   },
+   {
+    "item": "10 record",
+    "path": "REPOSITORY_BUILD_LOG.json",
+    "change": "repository_transforms[cclib.py].repository_sha256 33795a4ea821753260b6c100e63a29cc34ccc232d165c57f865b94c942eda4b2 -> 5e9ea8784ceb98e187f7cf85c3a5ff4036047f1955f6a8b330750ac35b5f3c5e"
+   },
+   {
+    "item": "9 paper map",
+    "path": "docs/PAPER_MAP.md",
+    "before_sha256": null,
+    "after_sha256": "b9a575605a8e86a6ac5cf852c9e53a9e0ced67d8e6c404064d3447c925a1b844",
+    "change": "new file: maps each paper table and figure to its repository file(s); every path checked to exist"
+   }
+  ],
+  "regenerated": [
+   "SHA256SUMS.txt"
+  ],
+  "not_done": [
+   "8 paper_figures/ (make_figures.py, Figure_1_editable.pptx and its PDF not yet supplied); the LIMITATIONS 'Figure scripts' note and the README quick-start figure step wait for it"
+  ]
+ },
+ "repository_scope_2026_12_27": {
+  "purpose": "repository limited to code, instructions and the files needed to rerun the experiments and check the reported results; no result value, computation or test logic changed",
+  "removed_files": [
+   "analysis/semantic/LICENSE_CHECK.md",
+   "results/OLD_VS_EXPANDED_RESULTS.csv",
+   "results/cohort_1062/_bootstrap_frames/04_verify_experiments.json",
+   "results/cohort_1062/_bootstrap_frames/07_recount_core_comparisons.json",
+   "results/cohort_1062/_bootstrap_frames/11_factor_sensitivity.json",
+   "results/cohort_1062/_bootstrap_frames/12_normalization_robustness.json",
+   "results/cohort_1062/_bootstrap_frames/13_primary_comparator.json",
+   "results/cohort_1062/_bootstrap_frames/14_manuscript_claim_map.json",
+   "results/cohort_1062/_bootstrap_frames/15_comparator_eligibility_check.json",
+   "results/cohort_1062/_bootstrap_frames/s11_graph_query_consistency.json",
+   "results/cohort_1062/_bootstrap_frames/s20_graph_query_per_query.json",
+   "results/cohort_1062/analysis_recovery_2026_11/outputs/graph_query_by_query_totals.csv",
+   "results/cohort_1062/analysis_recovery_2026_11/outputs/graph_query_change_counts.csv",
+   "results/cohort_1062/analysis_recovery_2026_11/outputs/graph_query_consistency.csv",
+   "results/cohort_1062/analysis_recovery_2026_11/outputs/graph_query_per_query.csv",
+   "results/cohort_1062/computational_evidence/logs/11_factor_sensitivity_log.json",
+   "results/cohort_1062/computational_evidence/logs/12_normalization_log.json",
+   "results/cohort_1062/computational_evidence/logs/13_primary_comparator_log.json",
+   "results/cohort_1062/computational_evidence/logs/14_claim_checks.json",
+   "results/cohort_1062/computational_evidence/results/ABBREVIATION_DICTIONARY_AUTOEXTRACTED.csv",
+   "results/cohort_1062/computational_evidence/results/CONFIGURATION_ENDPOINTS.csv",
+   "results/cohort_1062/computational_evidence/results/DESIGN_CROSSING.csv",
+   "results/cohort_1062/computational_evidence/results/DESIGN_INVENTORY.csv",
+   "results/cohort_1062/computational_evidence/results/DOWNSTREAM_QUERY_BY_AXIS.csv",
+   "results/cohort_1062/computational_evidence/results/FACTOR_AGREEMENT_100.csv",
+   "results/cohort_1062/computational_evidence/results/FACTOR_AGREEMENT_FULL.csv",
+   "results/cohort_1062/computational_evidence/results/FACTOR_AGREEMENT_FULL_PAIRWISE.csv",
+   "results/cohort_1062/computational_evidence/results/NORMALIZATION_MERGE_AUDIT.csv",
+   "results/cohort_1062/computational_evidence/results/NORMALIZATION_ROBUSTNESS.csv",
+   "results/cohort_1062/computational_evidence/results/PRIMARY_COMPARATOR_RESULTS.csv",
+   "results/cohort_1062/computational_evidence/results/YIELD_DECOMPOSITION.csv",
+   "results/cohort_1062/manuscript_checks/COMPARATOR_ELIGIBILITY_CHECK.csv",
+   "results/cohort_1062/manuscript_checks/logs/15_comparator_eligibility_log.json",
+   "results/cohort_1062/publication_evidence/derived/EXPERIMENT_RECOUNT.json",
+   "results/figures_tables/fig_factor_sensitivity_1062.pdf",
+   "results/figures_tables/fig_factor_sensitivity_1062.png",
+   "results/figures_tables/fig_factor_sensitivity_1117.pdf",
+   "results/figures_tables/fig_factor_sensitivity_1117.png",
+   "results/figures_tables/fig_relation_budget_1062.pdf",
+   "results/figures_tables/fig_relation_budget_1062.png",
+   "results/figures_tables/fig_relation_budget_1117.pdf",
+   "results/figures_tables/fig_relation_budget_1117.png",
+   "results/figures_tables/tables_1062.md",
+   "results/figures_tables/tables_1117.md"
+  ],
+  "edits": [
+   {
+    "path": "README.md",
+    "before_sha256": "d48c26043938f7e56176dc8283e0dbca8081da4ba16ea93ee5bd123e3c0ddb26",
+    "after_sha256": "11e25a9dbc04663dbd3c1f5c6e51a6bd98511a3f532fcf6150de5e8e23d34dff",
+    "change": "cohort_1062 and removed-file rows updated; scope line on results/cohort_1117/ and cohort_1062/ added; summary-tool command and wording"
+   },
+   {
+    "path": "analysis/semantic/DEVIATIONS.md",
+    "before_sha256": "08e1948f0ec337ed2527ab03e1583aae289ec28f6691e06711cb783779e20662",
+    "after_sha256": "9e92a5bfdb0611948d38467a5338bfb5ac789f45c9c35fa48d45e7df761599ae",
+    "change": "D6 audit-name bullet reworded without the previous name"
+   },
+   {
+    "path": "analysis/semantic/METHODS.md",
+    "before_sha256": "c9bdb4b5a1e73b842a58ef3b3019c91a00dda2cb310b91b975d9b9d1638a5393",
+    "after_sha256": "5e724a82fb58938ccf8f04003db877facb56f50177ff5961e3af38e11bddeb3f",
+    "change": "section reference 'Repository history' -> 'What changed'"
+   },
+   {
+    "path": "analysis/semantic/SEMANTIC_REPORT.md",
+    "before_sha256": "dcc127d276df89bdda1eb61f09bc5315ac46333e477ae461bc63836ae99fa976",
+    "after_sha256": "2f30065b7198558b94e704cd251bf3110cab0e5e552641d2bf7e589861cc3c6b",
+    "change": "section reference 'Repository history' -> 'What changed' (no number changed)"
+   },
+   {
+    "path": "docs/CHANGES.md",
+    "before_sha256": "1099b01655c29856d18359a38cb21014d130a95750997f1fd841c25cde9edb11",
+    "after_sha256": "ff8dcae14e6f06390077223fd38fa91c4813b8aca8655f67d86a61d60a0f3892",
+    "change": "shortened to one 'What changed' section"
+   },
+   {
+    "path": "docs/LIMITATIONS.md",
+    "before_sha256": "b11f4e455ac165c1843284041ca08ffcdf61588b0b0a7d52bc56638f6338c43b",
+    "after_sha256": "0009d4b5922e9e8e39c93aa424d18df91fd89bd6d24881bc69cdef8dc2aa1346",
+    "change": "'Figure scripts' rewritten; Lecture 20 bullet states which cohort results are released"
+   },
+   {
+    "path": "docs/PAPER_MAP.md",
+    "before_sha256": "b9a575605a8e86a6ac5cf852c9e53a9e0ced67d8e6c404064d3447c925a1b844",
+    "after_sha256": "5e3d04d95ddfbe491fdea8cf55a661f760c4d99ceee85554c399fa367b123c8e",
+    "change": "Table 1 and Figures 1-2 marked as having no data; Figures 3, 4 and 5 mapped; initial-phase budget checks mapped; cohort_1062 note removed"
+   },
+   {
+    "path": "docs/PERMISSIONS.md",
+    "before_sha256": "53bad373abbf59dd640e5fb654d503256202a50a51b52bfdf0a39975a211cf24",
+    "after_sha256": "cffc783f6abd6d0b6ec32410024c7eb0232c643a0cf03b125953b0a5448f3680",
+    "change": "reference to the removed licence note replaced by the open-question statement"
+   },
+   {
+    "path": "docs/REPRODUCIBILITY.md",
+    "before_sha256": "a8f7e2e0bafe1f4da885ab8856b2e4f8e55f07920dfc73f2fc3f7fd1cb3d2ead",
+    "after_sha256": "67c02ee9c13a94ed3348a955fbb821efa3414b1af325f210a63509907dd9d922",
+    "change": "summary-tool command; T7 scope described for the trimmed cohort_1062"
+   },
+   {
+    "path": "docs/STATISTICAL_METHODS.md",
+    "before_sha256": "f9938b542d1604f64c0c4e60f396889fb2c1edff44af8a91337e376df999b98a",
+    "after_sha256": "2bf44a2df9f9a36261bc73a2c7526c9622df7b57e9327099465eef4c177b40f6",
+    "change": "cohort_1062 folder described as the two recount files; OLD_VS_EXPANDED_RESULTS.csv line removed"
+   },
+   {
+    "path": "models/MODELS.md",
+    "before_sha256": "c1fae7b49ed70f09cf62e9bddf3108ef141416ea63900ffd5a8ee3f89f37c9ee",
+    "after_sha256": "cdba2aa981736c48e7c3ae8fe2989557e2cb7f1762d351b7e7887ac8f787e38f",
+    "change": "top_k row reworded; effective top_k per checkpoint added"
+   },
+   {
+    "path": "tools/make_tables_figures.py",
+    "before_sha256": "7eba78bbb241dba8631f2c304ecd4a592e1b20ca16637ee5c8ab9e2f231d8dfb",
+    "after_sha256": "d50fe8a105bea8b7767b655a02957eca54e20f862effaea15669cd29df19396d",
+    "change": "cohort 1117 only (--compare and cohort 1062 removed: the 1062 inputs are no longer in the repository); docstring says the outputs are summary views, not the paper's figures"
+   },
+   {
+    "path": "dataset/MANIFEST_1117_RELEASE_PATHS.csv",
+    "before_sha256": "658aba10f8702895ad124438bbb21de29c123d7180deac58bc816121e85f517b",
+    "after_sha256": "a6b5d61519f92ac09122ab0d79441d7f9df172efae992182aa26369f7e01f5af",
+    "change": "cohort label 'MILU-1062' -> 'initial-1062' x1062; no other cell changed"
+   },
+   {
+    "path": "dataset/DATASET.md",
+    "before_sha256": "b914bfec2af9646f5d6e006077b76cc63e9a6349a000d3dab26d723489477786",
+    "after_sha256": "bb19a840609833ea31a4e4809721546ec4e8e499f69637910fe1aa397f18d4a2",
+    "change": "values of the manifest's cohort column stated"
+   },
+   {
+    "path": "docs/PAPER_MAP.md",
+    "before_sha256": "5e3d04d95ddfbe491fdea8cf55a661f760c4d99ceee85554c399fa367b123c8e",
+    "after_sha256": "4d49457e24ec6e67f6266244260ce9ee68308027a48b47fb5c771886e909610d",
+    "change": "Table 9 row: subset columns mapped to L/FACTOR_AGREEMENT_100.csv (block Human-100, prompt wording minus seed at T0.7 and T1.0)"
+   },
+   {
+    "path": "docs/PAPER_MAP.md",
+    "before_sha256": "4d49457e24ec6e67f6266244260ce9ee68308027a48b47fb5c771886e909610d",
+    "after_sha256": "a35eaf6df121cfdd806c5a59da96ab3cb79aa6e94985a55dc1de665829dd3b20",
+    "change": "figure rows renumbered after the paper dropped a schematic figure: Figure 1 schematic; Figures 3, 4, 5 -> 2, 3, 4"
+   }
+  ],
+  "regenerated": [
+   "SHA256SUMS.txt"
+  ]
+ }
+}

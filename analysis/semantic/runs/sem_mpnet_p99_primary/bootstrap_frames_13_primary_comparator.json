@@ -1,0 +1,26 @@
+{
+ "cohort": "1117",
+ "script": "13_primary_comparator.py",
+ "calls": [
+  {
+   "caller": "13_primary_comparator.py:38:lec_boot",
+   "frame": "explicit k=22 (leave-one-lecture-out refit)",
+   "n_calls": 1656
+  },
+  {
+   "caller": "13_primary_comparator.py:58:<module>",
+   "frame": "23-lecture frame (complete 1,117-slide cohort)",
+   "n_calls": 18
+  },
+  {
+   "caller": "cclib.py:279:<lambda>",
+   "frame": "23-lecture frame (complete 1,117-slide cohort)",
+   "n_calls": 6
+  },
+  {
+   "caller": "cclib.py:297:contrasts",
+   "frame": "23-lecture frame (complete 1,117-slide cohort)",
+   "n_calls": 18
+  }
+ ]
+}

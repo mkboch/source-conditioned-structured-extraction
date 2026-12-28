@@ -1,0 +1,25 @@
+{
+ "script": "13_primary_comparator.py",
+ "matcher": "semantic",
+ "items": "primary",
+ "encoder": "mpnet",
+ "percentile": "p95",
+ "tau": {
+  "concepts": {
+   "item": 0.30812496064580563
+  },
+  "triples": {
+   "item": 0.3307643866058868,
+   "s": 0.2845263234497559,
+   "p": 0.44502129482719793,
+   "o": 0.270222087724697
+  }
+ },
+ "raw_dot": false,
+ "seconds": 26.0,
+ "set_index_calls": 18,
+ "jacc_calls": {
+  "concepts": 29152,
+  "triples": 29650
+ }
+}

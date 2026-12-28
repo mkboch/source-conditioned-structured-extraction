@@ -1,0 +1,94 @@
+records_file,role,n_records_in_file
+complete_cohort_extension/generation/lecture20/Gemma-4-31B__final_P0_rel1024/records.jsonl,Lecture 20 records (only task triples used),165
+complete_cohort_extension/generation/lecture20/Gemma-4-31B__final_P1_rel1024/records.jsonl,Lecture 20 records,55
+complete_cohort_extension/generation/lecture20/Gemma-4-31B__final_P2_rel1024/records.jsonl,Lecture 20 records,55
+complete_cohort_extension/generation/lecture20/Gemma-4-31B__final_stoch_s20260821_rel1024/records.jsonl,Lecture 20 records,55
+complete_cohort_extension/generation/lecture20/Gemma-4-31B__final_stoch_s20260822_rel1024/records.jsonl,Lecture 20 records,55
+complete_cohort_extension/generation/lecture20/Gemma-4-31B__final_stoch_s20260823_rel1024/records.jsonl,Lecture 20 records,55
+complete_cohort_extension/generation/lecture20/Gemma-4-31B__p1_mm/records.jsonl,Lecture 20 records,55
+complete_cohort_extension/generation/lecture20/Gemma-4-31B__p2_mm/records.jsonl,Lecture 20 records,55
+complete_cohort_extension/generation/lecture20/Gemma-4-31B__stoch_seed20260821/records.jsonl,Lecture 20 records,55
+complete_cohort_extension/generation/lecture20/Gemma-4-31B__stoch_seed20260822/records.jsonl,Lecture 20 records,55
+complete_cohort_extension/generation/lecture20/Gemma-4-31B__stoch_seed20260823/records.jsonl,Lecture 20 records,55
+complete_cohort_extension/generation/lecture20/Gemma-4-31B__v2_full1062_P0_512/full1062/records.jsonl,Lecture 20 records,330
+complete_cohort_extension/generation/lecture20/InternVL3-14B__final_P0_rel1024/records.jsonl,Lecture 20 records (only task triples used),165
+complete_cohort_extension/generation/lecture20/InternVL3-14B__final_P1_rel1024/records.jsonl,Lecture 20 records,55
+complete_cohort_extension/generation/lecture20/InternVL3-14B__final_P2_rel1024/records.jsonl,Lecture 20 records,55
+complete_cohort_extension/generation/lecture20/InternVL3-14B__final_stoch_s20260821_rel1024/records.jsonl,Lecture 20 records,55
+complete_cohort_extension/generation/lecture20/InternVL3-14B__final_stoch_s20260822_rel1024/records.jsonl,Lecture 20 records,55
+complete_cohort_extension/generation/lecture20/InternVL3-14B__final_stoch_s20260823_rel1024/records.jsonl,Lecture 20 records,55
+complete_cohort_extension/generation/lecture20/InternVL3-14B__p1_mm/records.jsonl,Lecture 20 records,55
+complete_cohort_extension/generation/lecture20/InternVL3-14B__p2_mm/records.jsonl,Lecture 20 records,55
+complete_cohort_extension/generation/lecture20/InternVL3-14B__stoch_seed20260821/records.jsonl,Lecture 20 records,55
+complete_cohort_extension/generation/lecture20/InternVL3-14B__stoch_seed20260822/records.jsonl,Lecture 20 records,55
+complete_cohort_extension/generation/lecture20/InternVL3-14B__stoch_seed20260823/records.jsonl,Lecture 20 records,55
+complete_cohort_extension/generation/lecture20/InternVL3-14B__v2_full1062_P0_512/full1062/records.jsonl,Lecture 20 records,330
+complete_cohort_extension/generation/lecture20/Qwen3-VL-32B-Instruct__A_qwen_rel512_IMG/records.jsonl,Lecture 20 records,55
+complete_cohort_extension/generation/lecture20/Qwen3-VL-32B-Instruct__A_qwen_rel512_MM/records.jsonl,Lecture 20 records,55
+complete_cohort_extension/generation/lecture20/Qwen3-VL-32B-Instruct__A_qwen_rel512_TX/records.jsonl,Lecture 20 records,55
+complete_cohort_extension/generation/lecture20/Qwen3-VL-32B-Instruct__final_P0_con512/records.jsonl,Lecture 20 records (only task concepts used),165
+complete_cohort_extension/generation/lecture20/Qwen3-VL-32B-Instruct__final_P0_rel1024/records.jsonl,Lecture 20 records (only task triples used),165
+complete_cohort_extension/generation/lecture20/Qwen3-VL-32B-Instruct__qwen_P0_repeat_concepts512_MM/records.jsonl,Lecture 20 records,55
+complete_cohort_extension/generation/lecture20/Qwen3-VL-32B-Instruct__qwen_P0_repeat_relations1024_MM/records.jsonl,Lecture 20 records,55
+complete_cohort_extension/generation/lecture20/Qwen3-VL-32B-Instruct__qwen_P1_concepts512_MM/records.jsonl,Lecture 20 records,55
+complete_cohort_extension/generation/lecture20/Qwen3-VL-32B-Instruct__qwen_P1_relations1024_MM/records.jsonl,Lecture 20 records,55
+complete_cohort_extension/generation/lecture20/Qwen3-VL-32B-Instruct__qwen_P2_concepts512_MM/records.jsonl,Lecture 20 records,55
+complete_cohort_extension/generation/lecture20/Qwen3-VL-32B-Instruct__qwen_P2_relations1024_MM/records.jsonl,Lecture 20 records,55
+complete_cohort_extension/generation/lecture20/Qwen3-VL-32B-Instruct__qwen_S20260821_concepts512_MM/records.jsonl,Lecture 20 records,55
+complete_cohort_extension/generation/lecture20/Qwen3-VL-32B-Instruct__qwen_S20260821_relations1024_MM/records.jsonl,Lecture 20 records,55
+complete_cohort_extension/generation/lecture20/Qwen3-VL-32B-Instruct__qwen_S20260822_concepts512_MM/records.jsonl,Lecture 20 records,55
+complete_cohort_extension/generation/lecture20/Qwen3-VL-32B-Instruct__qwen_S20260822_relations1024_MM/records.jsonl,Lecture 20 records,55
+complete_cohort_extension/generation/lecture20/Qwen3-VL-32B-Instruct__qwen_S20260823_concepts512_MM/records.jsonl,Lecture 20 records,55
+complete_cohort_extension/generation/lecture20/Qwen3-VL-32B-Instruct__qwen_S20260823_relations1024_MM/records.jsonl,Lecture 20 records,55
+experiment_v2/results_full1062_gemma4_31b/full1062/records.jsonl,records file (the cohort harness appends its Lecture 20 records in memory),6372
+experiment_v2/results_full1062_internvl3_14b/full1062/records.jsonl,records file (the cohort harness appends its Lecture 20 records in memory),6372
+experiment_v3_main/results/final_task_specific/merged/Gemma-4-31B.jsonl,records file (the cohort harness appends its Lecture 20 records in memory),6372
+experiment_v3_main/results/final_task_specific/merged/InternVL3-14B.jsonl,records file (the cohort harness appends its Lecture 20 records in memory),6372
+experiment_v3_main/results/final_task_specific/merged/Qwen3-VL-32B-Instruct.jsonl,records file (the cohort harness appends its Lecture 20 records in memory),6372
+experiment_v3_main/results/final_task_specific/stageC_gemma4_31b_P1_relations1024_MM/records.jsonl,records file (the cohort harness appends its Lecture 20 records in memory),1062
+experiment_v3_main/results/final_task_specific/stageC_gemma4_31b_P2_relations1024_MM/records.jsonl,records file (the cohort harness appends its Lecture 20 records in memory),1062
+experiment_v3_main/results/final_task_specific/stageC_internvl3_14b_P1_relations1024_MM/records.jsonl,records file (the cohort harness appends its Lecture 20 records in memory),1062
+experiment_v3_main/results/final_task_specific/stageC_internvl3_14b_P2_relations1024_MM/records.jsonl,records file (the cohort harness appends its Lecture 20 records in memory),1062
+experiment_v3_main/results/final_task_specific/stageD_gemma4_31b_seed20260821_relations1024_MM/records.jsonl,records file (the cohort harness appends its Lecture 20 records in memory),1062
+experiment_v3_main/results/final_task_specific/stageD_gemma4_31b_seed20260822_relations1024_MM/records.jsonl,records file (the cohort harness appends its Lecture 20 records in memory),1062
+experiment_v3_main/results/final_task_specific/stageD_gemma4_31b_seed20260823_relations1024_MM/records.jsonl,records file (the cohort harness appends its Lecture 20 records in memory),1062
+experiment_v3_main/results/final_task_specific/stageD_internvl3_14b_seed20260821_relations1024_MM/records.jsonl,records file (the cohort harness appends its Lecture 20 records in memory),1062
+experiment_v3_main/results/final_task_specific/stageD_internvl3_14b_seed20260822_relations1024_MM/records.jsonl,records file (the cohort harness appends its Lecture 20 records in memory),1062
+experiment_v3_main/results/final_task_specific/stageD_internvl3_14b_seed20260823_relations1024_MM/records.jsonl,records file (the cohort harness appends its Lecture 20 records in memory),1062
+experiment_v3_main/results/qwen_axis_completion_20260903/qwen_P0_repeat_concepts512_MM/records.jsonl,records file (the cohort harness appends its Lecture 20 records in memory),1062
+experiment_v3_main/results/qwen_axis_completion_20260903/qwen_P0_repeat_relations1024_MM/records.jsonl,records file (the cohort harness appends its Lecture 20 records in memory),1062
+experiment_v3_main/results/qwen_axis_completion_20260903/qwen_P1_concepts512_MM/records.jsonl,records file (the cohort harness appends its Lecture 20 records in memory),1062
+experiment_v3_main/results/qwen_axis_completion_20260903/qwen_P1_relations1024_MM/records.jsonl,records file (the cohort harness appends its Lecture 20 records in memory),1062
+experiment_v3_main/results/qwen_axis_completion_20260903/qwen_P2_concepts512_MM/records.jsonl,records file (the cohort harness appends its Lecture 20 records in memory),1062
+experiment_v3_main/results/qwen_axis_completion_20260903/qwen_P2_relations1024_MM/records.jsonl,records file (the cohort harness appends its Lecture 20 records in memory),1062
+experiment_v3_main/results/qwen_axis_completion_20260903/qwen_S20260821_concepts512_MM/records.jsonl,records file (the cohort harness appends its Lecture 20 records in memory),1062
+experiment_v3_main/results/qwen_axis_completion_20260903/qwen_S20260821_relations1024_MM/records.jsonl,records file (the cohort harness appends its Lecture 20 records in memory),1062
+experiment_v3_main/results/qwen_axis_completion_20260903/qwen_S20260822_concepts512_MM/records.jsonl,records file (the cohort harness appends its Lecture 20 records in memory),1062
+experiment_v3_main/results/qwen_axis_completion_20260903/qwen_S20260822_relations1024_MM/records.jsonl,records file (the cohort harness appends its Lecture 20 records in memory),1062
+experiment_v3_main/results/qwen_axis_completion_20260903/qwen_S20260823_concepts512_MM/records.jsonl,records file (the cohort harness appends its Lecture 20 records in memory),1062
+experiment_v3_main/results/qwen_axis_completion_20260903/qwen_S20260823_relations1024_MM/records.jsonl,records file (the cohort harness appends its Lecture 20 records in memory),1062
+experiment_v3_main/results/stage2_full1062/gemma4_31b_p1_MM/records.jsonl,records file (the cohort harness appends its Lecture 20 records in memory),2124
+experiment_v3_main/results/stage2_full1062/gemma4_31b_p2_MM/records.jsonl,records file (the cohort harness appends its Lecture 20 records in memory),2124
+experiment_v3_main/results/stage2_full1062/internvl3_14b_p1_MM/records.jsonl,records file (the cohort harness appends its Lecture 20 records in memory),2124
+experiment_v3_main/results/stage2_full1062/internvl3_14b_p2_MM/records.jsonl,records file (the cohort harness appends its Lecture 20 records in memory),2124
+experiment_v3_main/results/stage4_full1062/gemma4_31b_seed20260821_MM/records.jsonl,records file (the cohort harness appends its Lecture 20 records in memory),2124
+experiment_v3_main/results/stage4_full1062/gemma4_31b_seed20260822_MM/records.jsonl,records file (the cohort harness appends its Lecture 20 records in memory),2124
+experiment_v3_main/results/stage4_full1062/gemma4_31b_seed20260823_MM/records.jsonl,records file (the cohort harness appends its Lecture 20 records in memory),2124
+experiment_v3_main/results/stage4_full1062/internvl3_14b_seed20260821_MM/records.jsonl,records file (the cohort harness appends its Lecture 20 records in memory),2124
+experiment_v3_main/results/stage4_full1062/internvl3_14b_seed20260822_MM/records.jsonl,records file (the cohort harness appends its Lecture 20 records in memory),2124
+experiment_v3_main/results/stage4_full1062/internvl3_14b_seed20260823_MM/records.jsonl,records file (the cohort harness appends its Lecture 20 records in memory),2124
+stage3_expansion_2026_11/experiments/A_qwen512/IMG/records.jsonl,records file (the cohort harness appends its Lecture 20 records in memory),1062
+stage3_expansion_2026_11/experiments/A_qwen512/MM/records.jsonl,records file (the cohort harness appends its Lecture 20 records in memory),1062
+stage3_expansion_2026_11/experiments/A_qwen512/TX/records.jsonl,records file (the cohort harness appends its Lecture 20 records in memory),1062
+stage3_expansion_2026_11/experiments/B_temperature/B_T1.0_G_concepts_s20260821/records.jsonl,records file,100
+stage3_expansion_2026_11/experiments/B_temperature/B_T1.0_G_concepts_s20260822/records.jsonl,records file,100
+stage3_expansion_2026_11/experiments/B_temperature/B_T1.0_G_triples_s20260821/records.jsonl,records file,100
+stage3_expansion_2026_11/experiments/B_temperature/B_T1.0_G_triples_s20260822/records.jsonl,records file,100
+stage3_expansion_2026_11/experiments/B_temperature/B_T1.0_I_concepts_s20260821/records.jsonl,records file,100
+stage3_expansion_2026_11/experiments/B_temperature/B_T1.0_I_concepts_s20260822/records.jsonl,records file,100
+stage3_expansion_2026_11/experiments/B_temperature/B_T1.0_I_triples_s20260821/records.jsonl,records file,100
+stage3_expansion_2026_11/experiments/B_temperature/B_T1.0_I_triples_s20260822/records.jsonl,records file,100
+stage3_expansion_2026_11/experiments/B_temperature/B_T1.0_Q_concepts_s20260821/records.jsonl,records file,100
+stage3_expansion_2026_11/experiments/B_temperature/B_T1.0_Q_concepts_s20260822/records.jsonl,records file,100
+stage3_expansion_2026_11/experiments/B_temperature/B_T1.0_Q_triples_s20260821/records.jsonl,records file,100
+stage3_expansion_2026_11/experiments/B_temperature/B_T1.0_Q_triples_s20260822/records.jsonl,records file,100

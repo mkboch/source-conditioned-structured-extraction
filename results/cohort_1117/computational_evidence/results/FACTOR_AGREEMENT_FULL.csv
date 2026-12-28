@@ -1,0 +1,48 @@
+block,model,task,factor,n_pairs_averaged,N_common_slides,mean_disagreement_common,ci95_low,ci95_high,N_each_pair_full_eligibility,mean_disagreement_full_eligibility
+full1117,InternVL3-14B,concepts,source: remove image (MM vs TX),1,1052,0.6532,0.6126,0.6921,1104,0.6598
+full1117,InternVL3-14B,concepts,source: remove transcript (MM vs IMG),1,1052,0.7496,0.7289,0.7711,1107,0.7505
+full1117,InternVL3-14B,concepts,source: unimodal swap (TX vs IMG),1,1052,0.905,0.8891,0.9197,1096,0.9066
+full1117,InternVL3-14B,concepts,"model (focal vs each other model, MM P0 greedy)",2,1052,0.7151,0.6948,0.7345,1098/1075,0.7189
+full1117,InternVL3-14B,concepts,"prompt wording (P0/P1/P2, greedy)",3,1052,0.4453,0.4189,0.4726,1110/1110/1108,0.4516
+full1117,InternVL3-14B,concepts,decoding: greedy vs sampled T0.7,3,1052,0.4891,0.468,0.5089,1106/1109/1109,0.4935
+full1117,InternVL3-14B,concepts,seed at T0.7,3,1052,0.5788,0.5567,0.5995,1107/1107/1110,0.5836
+full1117,InternVL3-14B,relations,source: remove image (MM vs TX),1,1061,0.8746,0.8603,0.8875,1107,0.8734
+full1117,InternVL3-14B,relations,source: remove transcript (MM vs IMG),1,1061,0.9184,0.8967,0.9402,1108,0.9168
+full1117,InternVL3-14B,relations,source: unimodal swap (TX vs IMG),1,1061,0.9983,0.997,0.9992,1100,0.9984
+full1117,InternVL3-14B,relations,"model (focal vs each other model, MM P0 greedy)",2,1061,0.9146,0.9027,0.9255,1109/1100,0.9152
+full1117,InternVL3-14B,relations,"prompt wording (P0/P1/P2, greedy)",3,1061,0.6663,0.6473,0.6848,1110/1107/1098,0.6683
+full1117,InternVL3-14B,relations,decoding: greedy vs sampled T0.7,3,1061,0.7982,0.7829,0.8137,1106/1102/1110,0.7987
+full1117,InternVL3-14B,relations,seed at T0.7,3,1061,0.8636,0.8496,0.8777,1098/1104/1101,0.8641
+full1117,InternVL3-14B,relations,"budget 512 vs 1,024 (both valid)",1,own eligibility 1058 (not matched),0.0,0.0,0.0,1058,0.0
+full1117,Gemma-4-31B,concepts,source: remove image (MM vs TX),1,1042,0.5456,0.5213,0.5691,1082,0.5484
+full1117,Gemma-4-31B,concepts,source: remove transcript (MM vs IMG),1,1042,0.6729,0.6478,0.7003,1083,0.6727
+full1117,Gemma-4-31B,concepts,source: unimodal swap (TX vs IMG),1,1042,0.8841,0.8702,0.8976,1074,0.8855
+full1117,Gemma-4-31B,concepts,"model (focal vs each other model, MM P0 greedy)",2,1042,0.7141,0.6942,0.7336,1098/1071,0.7153
+full1117,Gemma-4-31B,concepts,"prompt wording (P0/P1/P2, greedy)",3,1042,0.2696,0.2548,0.2846,1088/1083/1082,0.273
+full1117,Gemma-4-31B,concepts,decoding: greedy vs sampled T0.7,3,1042,0.1725,0.1618,0.1837,1091/1091/1088,0.174
+full1117,Gemma-4-31B,concepts,seed at T0.7,3,1042,0.2243,0.2119,0.2371,1090/1088/1088,0.2251
+full1117,Gemma-4-31B,relations,source: remove image (MM vs TX),1,1076,0.8327,0.8185,0.8452,1110,0.8347
+full1117,Gemma-4-31B,relations,source: remove transcript (MM vs IMG),1,1076,0.8535,0.8216,0.8842,1099,0.8539
+full1117,Gemma-4-31B,relations,source: unimodal swap (TX vs IMG),1,1076,0.9978,0.997,0.9984,1102,0.9978
+full1117,Gemma-4-31B,relations,"model (focal vs each other model, MM P0 greedy)",2,1076,0.9187,0.9081,0.9284,1109/1097,0.9196
+full1117,Gemma-4-31B,relations,"prompt wording (P0/P1/P2, greedy)",3,1076,0.6573,0.6378,0.678,1110/1100/1103,0.6589
+full1117,Gemma-4-31B,relations,decoding: greedy vs sampled T0.7,3,1076,0.4859,0.4638,0.5084,1104/1104/1107,0.4901
+full1117,Gemma-4-31B,relations,seed at T0.7,3,1076,0.5733,0.549,0.5974,1102/1104/1104,0.5772
+full1117,Gemma-4-31B,relations,"budget 512 vs 1,024 (both valid)",1,own eligibility 1031 (not matched),0.0,0.0,0.0,1031,0.0
+full1117,Qwen3-VL-32B-Instruct,concepts,source: remove image (MM vs TX),1,988,0.7148,0.6886,0.7421,1055,0.7236
+full1117,Qwen3-VL-32B-Instruct,concepts,source: remove transcript (MM vs IMG),1,988,0.8016,0.7851,0.8182,1059,0.8001
+full1117,Qwen3-VL-32B-Instruct,concepts,source: unimodal swap (TX vs IMG),1,988,0.9305,0.9199,0.941,1050,0.9322
+full1117,Qwen3-VL-32B-Instruct,concepts,"model (focal vs each other model, MM P0 greedy)",2,988,0.7295,0.7125,0.7472,1075/1071,0.735
+full1117,Qwen3-VL-32B-Instruct,concepts,"prompt wording (P0/P1/P2, greedy)",3,988,0.5215,0.4995,0.5441,1073/1029/1041,0.5268
+full1117,Qwen3-VL-32B-Instruct,concepts,decoding: greedy vs sampled T0.7,3,988,0.386,0.3695,0.4036,1054/1056/1061,0.3896
+full1117,Qwen3-VL-32B-Instruct,concepts,seed at T0.7,3,988,0.4605,0.4424,0.4792,1052/1056/1058,0.4633
+full1117,Qwen3-VL-32B-Instruct,concepts,deterministic rerun (noise floor),1,988,0.0,0.0,0.0,1063,0.0
+full1117,Qwen3-VL-32B-Instruct,relations,source: remove image (MM vs TX),1,1031,0.8632,0.8492,0.8771,1089,0.8687
+full1117,Qwen3-VL-32B-Instruct,relations,source: remove transcript (MM vs IMG),1,1031,0.9869,0.9838,0.9898,1094,0.9865
+full1117,Qwen3-VL-32B-Instruct,relations,source: unimodal swap (TX vs IMG),1,1031,0.9995,0.9991,0.9998,1057,0.9995
+full1117,Qwen3-VL-32B-Instruct,relations,"model (focal vs each other model, MM P0 greedy)",2,1031,0.9262,0.917,0.9354,1100/1097,0.9282
+full1117,Qwen3-VL-32B-Instruct,relations,"prompt wording (P0/P1/P2, greedy)",3,1031,0.7199,0.7011,0.7374,1098/1091/1094,0.7245
+full1117,Qwen3-VL-32B-Instruct,relations,decoding: greedy vs sampled T0.7,3,1031,0.6408,0.617,0.6648,1092/1094/1096,0.643
+full1117,Qwen3-VL-32B-Instruct,relations,seed at T0.7,3,1031,0.7243,0.7004,0.7476,1095/1093/1096,0.7263
+full1117,Qwen3-VL-32B-Instruct,relations,deterministic rerun (noise floor),1,1031,0.0,0.0,0.0,1096,0.0
+full1117,Qwen3-VL-32B-Instruct,relations,"budget 512 vs 1,024 (both valid)",1,own eligibility 876 (not matched),0.0,0.0,0.0,876,0.0

@@ -1,0 +1,9 @@
+{
+ "frozen_utc": "2026-11-24T19:21:37Z",
+ "purpose": "Fixed entity queries for a label-free graph-query ANSWER-CONSISTENCY diagnostic (added during revision). Measures whether configurations return different answers; makes NO correctness or utility claim.",
+ "selection_rule": "Generic medical-imaging curriculum vocabulary written down before any query was evaluated; not derived from model outputs, transcripts or source-comparison results; not tuned afterwards.",
+ "matching_rule": "query matches an entity iff the normalized query (frozen v3_metrics.normalize_text) occurs as a whole-token subsequence of the normalized entity string (concept term; triple subject or object).",
+ "comparison_rule": "for each configuration pair, only slides technically valid in BOTH configurations contribute, so validity differences cannot create answer differences; queries whose answer sets are empty in both configurations are skipped.",
+ "n_queries": 30,
+ "source_file_sha256": "fe9e1da6ec0986efcc8f1313abf21ec5c42de44f69dd9c8403714fc9fa7771e8"
+}

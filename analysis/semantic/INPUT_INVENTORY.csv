@@ -1,0 +1,72 @@
+analysis,model,task,condition,cohort,records_file,n_slides_with_record,n_lecture20,n_valid,n_invalid,n_valid_empty
+source/model contrasts (13) + factors (11),InternVL3-14B,concepts,MM|P0|greedy,1117,experiment_v3_main/results/final_task_specific/merged/InternVL3-14B.jsonl,1117,55,1116,1,8
+source/model contrasts (13) + factors (11),InternVL3-14B,concepts,TX|P0|greedy,1117,experiment_v3_main/results/final_task_specific/merged/InternVL3-14B.jsonl,1117,55,1113,4,41
+source/model contrasts (13) + factors (11),InternVL3-14B,concepts,IMG|P0|greedy,1117,experiment_v3_main/results/final_task_specific/merged/InternVL3-14B.jsonl,1117,55,1116,1,40
+factors (11),InternVL3-14B,concepts,MM|P1|greedy,1117,experiment_v3_main/results/stage2_full1062/internvl3_14b_p1_MM/records.jsonl,1117,55,1116,1,9
+factors (11),InternVL3-14B,concepts,MM|P2|greedy,1117,experiment_v3_main/results/stage2_full1062/internvl3_14b_p2_MM/records.jsonl,1117,55,1116,1,10
+factors (11),InternVL3-14B,concepts,MM|P0|T0.7|S1,1117,experiment_v3_main/results/stage4_full1062/internvl3_14b_seed20260821_MM/records.jsonl,1117,55,1114,3,9
+factors (11),InternVL3-14B,concepts,MM|P0|T0.7|S2,1117,experiment_v3_main/results/stage4_full1062/internvl3_14b_seed20260822_MM/records.jsonl,1117,55,1116,1,9
+factors (11),InternVL3-14B,concepts,MM|P0|T0.7|S3,1117,experiment_v3_main/results/stage4_full1062/internvl3_14b_seed20260823_MM/records.jsonl,1117,55,1115,2,6
+"factors (11), Human-100 block",InternVL3-14B,concepts,MM|P0|T1.0|S1,Human-100,stage3_expansion_2026_11/experiments/B_temperature/B_T1.0_I_concepts_s20260821/records.jsonl,100,0,99,1,0
+"factors (11), Human-100 block",InternVL3-14B,concepts,MM|P0|T1.0|S2,Human-100,stage3_expansion_2026_11/experiments/B_temperature/B_T1.0_I_concepts_s20260822/records.jsonl,100,0,100,0,1
+source/model contrasts (13) + factors (11),InternVL3-14B,relations,MM|P0|greedy,1117,experiment_v3_main/results/final_task_specific/merged/InternVL3-14B.jsonl,1117,55,1116,1,6
+source/model contrasts (13) + factors (11),InternVL3-14B,relations,TX|P0|greedy,1117,experiment_v3_main/results/final_task_specific/merged/InternVL3-14B.jsonl,1117,55,1114,3,31
+source/model contrasts (13) + factors (11),InternVL3-14B,relations,IMG|P0|greedy,1117,experiment_v3_main/results/final_task_specific/merged/InternVL3-14B.jsonl,1117,55,1111,6,198
+factors (11),InternVL3-14B,relations,MM|P1|greedy,1117,experiment_v3_main/results/final_task_specific/stageC_internvl3_14b_P1_relations1024_MM/records.jsonl,1117,55,1116,1,19
+factors (11),InternVL3-14B,relations,MM|P2|greedy,1117,experiment_v3_main/results/final_task_specific/stageC_internvl3_14b_P2_relations1024_MM/records.jsonl,1117,55,1112,5,19
+factors (11),InternVL3-14B,relations,MM|P0|T0.7|S1,1117,experiment_v3_main/results/final_task_specific/stageD_internvl3_14b_seed20260821_relations1024_MM/records.jsonl,1117,55,1111,6,11
+factors (11),InternVL3-14B,relations,MM|P0|T0.7|S2,1117,experiment_v3_main/results/final_task_specific/stageD_internvl3_14b_seed20260822_relations1024_MM/records.jsonl,1117,55,1108,9,9
+factors (11),InternVL3-14B,relations,MM|P0|T0.7|S3,1117,experiment_v3_main/results/final_task_specific/stageD_internvl3_14b_seed20260823_relations1024_MM/records.jsonl,1117,55,1115,2,12
+"factors (11), budget block",InternVL3-14B,relations,MM|P0|greedy|budget512,1117,experiment_v2/results_full1062_internvl3_14b/full1062/records.jsonl,1117,55,1064,53,6
+"factors (11), budget block",InternVL3-14B,relations,TX|P0|greedy|budget512,1117,experiment_v2/results_full1062_internvl3_14b/full1062/records.jsonl,1117,55,992,125,31
+"factors (11), budget block",InternVL3-14B,relations,IMG|P0|greedy|budget512,1117,experiment_v2/results_full1062_internvl3_14b/full1062/records.jsonl,1117,55,1074,43,198
+"factors (11), Human-100 block",InternVL3-14B,relations,MM|P0|T1.0|S1,Human-100,stage3_expansion_2026_11/experiments/B_temperature/B_T1.0_I_triples_s20260821/records.jsonl,100,0,99,1,0
+"factors (11), Human-100 block",InternVL3-14B,relations,MM|P0|T1.0|S2,Human-100,stage3_expansion_2026_11/experiments/B_temperature/B_T1.0_I_triples_s20260822/records.jsonl,100,0,100,0,0
+source/model contrasts (13) + factors (11),Gemma-4-31B,concepts,MM|P0|greedy,1117,experiment_v3_main/results/final_task_specific/merged/Gemma-4-31B.jsonl,1117,55,1106,11,12
+source/model contrasts (13) + factors (11),Gemma-4-31B,concepts,TX|P0|greedy,1117,experiment_v3_main/results/final_task_specific/merged/Gemma-4-31B.jsonl,1117,55,1099,18,26
+source/model contrasts (13) + factors (11),Gemma-4-31B,concepts,IMG|P0|greedy,1117,experiment_v3_main/results/final_task_specific/merged/Gemma-4-31B.jsonl,1117,55,1100,17,26
+factors (11),Gemma-4-31B,concepts,MM|P1|greedy,1117,experiment_v3_main/results/stage2_full1062/gemma4_31b_p1_MM/records.jsonl,1117,55,1106,11,12
+factors (11),Gemma-4-31B,concepts,MM|P2|greedy,1117,experiment_v3_main/results/stage2_full1062/gemma4_31b_p2_MM/records.jsonl,1117,55,1095,22,9
+factors (11),Gemma-4-31B,concepts,MM|P0|T0.7|S1,1117,experiment_v3_main/results/stage4_full1062/gemma4_31b_seed20260821_MM/records.jsonl,1117,55,1108,9,12
+factors (11),Gemma-4-31B,concepts,MM|P0|T0.7|S2,1117,experiment_v3_main/results/stage4_full1062/gemma4_31b_seed20260822_MM/records.jsonl,1117,55,1108,9,12
+factors (11),Gemma-4-31B,concepts,MM|P0|T0.7|S3,1117,experiment_v3_main/results/stage4_full1062/gemma4_31b_seed20260823_MM/records.jsonl,1117,55,1103,14,13
+"factors (11), Human-100 block",Gemma-4-31B,concepts,MM|P0|T1.0|S1,Human-100,stage3_expansion_2026_11/experiments/B_temperature/B_T1.0_G_concepts_s20260821/records.jsonl,100,0,100,0,0
+"factors (11), Human-100 block",Gemma-4-31B,concepts,MM|P0|T1.0|S2,Human-100,stage3_expansion_2026_11/experiments/B_temperature/B_T1.0_G_concepts_s20260822/records.jsonl,100,0,100,0,0
+source/model contrasts (13) + factors (11),Gemma-4-31B,relations,MM|P0|greedy,1117,experiment_v3_main/results/final_task_specific/merged/Gemma-4-31B.jsonl,1117,55,1111,6,4
+source/model contrasts (13) + factors (11),Gemma-4-31B,relations,TX|P0|greedy,1117,experiment_v3_main/results/final_task_specific/merged/Gemma-4-31B.jsonl,1117,55,1117,0,19
+source/model contrasts (13) + factors (11),Gemma-4-31B,relations,IMG|P0|greedy,1117,experiment_v3_main/results/final_task_specific/merged/Gemma-4-31B.jsonl,1117,55,1105,12,45
+factors (11),Gemma-4-31B,relations,MM|P1|greedy,1117,experiment_v3_main/results/final_task_specific/stageC_gemma4_31b_P1_relations1024_MM/records.jsonl,1117,55,1112,5,1
+factors (11),Gemma-4-31B,relations,MM|P2|greedy,1117,experiment_v3_main/results/final_task_specific/stageC_gemma4_31b_P2_relations1024_MM/records.jsonl,1117,55,1105,12,3
+factors (11),Gemma-4-31B,relations,MM|P0|T0.7|S1,1117,experiment_v3_main/results/final_task_specific/stageD_gemma4_31b_seed20260821_relations1024_MM/records.jsonl,1117,55,1106,11,2
+factors (11),Gemma-4-31B,relations,MM|P0|T0.7|S2,1117,experiment_v3_main/results/final_task_specific/stageD_gemma4_31b_seed20260822_relations1024_MM/records.jsonl,1117,55,1109,8,4
+factors (11),Gemma-4-31B,relations,MM|P0|T0.7|S3,1117,experiment_v3_main/results/final_task_specific/stageD_gemma4_31b_seed20260823_relations1024_MM/records.jsonl,1117,55,1112,5,5
+"factors (11), budget block",Gemma-4-31B,relations,MM|P0|greedy|budget512,1117,experiment_v2/results_full1062_gemma4_31b/full1062/records.jsonl,1117,55,1035,82,4
+"factors (11), budget block",Gemma-4-31B,relations,TX|P0|greedy|budget512,1117,experiment_v2/results_full1062_gemma4_31b/full1062/records.jsonl,1117,55,1011,106,19
+"factors (11), budget block",Gemma-4-31B,relations,IMG|P0|greedy|budget512,1117,experiment_v2/results_full1062_gemma4_31b/full1062/records.jsonl,1117,55,1053,64,45
+"factors (11), Human-100 block",Gemma-4-31B,relations,MM|P0|T1.0|S1,Human-100,stage3_expansion_2026_11/experiments/B_temperature/B_T1.0_G_triples_s20260821/records.jsonl,100,0,100,0,0
+"factors (11), Human-100 block",Gemma-4-31B,relations,MM|P0|T1.0|S2,Human-100,stage3_expansion_2026_11/experiments/B_temperature/B_T1.0_G_triples_s20260822/records.jsonl,100,0,100,0,0
+source/model contrasts (13) + factors (11),Qwen3-VL-32B-Instruct,concepts,MM|P0|greedy,1117,experiment_v3_main/results/final_task_specific/merged/Qwen3-VL-32B-Instruct.jsonl,1117,55,1084,33,21
+source/model contrasts (13) + factors (11),Qwen3-VL-32B-Instruct,concepts,TX|P0|greedy,1117,experiment_v3_main/results/final_task_specific/merged/Qwen3-VL-32B-Instruct.jsonl,1117,55,1096,21,74
+source/model contrasts (13) + factors (11),Qwen3-VL-32B-Instruct,concepts,IMG|P0|greedy,1117,experiment_v3_main/results/final_task_specific/merged/Qwen3-VL-32B-Instruct.jsonl,1117,55,1102,15,126
+factors (11),Qwen3-VL-32B-Instruct,concepts,MM|P1|greedy,1117,experiment_v3_main/results/qwen_axis_completion_20260903/qwen_P1_concepts512_MM/records.jsonl,1117,55,1100,17,11
+factors (11),Qwen3-VL-32B-Instruct,concepts,MM|P2|greedy,1117,experiment_v3_main/results/qwen_axis_completion_20260903/qwen_P2_concepts512_MM/records.jsonl,1117,55,1052,65,18
+factors (11),Qwen3-VL-32B-Instruct,concepts,MM|P0|T0.7|S1,1117,experiment_v3_main/results/qwen_axis_completion_20260903/qwen_S20260821_concepts512_MM/records.jsonl,1117,55,1082,35,23
+factors (11),Qwen3-VL-32B-Instruct,concepts,MM|P0|T0.7|S2,1117,experiment_v3_main/results/qwen_axis_completion_20260903/qwen_S20260822_concepts512_MM/records.jsonl,1117,55,1081,36,23
+factors (11),Qwen3-VL-32B-Instruct,concepts,MM|P0|T0.7|S3,1117,experiment_v3_main/results/qwen_axis_completion_20260903/qwen_S20260823_concepts512_MM/records.jsonl,1117,55,1085,32,20
+factors (11),Qwen3-VL-32B-Instruct,concepts,MM|P0|greedy|rerun,1117,experiment_v3_main/results/qwen_axis_completion_20260903/qwen_P0_repeat_concepts512_MM/records.jsonl,1117,55,1084,33,21
+"factors (11), Human-100 block",Qwen3-VL-32B-Instruct,concepts,MM|P0|T1.0|S1,Human-100,stage3_expansion_2026_11/experiments/B_temperature/B_T1.0_Q_concepts_s20260821/records.jsonl,100,0,97,3,2
+"factors (11), Human-100 block",Qwen3-VL-32B-Instruct,concepts,MM|P0|T1.0|S2,Human-100,stage3_expansion_2026_11/experiments/B_temperature/B_T1.0_Q_concepts_s20260822/records.jsonl,100,0,96,4,2
+source/model contrasts (13) + factors (11),Qwen3-VL-32B-Instruct,relations,MM|P0|greedy,1117,experiment_v3_main/results/final_task_specific/merged/Qwen3-VL-32B-Instruct.jsonl,1117,55,1105,12,9
+source/model contrasts (13) + factors (11),Qwen3-VL-32B-Instruct,relations,TX|P0|greedy,1117,experiment_v3_main/results/final_task_specific/merged/Qwen3-VL-32B-Instruct.jsonl,1117,55,1105,12,60
+source/model contrasts (13) + factors (11),Qwen3-VL-32B-Instruct,relations,IMG|P0|greedy,1117,experiment_v3_main/results/final_task_specific/merged/Qwen3-VL-32B-Instruct.jsonl,1117,55,1115,2,603
+factors (11),Qwen3-VL-32B-Instruct,relations,MM|P1|greedy,1117,experiment_v3_main/results/qwen_axis_completion_20260903/qwen_P1_relations1024_MM/records.jsonl,1117,55,1114,3,16
+factors (11),Qwen3-VL-32B-Instruct,relations,MM|P2|greedy,1117,experiment_v3_main/results/qwen_axis_completion_20260903/qwen_P2_relations1024_MM/records.jsonl,1117,55,1101,16,9
+factors (11),Qwen3-VL-32B-Instruct,relations,MM|P0|T0.7|S1,1117,experiment_v3_main/results/qwen_axis_completion_20260903/qwen_S20260821_relations1024_MM/records.jsonl,1117,55,1105,12,9
+factors (11),Qwen3-VL-32B-Instruct,relations,MM|P0|T0.7|S2,1117,experiment_v3_main/results/qwen_axis_completion_20260903/qwen_S20260822_relations1024_MM/records.jsonl,1117,55,1108,9,9
+factors (11),Qwen3-VL-32B-Instruct,relations,MM|P0|T0.7|S3,1117,experiment_v3_main/results/qwen_axis_completion_20260903/qwen_S20260823_relations1024_MM/records.jsonl,1117,55,1107,10,10
+factors (11),Qwen3-VL-32B-Instruct,relations,MM|P0|greedy|rerun,1117,experiment_v3_main/results/qwen_axis_completion_20260903/qwen_P0_repeat_relations1024_MM/records.jsonl,1117,55,1105,12,9
+"factors (11), budget block",Qwen3-VL-32B-Instruct,relations,MM|P0|greedy|budget512,1117,stage3_expansion_2026_11/experiments/A_qwen512/MM/records.jsonl,1117,55,885,232,9
+"factors (11), budget block",Qwen3-VL-32B-Instruct,relations,TX|P0|greedy|budget512,1117,stage3_expansion_2026_11/experiments/A_qwen512/TX/records.jsonl,1117,55,765,352,60
+"factors (11), budget block",Qwen3-VL-32B-Instruct,relations,IMG|P0|greedy|budget512,1117,stage3_expansion_2026_11/experiments/A_qwen512/IMG/records.jsonl,1117,55,1077,40,603
+"factors (11), Human-100 block",Qwen3-VL-32B-Instruct,relations,MM|P0|T1.0|S1,Human-100,stage3_expansion_2026_11/experiments/B_temperature/B_T1.0_Q_triples_s20260821/records.jsonl,100,0,100,0,0
+"factors (11), Human-100 block",Qwen3-VL-32B-Instruct,relations,MM|P0|T1.0|S2,Human-100,stage3_expansion_2026_11/experiments/B_temperature/B_T1.0_Q_triples_s20260822/records.jsonl,100,0,100,0,0

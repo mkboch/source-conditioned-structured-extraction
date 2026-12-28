@@ -1,0 +1,21 @@
+cohort,script,frame,n_bootstrap_statistics
+1062,04_verify_experiments.py,"22-lecture frame (original 1,062 frame)",30
+1062,07_recount_core_comparisons.py,"22-lecture frame (original 1,062 frame)",90
+1062,07_recount_core_comparisons.py,explicit k=21 (leave-one-lecture-out refit),132
+1062,11_factor_sensitivity.py,"22-lecture frame (original 1,062 frame)",737
+1062,12_normalization_robustness.py,"22-lecture frame (original 1,062 frame)",144
+1062,13_primary_comparator.py,"22-lecture frame (original 1,062 frame)",42
+1062,13_primary_comparator.py,explicit k=21 (leave-one-lecture-out refit),1584
+1062,14_manuscript_claim_map.py,"22-lecture frame (original 1,062 frame)",36
+1062,15_comparator_eligibility_check.py,"22-lecture frame (original 1,062 frame)",162
+1117,04_verify_experiments.py,"22-lecture frame (original; items from the 1,062-slide cohort only)",12
+1117,04_verify_experiments.py,"23-lecture frame (complete 1,117-slide cohort)",18
+1117,07_recount_core_comparisons.py,"23-lecture frame (complete 1,117-slide cohort)",90
+1117,07_recount_core_comparisons.py,explicit k=22 (leave-one-lecture-out refit),138
+1117,11_factor_sensitivity.py,"22-lecture frame (original; items from the 1,062-slide cohort only)",326
+1117,11_factor_sensitivity.py,"23-lecture frame (complete 1,117-slide cohort)",411
+1117,12_normalization_robustness.py,"23-lecture frame (complete 1,117-slide cohort)",144
+1117,13_primary_comparator.py,"23-lecture frame (complete 1,117-slide cohort)",42
+1117,13_primary_comparator.py,explicit k=22 (leave-one-lecture-out refit),1656
+1117,14_manuscript_claim_map.py,"23-lecture frame (complete 1,117-slide cohort)",36
+1117,15_comparator_eligibility_check.py,"23-lecture frame (complete 1,117-slide cohort)",162

@@ -1,0 +1,190 @@
+{
+ "mpnet | p95 | primary": {
+  "comparisons_within_1e-12_of_tau": {
+   "concepts": 0,
+   "relations": 0
+  }
+ },
+ "mpnet | p95 | variant": {
+  "comparisons_within_1e-12_of_tau": {
+   "concepts": 0,
+   "relations": 501
+  },
+  "tau_as_committed (path check)": {
+   "fields_differing_from_committed_run": 0,
+   "verdict_changes": [],
+   "examples": []
+  },
+  "tau_minus_1e-12": {
+   "fields_differing_from_committed_run": 0,
+   "verdict_changes": [],
+   "examples": []
+  },
+  "tau_plus_1e-12": {
+   "fields_differing_from_committed_run": 44,
+   "verdict_changes": [],
+   "examples": [
+    {
+     "contrast": "MM-TX",
+     "cell": "I-relations",
+     "field": "J_source",
+     "committed": "0.3185",
+     "recomputed": 0.3184
+    },
+    {
+     "contrast": "MM-TX",
+     "cell": "I-relations",
+     "field": "J_model",
+     "committed": "0.2751",
+     "recomputed": 0.2748
+    },
+    {
+     "contrast": "MM-TX",
+     "cell": "I-relations",
+     "field": "delta_source_minus_model",
+     "committed": "0.0434",
+     "recomputed": 0.0437
+    },
+    {
+     "contrast": "MM-TX",
+     "cell": "I-relations",
+     "field": "ci95_low",
+     "committed": "0.0263",
+     "recomputed": 0.0266
+    },
+    {
+     "contrast": "MM-TX",
+     "cell": "I-relations",
+     "field": "ci95_high",
+     "committed": "0.0613",
+     "recomputed": 0.0616
+    },
+    {
+     "contrast": "MM-IMG",
+     "cell": "I-relations",
+     "field": "J_source",
+     "committed": "0.1501",
+     "recomputed": 0.15
+    }
+   ]
+  }
+ },
+ "mpnet | p99 | primary": {
+  "comparisons_within_1e-12_of_tau": {
+   "concepts": 0,
+   "relations": 0
+  }
+ },
+ "mpnet | p99 | variant": {
+  "comparisons_within_1e-12_of_tau": {
+   "concepts": 0,
+   "relations": 0
+  }
+ },
+ "mpnet | p999 | primary": {
+  "comparisons_within_1e-12_of_tau": {
+   "concepts": 0,
+   "relations": 0
+  }
+ },
+ "mpnet | p999 | variant": {
+  "comparisons_within_1e-12_of_tau": {
+   "concepts": 0,
+   "relations": 0
+  }
+ },
+ "bge | p95 | primary": {
+  "comparisons_within_1e-12_of_tau": {
+   "concepts": 0,
+   "relations": 0
+  }
+ },
+ "bge | p95 | variant": {
+  "comparisons_within_1e-12_of_tau": {
+   "concepts": 0,
+   "relations": 858
+  },
+  "tau_as_committed (path check)": {
+   "fields_differing_from_committed_run": 0,
+   "verdict_changes": [],
+   "examples": []
+  },
+  "tau_minus_1e-12": {
+   "fields_differing_from_committed_run": 0,
+   "verdict_changes": [],
+   "examples": []
+  },
+  "tau_plus_1e-12": {
+   "fields_differing_from_committed_run": 33,
+   "verdict_changes": [],
+   "examples": [
+    {
+     "contrast": "MM-TX",
+     "cell": "I-relations",
+     "field": "J_model",
+     "committed": "0.2692",
+     "recomputed": 0.2691
+    },
+    {
+     "contrast": "MM-TX",
+     "cell": "I-relations",
+     "field": "delta_source_minus_model",
+     "committed": "0.0442",
+     "recomputed": 0.0443
+    },
+    {
+     "contrast": "MM-TX",
+     "cell": "I-relations",
+     "field": "ci95_low",
+     "committed": "0.0288",
+     "recomputed": 0.0289
+    },
+    {
+     "contrast": "MM-TX",
+     "cell": "I-relations",
+     "field": "ci95_high",
+     "committed": "0.0605",
+     "recomputed": 0.0607
+    },
+    {
+     "contrast": "MM-IMG",
+     "cell": "I-relations",
+     "field": "J_source",
+     "committed": "0.1446",
+     "recomputed": 0.1445
+    },
+    {
+     "contrast": "MM-IMG",
+     "cell": "I-relations",
+     "field": "J_model",
+     "committed": "0.2692",
+     "recomputed": 0.2691
+    }
+   ]
+  }
+ },
+ "bge | p99 | primary": {
+  "comparisons_within_1e-12_of_tau": {
+   "concepts": 0,
+   "relations": 0
+  }
+ },
+ "bge | p99 | variant": {
+  "comparisons_within_1e-12_of_tau": {
+   "concepts": 0,
+   "relations": 0
+  }
+ },
+ "bge | p999 | primary": {
+  "comparisons_within_1e-12_of_tau": {
+   "concepts": 0,
+   "relations": 0
+  }
+ },
+ "bge | p999 | variant": {
+  "comparisons_within_1e-12_of_tau": {
+   "concepts": 0,
+   "relations": 0
+  }
+ }
+}

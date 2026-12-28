@@ -1,0 +1,57 @@
+{
+ "byte_identical": {
+  "results/PRIMARY_COMPARATOR_RESULTS.csv": true,
+  "logs/13_primary_comparator_log.json": true,
+  "results/FACTOR_AGREEMENT_FULL.csv": true,
+  "results/FACTOR_AGREEMENT_FULL_PAIRWISE.csv": true,
+  "results/FACTOR_AGREEMENT_100.csv": true,
+  "results/CONFIGURATION_ENDPOINTS.csv": true,
+  "results/DESIGN_INVENTORY.csv": true,
+  "results/DESIGN_CROSSING.csv": true,
+  "results/YIELD_DECOMPOSITION.csv": true,
+  "results/DOWNSTREAM_QUERY_BY_AXIS.csv": true,
+  "logs/11_factor_sensitivity_log.json": true,
+  "_bootstrap_frames/13_primary_comparator.json": true,
+  "_bootstrap_frames/11_factor_sensitivity.json": true
+ },
+ "normalization_rows": {
+  "E1_term_only_concepts_N0": {
+   "rows_compared": 54,
+   "columns": [
+    "J_source",
+    "J_model",
+    "delta_source_minus_model",
+    "ci95_low",
+    "ci95_high",
+    "verdict",
+    "N_source_pair",
+    "N_model_pairs"
+   ],
+   "mismatches": []
+  },
+  "N0c_componentwise_check": {
+   "rows_compared": 108,
+   "columns": [
+    "J_source",
+    "J_model",
+    "delta_source_minus_model",
+    "ci95_low",
+    "ci95_high",
+    "verdict",
+    "N_source_pair",
+    "N_model_pairs"
+   ],
+   "mismatches": []
+  }
+ },
+ "model_pair_means": {
+  "concepts": [
+   "0.2769"
+  ],
+  "relations": [
+   "0.079"
+  ]
+ },
+ "model_pair_means_ok": true,
+ "PASS": true
+}

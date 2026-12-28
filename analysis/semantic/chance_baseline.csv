@@ -1,0 +1,391 @@
+configuration,kind,task,pair_or_contrast,model,J_chance,N
+exact | N0 (published lexical),"model pair (MM, P0)",concepts,I-G,,0.0028,1110
+exact | N0 (published lexical),"model pair (MM, P0)",concepts,I-Q,,0.0016,1090
+exact | N0 (published lexical),"model pair (MM, P0)",concepts,G-Q,,0.0017,1078
+exact | N0 (published lexical),"model pairs, all-pairs mean",concepts,all pairs,,0.002,1110/1090/1078
+exact | N0 (published lexical),source contrast,concepts,MM-TX,I,0.0023,1114
+exact | N0 (published lexical),source contrast,concepts,MM-IMG,I,0.0018,1115
+exact | N0 (published lexical),source contrast,concepts,TX-IMG,I,0.0013,1110
+exact | N0 (published lexical),source contrast,concepts,MM-TX,G,0.0034,1095
+exact | N0 (published lexical),source contrast,concepts,MM-IMG,G,0.0019,1089
+exact | N0 (published lexical),source contrast,concepts,TX-IMG,G,0.0012,1083
+exact | N0 (published lexical),source contrast,concepts,MM-TX,Q,0.0011,1063
+exact | N0 (published lexical),source contrast,concepts,MM-IMG,Q,0.0014,1063
+exact | N0 (published lexical),source contrast,concepts,TX-IMG,Q,0.0007,1068
+exact | N0 (published lexical),"model pair (MM, P0)",relations,I-G,,0.0,1105
+exact | N0 (published lexical),"model pair (MM, P0)",relations,I-Q,,0.0,1101
+exact | N0 (published lexical),"model pair (MM, P0)",relations,G-Q,,0.0,1096
+exact | N0 (published lexical),"model pairs, all-pairs mean",relations,all pairs,,0.0,1105/1101/1096
+exact | N0 (published lexical),source contrast,relations,MM-TX,I,0.0,1113
+exact | N0 (published lexical),source contrast,relations,MM-IMG,I,0.0008,1105
+exact | N0 (published lexical),source contrast,relations,TX-IMG,I,0.0,1099
+exact | N0 (published lexical),source contrast,relations,MM-TX,G,0.0,1111
+exact | N0 (published lexical),source contrast,relations,MM-IMG,G,0.0,1101
+exact | N0 (published lexical),source contrast,relations,TX-IMG,G,0.0,1107
+exact | N0 (published lexical),source contrast,relations,MM-TX,Q,0.0,1092
+exact | N0 (published lexical),source contrast,relations,MM-IMG,Q,0.0,1095
+exact | N0 (published lexical),source contrast,relations,TX-IMG,Q,0.0,1070
+exact | primary item sets,"model pair (MM, P0)",concepts,I-G,,0.0037,1110
+exact | primary item sets,"model pair (MM, P0)",concepts,I-Q,,0.0025,1090
+exact | primary item sets,"model pair (MM, P0)",concepts,G-Q,,0.0026,1078
+exact | primary item sets,"model pairs, all-pairs mean",concepts,all pairs,,0.0029,1110/1090/1078
+exact | primary item sets,source contrast,concepts,MM-TX,I,0.003,1114
+exact | primary item sets,source contrast,concepts,MM-IMG,I,0.0022,1115
+exact | primary item sets,source contrast,concepts,TX-IMG,I,0.0015,1110
+exact | primary item sets,source contrast,concepts,MM-TX,G,0.0039,1095
+exact | primary item sets,source contrast,concepts,MM-IMG,G,0.0023,1089
+exact | primary item sets,source contrast,concepts,TX-IMG,G,0.0014,1083
+exact | primary item sets,source contrast,concepts,MM-TX,Q,0.0018,1063
+exact | primary item sets,source contrast,concepts,MM-IMG,Q,0.0016,1063
+exact | primary item sets,source contrast,concepts,TX-IMG,Q,0.0008,1068
+exact | primary item sets,"model pair (MM, P0)",relations,I-G,,0.0,1105
+exact | primary item sets,"model pair (MM, P0)",relations,I-Q,,0.0,1101
+exact | primary item sets,"model pair (MM, P0)",relations,G-Q,,0.0,1096
+exact | primary item sets,"model pairs, all-pairs mean",relations,all pairs,,0.0,1105/1101/1096
+exact | primary item sets,source contrast,relations,MM-TX,I,0.0,1113
+exact | primary item sets,source contrast,relations,MM-IMG,I,0.0008,1105
+exact | primary item sets,source contrast,relations,TX-IMG,I,0.0,1099
+exact | primary item sets,source contrast,relations,MM-TX,G,0.0,1111
+exact | primary item sets,source contrast,relations,MM-IMG,G,0.0,1101
+exact | primary item sets,source contrast,relations,TX-IMG,G,0.0,1107
+exact | primary item sets,source contrast,relations,MM-TX,Q,0.0,1092
+exact | primary item sets,source contrast,relations,MM-IMG,Q,0.0,1095
+exact | primary item sets,source contrast,relations,TX-IMG,Q,0.0,1070
+exact | variant item sets,"model pair (MM, P0)",concepts,I-G,,0.0028,1110
+exact | variant item sets,"model pair (MM, P0)",concepts,I-Q,,0.0016,1090
+exact | variant item sets,"model pair (MM, P0)",concepts,G-Q,,0.0017,1078
+exact | variant item sets,"model pairs, all-pairs mean",concepts,all pairs,,0.002,1110/1090/1078
+exact | variant item sets,source contrast,concepts,MM-TX,I,0.0023,1114
+exact | variant item sets,source contrast,concepts,MM-IMG,I,0.0018,1115
+exact | variant item sets,source contrast,concepts,TX-IMG,I,0.0013,1110
+exact | variant item sets,source contrast,concepts,MM-TX,G,0.0034,1095
+exact | variant item sets,source contrast,concepts,MM-IMG,G,0.0019,1089
+exact | variant item sets,source contrast,concepts,TX-IMG,G,0.0012,1083
+exact | variant item sets,source contrast,concepts,MM-TX,Q,0.0011,1063
+exact | variant item sets,source contrast,concepts,MM-IMG,Q,0.0014,1063
+exact | variant item sets,source contrast,concepts,TX-IMG,Q,0.0007,1068
+exact | variant item sets,"model pair (MM, P0)",relations,I-G,,0.0,1105
+exact | variant item sets,"model pair (MM, P0)",relations,I-Q,,0.0,1101
+exact | variant item sets,"model pair (MM, P0)",relations,G-Q,,0.0,1096
+exact | variant item sets,"model pairs, all-pairs mean",relations,all pairs,,0.0,1105/1101/1096
+exact | variant item sets,source contrast,relations,MM-TX,I,0.0,1113
+exact | variant item sets,source contrast,relations,MM-IMG,I,0.0008,1105
+exact | variant item sets,source contrast,relations,TX-IMG,I,0.0,1099
+exact | variant item sets,source contrast,relations,MM-TX,G,0.0,1111
+exact | variant item sets,source contrast,relations,MM-IMG,G,0.0,1101
+exact | variant item sets,source contrast,relations,TX-IMG,G,0.0,1107
+exact | variant item sets,source contrast,relations,MM-TX,Q,0.0,1092
+exact | variant item sets,source contrast,relations,MM-IMG,Q,0.0,1095
+exact | variant item sets,source contrast,relations,TX-IMG,Q,0.0,1070
+mpnet | p95 | primary,"model pair (MM, P0)",concepts,I-G,,0.1041,1110
+mpnet | p95 | primary,"model pair (MM, P0)",concepts,I-Q,,0.0969,1090
+mpnet | p95 | primary,"model pair (MM, P0)",concepts,G-Q,,0.097,1078
+mpnet | p95 | primary,"model pairs, all-pairs mean",concepts,all pairs,,0.0993,1110/1090/1078
+mpnet | p95 | primary,source contrast,concepts,MM-TX,I,0.1024,1114
+mpnet | p95 | primary,source contrast,concepts,MM-IMG,I,0.0779,1115
+mpnet | p95 | primary,source contrast,concepts,TX-IMG,I,0.0756,1110
+mpnet | p95 | primary,source contrast,concepts,MM-TX,G,0.1096,1095
+mpnet | p95 | primary,source contrast,concepts,MM-IMG,G,0.0765,1089
+mpnet | p95 | primary,source contrast,concepts,TX-IMG,G,0.0776,1083
+mpnet | p95 | primary,source contrast,concepts,MM-TX,Q,0.0954,1063
+mpnet | p95 | primary,source contrast,concepts,MM-IMG,Q,0.0791,1063
+mpnet | p95 | primary,source contrast,concepts,TX-IMG,Q,0.076,1068
+mpnet | p95 | primary,"model pair (MM, P0)",relations,I-G,,0.0668,1105
+mpnet | p95 | primary,"model pair (MM, P0)",relations,I-Q,,0.0745,1101
+mpnet | p95 | primary,"model pair (MM, P0)",relations,G-Q,,0.0675,1096
+mpnet | p95 | primary,"model pairs, all-pairs mean",relations,all pairs,,0.0696,1105/1101/1096
+mpnet | p95 | primary,source contrast,relations,MM-TX,I,0.0707,1113
+mpnet | p95 | primary,source contrast,relations,MM-IMG,I,0.0515,1105
+mpnet | p95 | primary,source contrast,relations,TX-IMG,I,0.0471,1099
+mpnet | p95 | primary,source contrast,relations,MM-TX,G,0.069,1111
+mpnet | p95 | primary,source contrast,relations,MM-IMG,G,0.0487,1101
+mpnet | p95 | primary,source contrast,relations,TX-IMG,G,0.0498,1107
+mpnet | p95 | primary,source contrast,relations,MM-TX,Q,0.0794,1092
+mpnet | p95 | primary,source contrast,relations,MM-IMG,Q,0.0359,1095
+mpnet | p95 | primary,source contrast,relations,TX-IMG,Q,0.034,1070
+mpnet | p95 | variant,"model pair (MM, P0)",concepts,I-G,,0.0396,1110
+mpnet | p95 | variant,"model pair (MM, P0)",concepts,I-Q,,0.0328,1090
+mpnet | p95 | variant,"model pair (MM, P0)",concepts,G-Q,,0.035,1078
+mpnet | p95 | variant,"model pairs, all-pairs mean",concepts,all pairs,,0.0358,1110/1090/1078
+mpnet | p95 | variant,source contrast,concepts,MM-TX,I,0.0368,1114
+mpnet | p95 | variant,source contrast,concepts,MM-IMG,I,0.0297,1115
+mpnet | p95 | variant,source contrast,concepts,TX-IMG,I,0.0291,1110
+mpnet | p95 | variant,source contrast,concepts,MM-TX,G,0.0426,1095
+mpnet | p95 | variant,source contrast,concepts,MM-IMG,G,0.0298,1089
+mpnet | p95 | variant,source contrast,concepts,TX-IMG,G,0.029,1083
+mpnet | p95 | variant,source contrast,concepts,MM-TX,Q,0.0295,1063
+mpnet | p95 | variant,source contrast,concepts,MM-IMG,Q,0.0282,1063
+mpnet | p95 | variant,source contrast,concepts,TX-IMG,Q,0.0249,1068
+mpnet | p95 | variant,"model pair (MM, P0)",relations,I-G,,0.002,1105
+mpnet | p95 | variant,"model pair (MM, P0)",relations,I-Q,,0.0017,1101
+mpnet | p95 | variant,"model pair (MM, P0)",relations,G-Q,,0.0014,1096
+mpnet | p95 | variant,"model pairs, all-pairs mean",relations,all pairs,,0.0017,1105/1101/1096
+mpnet | p95 | variant,source contrast,relations,MM-TX,I,0.0019,1113
+mpnet | p95 | variant,source contrast,relations,MM-IMG,I,0.0024,1105
+mpnet | p95 | variant,source contrast,relations,TX-IMG,I,0.0008,1099
+mpnet | p95 | variant,source contrast,relations,MM-TX,G,0.0014,1111
+mpnet | p95 | variant,source contrast,relations,MM-IMG,G,0.0017,1101
+mpnet | p95 | variant,source contrast,relations,TX-IMG,G,0.0009,1107
+mpnet | p95 | variant,source contrast,relations,MM-TX,Q,0.0019,1092
+mpnet | p95 | variant,source contrast,relations,MM-IMG,Q,0.001,1095
+mpnet | p95 | variant,source contrast,relations,TX-IMG,Q,0.0006,1070
+mpnet | p99 | primary,"model pair (MM, P0)",concepts,I-G,,0.0264,1110
+mpnet | p99 | primary,"model pair (MM, P0)",concepts,I-Q,,0.0242,1090
+mpnet | p99 | primary,"model pair (MM, P0)",concepts,G-Q,,0.0241,1078
+mpnet | p99 | primary,"model pairs, all-pairs mean",concepts,all pairs,,0.0249,1110/1090/1078
+mpnet | p99 | primary,source contrast,concepts,MM-TX,I,0.0243,1114
+mpnet | p99 | primary,source contrast,concepts,MM-IMG,I,0.0206,1115
+mpnet | p99 | primary,source contrast,concepts,TX-IMG,I,0.0184,1110
+mpnet | p99 | primary,source contrast,concepts,MM-TX,G,0.0295,1095
+mpnet | p99 | primary,source contrast,concepts,MM-IMG,G,0.0198,1089
+mpnet | p99 | primary,source contrast,concepts,TX-IMG,G,0.018,1083
+mpnet | p99 | primary,source contrast,concepts,MM-TX,Q,0.0233,1063
+mpnet | p99 | primary,source contrast,concepts,MM-IMG,Q,0.0193,1063
+mpnet | p99 | primary,source contrast,concepts,TX-IMG,Q,0.0172,1068
+mpnet | p99 | primary,"model pair (MM, P0)",relations,I-G,,0.0131,1105
+mpnet | p99 | primary,"model pair (MM, P0)",relations,I-Q,,0.0144,1101
+mpnet | p99 | primary,"model pair (MM, P0)",relations,G-Q,,0.0113,1096
+mpnet | p99 | primary,"model pairs, all-pairs mean",relations,all pairs,,0.013,1105/1101/1096
+mpnet | p99 | primary,source contrast,relations,MM-TX,I,0.0137,1113
+mpnet | p99 | primary,source contrast,relations,MM-IMG,I,0.0106,1105
+mpnet | p99 | primary,source contrast,relations,TX-IMG,I,0.0086,1099
+mpnet | p99 | primary,source contrast,relations,MM-TX,G,0.013,1111
+mpnet | p99 | primary,source contrast,relations,MM-IMG,G,0.0087,1101
+mpnet | p99 | primary,source contrast,relations,TX-IMG,G,0.0084,1107
+mpnet | p99 | primary,source contrast,relations,MM-TX,Q,0.015,1092
+mpnet | p99 | primary,source contrast,relations,MM-IMG,Q,0.0063,1095
+mpnet | p99 | primary,source contrast,relations,TX-IMG,Q,0.0057,1070
+mpnet | p99 | variant,"model pair (MM, P0)",concepts,I-G,,0.0148,1110
+mpnet | p99 | variant,"model pair (MM, P0)",concepts,I-Q,,0.0113,1090
+mpnet | p99 | variant,"model pair (MM, P0)",concepts,G-Q,,0.0127,1078
+mpnet | p99 | variant,"model pairs, all-pairs mean",concepts,all pairs,,0.0129,1110/1090/1078
+mpnet | p99 | variant,source contrast,concepts,MM-TX,I,0.0138,1114
+mpnet | p99 | variant,source contrast,concepts,MM-IMG,I,0.0119,1115
+mpnet | p99 | variant,source contrast,concepts,TX-IMG,I,0.0103,1110
+mpnet | p99 | variant,source contrast,concepts,MM-TX,G,0.017,1095
+mpnet | p99 | variant,source contrast,concepts,MM-IMG,G,0.0112,1089
+mpnet | p99 | variant,source contrast,concepts,TX-IMG,G,0.0106,1083
+mpnet | p99 | variant,source contrast,concepts,MM-TX,Q,0.0102,1063
+mpnet | p99 | variant,source contrast,concepts,MM-IMG,Q,0.0103,1063
+mpnet | p99 | variant,source contrast,concepts,TX-IMG,Q,0.0083,1068
+mpnet | p99 | variant,"model pair (MM, P0)",relations,I-G,,0.0002,1105
+mpnet | p99 | variant,"model pair (MM, P0)",relations,I-Q,,0.0001,1101
+mpnet | p99 | variant,"model pair (MM, P0)",relations,G-Q,,0.0,1096
+mpnet | p99 | variant,"model pairs, all-pairs mean",relations,all pairs,,0.0001,1105/1101/1096
+mpnet | p99 | variant,source contrast,relations,MM-TX,I,0.0001,1113
+mpnet | p99 | variant,source contrast,relations,MM-IMG,I,0.0009,1105
+mpnet | p99 | variant,source contrast,relations,TX-IMG,I,0.0,1099
+mpnet | p99 | variant,source contrast,relations,MM-TX,G,0.0001,1111
+mpnet | p99 | variant,source contrast,relations,MM-IMG,G,0.0002,1101
+mpnet | p99 | variant,source contrast,relations,TX-IMG,G,0.0001,1107
+mpnet | p99 | variant,source contrast,relations,MM-TX,Q,0.0,1092
+mpnet | p99 | variant,source contrast,relations,MM-IMG,Q,0.0001,1095
+mpnet | p99 | variant,source contrast,relations,TX-IMG,Q,0.0,1070
+mpnet | p999 | primary,"model pair (MM, P0)",concepts,I-G,,0.0052,1110
+mpnet | p999 | primary,"model pair (MM, P0)",concepts,I-Q,,0.0036,1090
+mpnet | p999 | primary,"model pair (MM, P0)",concepts,G-Q,,0.0035,1078
+mpnet | p999 | primary,"model pairs, all-pairs mean",concepts,all pairs,,0.0041,1110/1090/1078
+mpnet | p999 | primary,source contrast,concepts,MM-TX,I,0.0042,1114
+mpnet | p999 | primary,source contrast,concepts,MM-IMG,I,0.0031,1115
+mpnet | p999 | primary,source contrast,concepts,TX-IMG,I,0.0024,1110
+mpnet | p999 | primary,source contrast,concepts,MM-TX,G,0.0056,1095
+mpnet | p999 | primary,source contrast,concepts,MM-IMG,G,0.0035,1089
+mpnet | p999 | primary,source contrast,concepts,TX-IMG,G,0.0022,1083
+mpnet | p999 | primary,source contrast,concepts,MM-TX,Q,0.0025,1063
+mpnet | p999 | primary,source contrast,concepts,MM-IMG,Q,0.0024,1063
+mpnet | p999 | primary,source contrast,concepts,TX-IMG,Q,0.0015,1068
+mpnet | p999 | primary,"model pair (MM, P0)",relations,I-G,,0.0007,1105
+mpnet | p999 | primary,"model pair (MM, P0)",relations,I-Q,,0.0007,1101
+mpnet | p999 | primary,"model pair (MM, P0)",relations,G-Q,,0.0008,1096
+mpnet | p999 | primary,"model pairs, all-pairs mean",relations,all pairs,,0.0007,1105/1101/1096
+mpnet | p999 | primary,source contrast,relations,MM-TX,I,0.0007,1113
+mpnet | p999 | primary,source contrast,relations,MM-IMG,I,0.0013,1105
+mpnet | p999 | primary,source contrast,relations,TX-IMG,I,0.0004,1099
+mpnet | p999 | primary,source contrast,relations,MM-TX,G,0.0005,1111
+mpnet | p999 | primary,source contrast,relations,MM-IMG,G,0.0016,1101
+mpnet | p999 | primary,source contrast,relations,TX-IMG,G,0.0005,1107
+mpnet | p999 | primary,source contrast,relations,MM-TX,Q,0.0004,1092
+mpnet | p999 | primary,source contrast,relations,MM-IMG,Q,0.0004,1095
+mpnet | p999 | primary,source contrast,relations,TX-IMG,Q,0.0004,1070
+mpnet | p999 | variant,"model pair (MM, P0)",concepts,I-G,,0.0038,1110
+mpnet | p999 | variant,"model pair (MM, P0)",concepts,I-Q,,0.0025,1090
+mpnet | p999 | variant,"model pair (MM, P0)",concepts,G-Q,,0.0026,1078
+mpnet | p999 | variant,"model pairs, all-pairs mean",concepts,all pairs,,0.003,1110/1090/1078
+mpnet | p999 | variant,source contrast,concepts,MM-TX,I,0.0031,1114
+mpnet | p999 | variant,source contrast,concepts,MM-IMG,I,0.0024,1115
+mpnet | p999 | variant,source contrast,concepts,TX-IMG,I,0.0019,1110
+mpnet | p999 | variant,source contrast,concepts,MM-TX,G,0.0045,1095
+mpnet | p999 | variant,source contrast,concepts,MM-IMG,G,0.0028,1089
+mpnet | p999 | variant,source contrast,concepts,TX-IMG,G,0.0018,1083
+mpnet | p999 | variant,source contrast,concepts,MM-TX,Q,0.0016,1063
+mpnet | p999 | variant,source contrast,concepts,MM-IMG,Q,0.0019,1063
+mpnet | p999 | variant,source contrast,concepts,TX-IMG,Q,0.0011,1068
+mpnet | p999 | variant,"model pair (MM, P0)",relations,I-G,,0.0,1105
+mpnet | p999 | variant,"model pair (MM, P0)",relations,I-Q,,0.0,1101
+mpnet | p999 | variant,"model pair (MM, P0)",relations,G-Q,,0.0,1096
+mpnet | p999 | variant,"model pairs, all-pairs mean",relations,all pairs,,0.0,1105/1101/1096
+mpnet | p999 | variant,source contrast,relations,MM-TX,I,0.0,1113
+mpnet | p999 | variant,source contrast,relations,MM-IMG,I,0.0009,1105
+mpnet | p999 | variant,source contrast,relations,TX-IMG,I,0.0,1099
+mpnet | p999 | variant,source contrast,relations,MM-TX,G,0.0,1111
+mpnet | p999 | variant,source contrast,relations,MM-IMG,G,0.0,1101
+mpnet | p999 | variant,source contrast,relations,TX-IMG,G,0.0,1107
+mpnet | p999 | variant,source contrast,relations,MM-TX,Q,0.0,1092
+mpnet | p999 | variant,source contrast,relations,MM-IMG,Q,0.0,1095
+mpnet | p999 | variant,source contrast,relations,TX-IMG,Q,0.0,1070
+bge | p95 | primary,"model pair (MM, P0)",concepts,I-G,,0.1032,1110
+bge | p95 | primary,"model pair (MM, P0)",concepts,I-Q,,0.099,1090
+bge | p95 | primary,"model pair (MM, P0)",concepts,G-Q,,0.0967,1078
+bge | p95 | primary,"model pairs, all-pairs mean",concepts,all pairs,,0.0996,1110/1090/1078
+bge | p95 | primary,source contrast,concepts,MM-TX,I,0.1038,1114
+bge | p95 | primary,source contrast,concepts,MM-IMG,I,0.0765,1115
+bge | p95 | primary,source contrast,concepts,TX-IMG,I,0.0734,1110
+bge | p95 | primary,source contrast,concepts,MM-TX,G,0.1061,1095
+bge | p95 | primary,source contrast,concepts,MM-IMG,G,0.0717,1089
+bge | p95 | primary,source contrast,concepts,TX-IMG,G,0.0728,1083
+bge | p95 | primary,source contrast,concepts,MM-TX,Q,0.0987,1063
+bge | p95 | primary,source contrast,concepts,MM-IMG,Q,0.0805,1063
+bge | p95 | primary,source contrast,concepts,TX-IMG,Q,0.0743,1068
+bge | p95 | primary,"model pair (MM, P0)",relations,I-G,,0.0797,1105
+bge | p95 | primary,"model pair (MM, P0)",relations,I-Q,,0.0828,1101
+bge | p95 | primary,"model pair (MM, P0)",relations,G-Q,,0.0754,1096
+bge | p95 | primary,"model pairs, all-pairs mean",relations,all pairs,,0.0793,1105/1101/1096
+bge | p95 | primary,source contrast,relations,MM-TX,I,0.0764,1113
+bge | p95 | primary,source contrast,relations,MM-IMG,I,0.0464,1105
+bge | p95 | primary,source contrast,relations,TX-IMG,I,0.0428,1099
+bge | p95 | primary,source contrast,relations,MM-TX,G,0.0803,1111
+bge | p95 | primary,source contrast,relations,MM-IMG,G,0.0514,1101
+bge | p95 | primary,source contrast,relations,TX-IMG,G,0.0504,1107
+bge | p95 | primary,source contrast,relations,MM-TX,Q,0.0927,1092
+bge | p95 | primary,source contrast,relations,MM-IMG,Q,0.0298,1095
+bge | p95 | primary,source contrast,relations,TX-IMG,Q,0.0277,1070
+bge | p95 | variant,"model pair (MM, P0)",concepts,I-G,,0.0418,1110
+bge | p95 | variant,"model pair (MM, P0)",concepts,I-Q,,0.0347,1090
+bge | p95 | variant,"model pair (MM, P0)",concepts,G-Q,,0.0363,1078
+bge | p95 | variant,"model pairs, all-pairs mean",concepts,all pairs,,0.0376,1110/1090/1078
+bge | p95 | variant,source contrast,concepts,MM-TX,I,0.037,1114
+bge | p95 | variant,source contrast,concepts,MM-IMG,I,0.0313,1115
+bge | p95 | variant,source contrast,concepts,TX-IMG,I,0.0306,1110
+bge | p95 | variant,source contrast,concepts,MM-TX,G,0.044,1095
+bge | p95 | variant,source contrast,concepts,MM-IMG,G,0.0291,1089
+bge | p95 | variant,source contrast,concepts,TX-IMG,G,0.0299,1083
+bge | p95 | variant,source contrast,concepts,MM-TX,Q,0.0309,1063
+bge | p95 | variant,source contrast,concepts,MM-IMG,Q,0.0303,1063
+bge | p95 | variant,source contrast,concepts,TX-IMG,Q,0.0265,1068
+bge | p95 | variant,"model pair (MM, P0)",relations,I-G,,0.0018,1105
+bge | p95 | variant,"model pair (MM, P0)",relations,I-Q,,0.0021,1101
+bge | p95 | variant,"model pair (MM, P0)",relations,G-Q,,0.0017,1096
+bge | p95 | variant,"model pairs, all-pairs mean",relations,all pairs,,0.0019,1105/1101/1096
+bge | p95 | variant,source contrast,relations,MM-TX,I,0.0016,1113
+bge | p95 | variant,source contrast,relations,MM-IMG,I,0.0017,1105
+bge | p95 | variant,source contrast,relations,TX-IMG,I,0.0006,1099
+bge | p95 | variant,source contrast,relations,MM-TX,G,0.0021,1111
+bge | p95 | variant,source contrast,relations,MM-IMG,G,0.0016,1101
+bge | p95 | variant,source contrast,relations,TX-IMG,G,0.0009,1107
+bge | p95 | variant,source contrast,relations,MM-TX,Q,0.0021,1092
+bge | p95 | variant,source contrast,relations,MM-IMG,Q,0.0006,1095
+bge | p95 | variant,source contrast,relations,TX-IMG,Q,0.0005,1070
+bge | p99 | primary,"model pair (MM, P0)",concepts,I-G,,0.0281,1110
+bge | p99 | primary,"model pair (MM, P0)",concepts,I-Q,,0.0256,1090
+bge | p99 | primary,"model pair (MM, P0)",concepts,G-Q,,0.0258,1078
+bge | p99 | primary,"model pairs, all-pairs mean",concepts,all pairs,,0.0265,1110/1090/1078
+bge | p99 | primary,source contrast,concepts,MM-TX,I,0.0255,1114
+bge | p99 | primary,source contrast,concepts,MM-IMG,I,0.0219,1115
+bge | p99 | primary,source contrast,concepts,TX-IMG,I,0.0195,1110
+bge | p99 | primary,source contrast,concepts,MM-TX,G,0.0313,1095
+bge | p99 | primary,source contrast,concepts,MM-IMG,G,0.0201,1089
+bge | p99 | primary,source contrast,concepts,TX-IMG,G,0.0185,1083
+bge | p99 | primary,source contrast,concepts,MM-TX,Q,0.0253,1063
+bge | p99 | primary,source contrast,concepts,MM-IMG,Q,0.0206,1063
+bge | p99 | primary,source contrast,concepts,TX-IMG,Q,0.0191,1068
+bge | p99 | primary,"model pair (MM, P0)",relations,I-G,,0.0154,1105
+bge | p99 | primary,"model pair (MM, P0)",relations,I-Q,,0.0174,1101
+bge | p99 | primary,"model pair (MM, P0)",relations,G-Q,,0.0158,1096
+bge | p99 | primary,"model pairs, all-pairs mean",relations,all pairs,,0.0162,1105/1101/1096
+bge | p99 | primary,source contrast,relations,MM-TX,I,0.0152,1113
+bge | p99 | primary,source contrast,relations,MM-IMG,I,0.0098,1105
+bge | p99 | primary,source contrast,relations,TX-IMG,I,0.0078,1099
+bge | p99 | primary,source contrast,relations,MM-TX,G,0.0165,1111
+bge | p99 | primary,source contrast,relations,MM-IMG,G,0.011,1101
+bge | p99 | primary,source contrast,relations,TX-IMG,G,0.0099,1107
+bge | p99 | primary,source contrast,relations,MM-TX,Q,0.0196,1092
+bge | p99 | primary,source contrast,relations,MM-IMG,Q,0.006,1095
+bge | p99 | primary,source contrast,relations,TX-IMG,Q,0.0056,1070
+bge | p99 | variant,"model pair (MM, P0)",concepts,I-G,,0.0159,1110
+bge | p99 | variant,"model pair (MM, P0)",concepts,I-Q,,0.0123,1090
+bge | p99 | variant,"model pair (MM, P0)",concepts,G-Q,,0.0136,1078
+bge | p99 | variant,"model pairs, all-pairs mean",concepts,all pairs,,0.0139,1110/1090/1078
+bge | p99 | variant,source contrast,concepts,MM-TX,I,0.0144,1114
+bge | p99 | variant,source contrast,concepts,MM-IMG,I,0.0115,1115
+bge | p99 | variant,source contrast,concepts,TX-IMG,I,0.0113,1110
+bge | p99 | variant,source contrast,concepts,MM-TX,G,0.0182,1095
+bge | p99 | variant,source contrast,concepts,MM-IMG,G,0.0109,1089
+bge | p99 | variant,source contrast,concepts,TX-IMG,G,0.0106,1083
+bge | p99 | variant,source contrast,concepts,MM-TX,Q,0.0111,1063
+bge | p99 | variant,source contrast,concepts,MM-IMG,Q,0.011,1063
+bge | p99 | variant,source contrast,concepts,TX-IMG,Q,0.0099,1068
+bge | p99 | variant,"model pair (MM, P0)",relations,I-G,,0.0002,1105
+bge | p99 | variant,"model pair (MM, P0)",relations,I-Q,,0.0001,1101
+bge | p99 | variant,"model pair (MM, P0)",relations,G-Q,,0.0001,1096
+bge | p99 | variant,"model pairs, all-pairs mean",relations,all pairs,,0.0001,1105/1101/1096
+bge | p99 | variant,source contrast,relations,MM-TX,I,0.0001,1113
+bge | p99 | variant,source contrast,relations,MM-IMG,I,0.001,1105
+bge | p99 | variant,source contrast,relations,TX-IMG,I,0.0,1099
+bge | p99 | variant,source contrast,relations,MM-TX,G,0.0001,1111
+bge | p99 | variant,source contrast,relations,MM-IMG,G,0.0002,1101
+bge | p99 | variant,source contrast,relations,TX-IMG,G,0.0001,1107
+bge | p99 | variant,source contrast,relations,MM-TX,Q,0.0001,1092
+bge | p99 | variant,source contrast,relations,MM-IMG,Q,0.0001,1095
+bge | p99 | variant,source contrast,relations,TX-IMG,Q,0.0,1070
+bge | p999 | primary,"model pair (MM, P0)",concepts,I-G,,0.0058,1110
+bge | p999 | primary,"model pair (MM, P0)",concepts,I-Q,,0.0035,1090
+bge | p999 | primary,"model pair (MM, P0)",concepts,G-Q,,0.0036,1078
+bge | p999 | primary,"model pairs, all-pairs mean",concepts,all pairs,,0.0043,1110/1090/1078
+bge | p999 | primary,source contrast,concepts,MM-TX,I,0.0043,1114
+bge | p999 | primary,source contrast,concepts,MM-IMG,I,0.0035,1115
+bge | p999 | primary,source contrast,concepts,TX-IMG,I,0.0027,1110
+bge | p999 | primary,source contrast,concepts,MM-TX,G,0.006,1095
+bge | p999 | primary,source contrast,concepts,MM-IMG,G,0.004,1089
+bge | p999 | primary,source contrast,concepts,TX-IMG,G,0.0028,1083
+bge | p999 | primary,source contrast,concepts,MM-TX,Q,0.0029,1063
+bge | p999 | primary,source contrast,concepts,MM-IMG,Q,0.0026,1063
+bge | p999 | primary,source contrast,concepts,TX-IMG,Q,0.0017,1068
+bge | p999 | primary,"model pair (MM, P0)",relations,I-G,,0.0011,1105
+bge | p999 | primary,"model pair (MM, P0)",relations,I-Q,,0.001,1101
+bge | p999 | primary,"model pair (MM, P0)",relations,G-Q,,0.0012,1096
+bge | p999 | primary,"model pairs, all-pairs mean",relations,all pairs,,0.0011,1105/1101/1096
+bge | p999 | primary,source contrast,relations,MM-TX,I,0.0009,1113
+bge | p999 | primary,source contrast,relations,MM-IMG,I,0.0016,1105
+bge | p999 | primary,source contrast,relations,TX-IMG,I,0.0003,1099
+bge | p999 | primary,source contrast,relations,MM-TX,G,0.0009,1111
+bge | p999 | primary,source contrast,relations,MM-IMG,G,0.0012,1101
+bge | p999 | primary,source contrast,relations,TX-IMG,G,0.0002,1107
+bge | p999 | primary,source contrast,relations,MM-TX,Q,0.001,1092
+bge | p999 | primary,source contrast,relations,MM-IMG,Q,0.0003,1095
+bge | p999 | primary,source contrast,relations,TX-IMG,Q,0.0003,1070
+bge | p999 | variant,"model pair (MM, P0)",concepts,I-G,,0.0039,1110
+bge | p999 | variant,"model pair (MM, P0)",concepts,I-Q,,0.0025,1090
+bge | p999 | variant,"model pair (MM, P0)",concepts,G-Q,,0.0025,1078
+bge | p999 | variant,"model pairs, all-pairs mean",concepts,all pairs,,0.003,1110/1090/1078
+bge | p999 | variant,source contrast,concepts,MM-TX,I,0.0031,1114
+bge | p999 | variant,source contrast,concepts,MM-IMG,I,0.0028,1115
+bge | p999 | variant,source contrast,concepts,TX-IMG,I,0.0022,1110
+bge | p999 | variant,source contrast,concepts,MM-TX,G,0.0049,1095
+bge | p999 | variant,source contrast,concepts,MM-IMG,G,0.0029,1089
+bge | p999 | variant,source contrast,concepts,TX-IMG,G,0.0021,1083
+bge | p999 | variant,source contrast,concepts,MM-TX,Q,0.0018,1063
+bge | p999 | variant,source contrast,concepts,MM-IMG,Q,0.002,1063
+bge | p999 | variant,source contrast,concepts,TX-IMG,Q,0.0013,1068
+bge | p999 | variant,"model pair (MM, P0)",relations,I-G,,0.0,1105
+bge | p999 | variant,"model pair (MM, P0)",relations,I-Q,,0.0,1101
+bge | p999 | variant,"model pair (MM, P0)",relations,G-Q,,0.0,1096
+bge | p999 | variant,"model pairs, all-pairs mean",relations,all pairs,,0.0,1105/1101/1096
+bge | p999 | variant,source contrast,relations,MM-TX,I,0.0,1113
+bge | p999 | variant,source contrast,relations,MM-IMG,I,0.0009,1105
+bge | p999 | variant,source contrast,relations,TX-IMG,I,0.0,1099
+bge | p999 | variant,source contrast,relations,MM-TX,G,0.0,1111
+bge | p999 | variant,source contrast,relations,MM-IMG,G,0.0,1101
+bge | p999 | variant,source contrast,relations,TX-IMG,G,0.0,1107
+bge | p999 | variant,source contrast,relations,MM-TX,Q,0.0,1092
+bge | p999 | variant,source contrast,relations,MM-IMG,Q,0.0,1095
+bge | p999 | variant,source contrast,relations,TX-IMG,Q,0.0,1070

@@ -1,0 +1,11 @@
+{
+ "cohort": "1117",
+ "script": "14_manuscript_claim_map.py",
+ "calls": [
+  {
+   "caller": "14_manuscript_claim_map.py:74:<module>",
+   "frame": "23-lecture frame (complete 1,117-slide cohort)",
+   "n_calls": 36
+  }
+ ]
+}

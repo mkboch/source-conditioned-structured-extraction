@@ -1,0 +1,46 @@
+task,source_contrast,configuration,run,SMU_marginal,SMU_simultaneous
+concepts,MM-TX,"lexical N0 (published, term + category exact)",exact_N0,0:2:1,0:2:1
+concepts,MM-TX,exact E1 (term only),exact_E1,0:2:1,0:2:1
+concepts,MM-TX,"exact N0c (term + category, componentwise)",exact_N0c,0:2:1,0:2:1
+concepts,MM-TX,mpnet p99 primary (term only),sem_mpnet_p99_primary,0:3:0,0:3:0
+concepts,MM-TX,mpnet p99 variant (term + category exact),sem_mpnet_p99_variant,0:2:1,0:2:1
+concepts,MM-TX,bge p99 primary (term only),sem_bge_p99_primary,0:3:0,0:3:0
+concepts,MM-TX,bge p99 variant (term + category exact),sem_bge_p99_variant,0:2:1,0:2:1
+concepts,MM-IMG,"lexical N0 (published, term + category exact)",exact_N0,2:1:0,1:1:1
+concepts,MM-IMG,exact E1 (term only),exact_E1,2:0:1,2:0:1
+concepts,MM-IMG,"exact N0c (term + category, componentwise)",exact_N0c,2:1:0,1:1:1
+concepts,MM-IMG,mpnet p99 primary (term only),sem_mpnet_p99_primary,3:0:0,3:0:0
+concepts,MM-IMG,mpnet p99 variant (term + category exact),sem_mpnet_p99_variant,2:0:1,2:0:1
+concepts,MM-IMG,bge p99 primary (term only),sem_bge_p99_primary,3:0:0,3:0:0
+concepts,MM-IMG,bge p99 variant (term + category exact),sem_bge_p99_variant,2:0:1,2:0:1
+concepts,TX-IMG,"lexical N0 (published, term + category exact)",exact_N0,3:0:0,3:0:0
+concepts,TX-IMG,exact E1 (term only),exact_E1,3:0:0,3:0:0
+concepts,TX-IMG,"exact N0c (term + category, componentwise)",exact_N0c,3:0:0,3:0:0
+concepts,TX-IMG,mpnet p99 primary (term only),sem_mpnet_p99_primary,3:0:0,3:0:0
+concepts,TX-IMG,mpnet p99 variant (term + category exact),sem_mpnet_p99_variant,3:0:0,3:0:0
+concepts,TX-IMG,bge p99 primary (term only),sem_bge_p99_primary,3:0:0,3:0:0
+concepts,TX-IMG,bge p99 variant (term + category exact),sem_bge_p99_variant,3:0:0,3:0:0
+relations,MM-TX,lexical N0 (published),exact_N0,0:3:0,0:3:0
+relations,MM-TX,exact N0c (s|p|o componentwise),exact_N0c,0:3:0,0:3:0
+relations,MM-TX,mpnet p99 primary (one string),sem_mpnet_p99_primary,0:2:1,0:1:2
+relations,MM-TX,mpnet p99 variant (component-wise),sem_mpnet_p99_variant,0:3:0,0:3:0
+relations,MM-TX,"mpnet p99 variant, plain dot product (D1)",rawdot_mpnet_p99_variant,0:3:0,0:3:0
+relations,MM-TX,bge p99 primary (one string),sem_bge_p99_primary,0:1:2,0:1:2
+relations,MM-TX,bge p99 variant (component-wise),sem_bge_p99_variant,0:3:0,0:3:0
+relations,MM-TX,"bge p99 variant, plain dot product (D1)",rawdot_bge_p99_variant,0:3:0,0:3:0
+relations,MM-IMG,lexical N0 (published),exact_N0,1:1:1,1:1:1
+relations,MM-IMG,exact N0c (s|p|o componentwise),exact_N0c,1:1:1,1:1:1
+relations,MM-IMG,mpnet p99 primary (one string),sem_mpnet_p99_primary,3:0:0,3:0:0
+relations,MM-IMG,mpnet p99 variant (component-wise),sem_mpnet_p99_variant,2:0:1,2:0:1
+relations,MM-IMG,"mpnet p99 variant, plain dot product (D1)",rawdot_mpnet_p99_variant,2:1:0,2:0:1
+relations,MM-IMG,bge p99 primary (one string),sem_bge_p99_primary,3:0:0,3:0:0
+relations,MM-IMG,bge p99 variant (component-wise),sem_bge_p99_variant,2:0:1,2:0:1
+relations,MM-IMG,"bge p99 variant, plain dot product (D1)",rawdot_bge_p99_variant,2:0:1,2:0:1
+relations,TX-IMG,lexical N0 (published),exact_N0,3:0:0,3:0:0
+relations,TX-IMG,exact N0c (s|p|o componentwise),exact_N0c,3:0:0,3:0:0
+relations,TX-IMG,mpnet p99 primary (one string),sem_mpnet_p99_primary,3:0:0,3:0:0
+relations,TX-IMG,mpnet p99 variant (component-wise),sem_mpnet_p99_variant,3:0:0,3:0:0
+relations,TX-IMG,"mpnet p99 variant, plain dot product (D1)",rawdot_mpnet_p99_variant,3:0:0,3:0:0
+relations,TX-IMG,bge p99 primary (one string),sem_bge_p99_primary,3:0:0,3:0:0
+relations,TX-IMG,bge p99 variant (component-wise),sem_bge_p99_variant,3:0:0,3:0:0
+relations,TX-IMG,"bge p99 variant, plain dot product (D1)",rawdot_bge_p99_variant,3:0:0,3:0:0

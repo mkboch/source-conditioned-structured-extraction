@@ -1,0 +1,6 @@
+lecture,slide_id,image_path,text_path,image_sha256,text_sha256
+Lecture1,Slide1,@@MILU_ROOT@@/Lecture1/Images/Slide1.JPG,@@MILU_ROOT@@/Lecture1/Texts/Slide1.txt,1f78134298acbdc9d1d60b87e453a07885a46a63bd147c459672203c5ced1ad7,4f6473b3b7903363c1dc20343c78ac2c4ebb555fad436fcc9827994a8e5bf023
+Lecture1,Slide11,@@MILU_ROOT@@/Lecture1/Images/Slide11.JPG,@@MILU_ROOT@@/Lecture1/Texts/Slide11.txt,feac88c6512a2902e216accb53be8e938c177a0f30d4bbf377cff3328bdb423a,96764d84e0ddea65e2f2c49db82a9ace929d461b4e2e2cf9cc8fb04e9170e358
+Lecture1,Slide21,@@MILU_ROOT@@/Lecture1/Images/Slide21.JPG,@@MILU_ROOT@@/Lecture1/Texts/Slide21.txt,e6f30e43a0ca619c7c3d375512ed6f4f3cef2f6f3232ba4c87d1aaf35e533e61,0ed5162f4de1cf25ae34d6726ea17cf3efaa1d9a2f2c00354daf3b30593b3cda
+Lecture1,Slide31,@@MILU_ROOT@@/Lecture1/Images/Slide31.JPG,@@MILU_ROOT@@/Lecture1/Texts/Slide31.txt,6a674d3b50cd2af618969f754ecb549324b878eac0fc7225b95fe7dab899e4ba,ccb131e95bf4de18ef707628fc5378ec817fb607e22a40fc4a4cad4a067021aa
+Lecture1,Slide41,@@MILU_ROOT@@/Lecture1/Images/Slide41.JPG,@@MILU_ROOT@@/Lecture1/Texts/Slide41.txt,73809aaa8701d6f6dd45f8b69c82358945ab6c17b2eae44f16f5b2d82fd86d79,a0d79cdc2cdb7ccb3cc5dfd572fbd1e623103155f19c1c317482fab93475c71c

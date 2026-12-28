@@ -1,0 +1,25 @@
+{
+ "script": "11_factor_sensitivity.py",
+ "matcher": "semantic",
+ "items": "primary",
+ "encoder": "mpnet",
+ "percentile": "p99",
+ "tau": {
+  "concepts": {
+   "item": 0.4909768335072294
+  },
+  "triples": {
+   "item": 0.46882907760838816,
+   "s": 0.4977179200414891,
+   "p": 1.0,
+   "o": 0.417061141770673
+  }
+ },
+ "raw_dot": false,
+ "seconds": 25.1,
+ "set_index_calls": 65,
+ "jacc_calls": {
+  "concepts": 50402,
+  "triples": 54517
+ }
+}

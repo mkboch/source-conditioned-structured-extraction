@@ -1,0 +1,978 @@
+{
+  "analysis_protocol": {
+    "N_lectures": 22,
+    "N_slides": 1062,
+    "bootstrap_resamples": 10000,
+    "bootstrap_seed": 20260821,
+    "manifest": "@@MILU_ROOT@@/experiment_v3_main/manifests/milu1062_manifest.csv",
+    "note": "All analyses use frozen outputs. No model inference is performed."
+  },
+  "directed_containment": [
+    {
+      "MM_contained_in_TX": {
+        "ci_high": 0.52431159304533,
+        "ci_low": 0.429868761712757,
+        "mean": 0.47569140581079566,
+        "n_clusters": 22,
+        "n_slides": 1049
+      },
+      "N_MM_denominator_nonempty": 1049,
+      "N_TX_denominator_nonempty": 1019,
+      "N_pair_valid": 1057,
+      "TX_contained_in_MM": {
+        "ci_high": 0.5198283433449539,
+        "ci_low": 0.43175117763659443,
+        "mean": 0.4751585035383783,
+        "n_clusters": 22,
+        "n_slides": 1019
+      },
+      "jaccard": {
+        "ci_high": 0.3835736485446068,
+        "ci_low": 0.3041523902401842,
+        "mean": 0.3429683888207515,
+        "n_clusters": 22,
+        "n_slides": 1049
+      },
+      "model": "InternVL3-14B",
+      "pair": "MM-TX",
+      "task": "concepts"
+    },
+    {
+      "IMG_contained_in_MM": {
+        "ci_high": 0.4986763664755439,
+        "ci_low": 0.4399992446460259,
+        "mean": 0.4690520141875769,
+        "n_clusters": 22,
+        "n_slides": 1020
+      },
+      "MM_contained_in_IMG": {
+        "ci_high": 0.33400925397160225,
+        "ci_low": 0.28494777032039426,
+        "mean": 0.3103451641692441,
+        "n_clusters": 22,
+        "n_slides": 1052
+      },
+      "N_IMG_denominator_nonempty": 1020,
+      "N_MM_denominator_nonempty": 1052,
+      "N_pair_valid": 1060,
+      "jaccard": {
+        "ci_high": 0.2730862451409742,
+        "ci_low": 0.23153487646708965,
+        "mean": 0.25286565396133714,
+        "n_clusters": 22,
+        "n_slides": 1052
+      },
+      "model": "InternVL3-14B",
+      "pair": "MM-IMG",
+      "task": "concepts"
+    },
+    {
+      "IMG_contained_in_TX": {
+        "ci_high": 0.26179084020569515,
+        "ci_low": 0.1916893143363006,
+        "mean": 0.2258309849002973,
+        "n_clusters": 22,
+        "n_slides": 1017
+      },
+      "N_IMG_denominator_nonempty": 1017,
+      "N_TX_denominator_nonempty": 1018,
+      "N_pair_valid": 1057,
+      "TX_contained_in_IMG": {
+        "ci_high": 0.15863398603573584,
+        "ci_low": 0.12042947263469031,
+        "mean": 0.1388020681361442,
+        "n_clusters": 22,
+        "n_slides": 1018
+      },
+      "jaccard": {
+        "ci_high": 0.11161610351712528,
+        "ci_low": 0.08121960630027973,
+        "mean": 0.09576209610353083,
+        "n_clusters": 22,
+        "n_slides": 1041
+      },
+      "model": "InternVL3-14B",
+      "pair": "TX-IMG",
+      "task": "concepts"
+    },
+    {
+      "MM_contained_in_TX": {
+        "ci_high": 0.2209534825666866,
+        "ci_low": 0.19031942776245514,
+        "mean": 0.20509200556389212,
+        "n_clusters": 22,
+        "n_slides": 1054
+      },
+      "N_MM_denominator_nonempty": 1054,
+      "N_TX_denominator_nonempty": 1032,
+      "N_pair_valid": 1060,
+      "TX_contained_in_MM": {
+        "ci_high": 0.20999853040952643,
+        "ci_low": 0.17591065872613565,
+        "mean": 0.1923620336797053,
+        "n_clusters": 22,
+        "n_slides": 1032
+      },
+      "jaccard": {
+        "ci_high": 0.1424069647934348,
+        "ci_low": 0.11422784247585933,
+        "mean": 0.12733556207397412,
+        "n_clusters": 22,
+        "n_slides": 1054
+      },
+      "model": "InternVL3-14B",
+      "pair": "MM-TX",
+      "task": "relations"
+    },
+    {
+      "IMG_contained_in_MM": {
+        "ci_high": 0.17857922753254674,
+        "ci_low": 0.12347057626408112,
+        "mean": 0.1515494486134021,
+        "n_clusters": 22,
+        "n_slides": 860
+      },
+      "MM_contained_in_IMG": {
+        "ci_high": 0.12662068967480897,
+        "ci_low": 0.07432900660869167,
+        "mean": 0.10047767599122279,
+        "n_clusters": 22,
+        "n_slides": 1050
+      },
+      "N_IMG_denominator_nonempty": 860,
+      "N_MM_denominator_nonempty": 1050,
+      "N_pair_valid": 1056,
+      "jaccard": {
+        "ci_high": 0.10360689046898461,
+        "ci_low": 0.06002504541555752,
+        "mean": 0.08185980514407794,
+        "n_clusters": 22,
+        "n_slides": 1054
+      },
+      "model": "InternVL3-14B",
+      "pair": "MM-IMG",
+      "task": "relations"
+    },
+    {
+      "IMG_contained_in_TX": {
+        "ci_high": 0.010534827277113402,
+        "ci_low": 0.0024452183147471965,
+        "mean": 0.005694905869324474,
+        "n_clusters": 22,
+        "n_slides": 860
+      },
+      "N_IMG_denominator_nonempty": 860,
+      "N_TX_denominator_nonempty": 1028,
+      "N_pair_valid": 1056,
+      "TX_contained_in_IMG": {
+        "ci_high": 0.004252742052849434,
+        "ci_low": 0.0010746816698299856,
+        "mean": 0.002370126757858504,
+        "n_clusters": 22,
+        "n_slides": 1028
+      },
+      "jaccard": {
+        "ci_high": 0.0029589278976415623,
+        "ci_low": 0.0007109927338856025,
+        "mean": 0.0016127927976827842,
+        "n_clusters": 22,
+        "n_slides": 1048
+      },
+      "model": "InternVL3-14B",
+      "pair": "TX-IMG",
+      "task": "relations"
+    },
+    {
+      "MM_contained_in_TX": {
+        "ci_high": 0.640735178608458,
+        "ci_low": 0.5766480718928989,
+        "mean": 0.6081845983968392,
+        "n_clusters": 22,
+        "n_slides": 1032
+      },
+      "N_MM_denominator_nonempty": 1032,
+      "N_TX_denominator_nonempty": 1021,
+      "N_pair_valid": 1044,
+      "TX_contained_in_MM": {
+        "ci_high": 0.6093896672297221,
+        "ci_low": 0.5670476456152269,
+        "mean": 0.5881527030515911,
+        "n_clusters": 22,
+        "n_slides": 1021
+      },
+      "jaccard": {
+        "ci_high": 0.4792162445763526,
+        "ci_low": 0.43084584436190027,
+        "mean": 0.4546589497797846,
+        "n_clusters": 22,
+        "n_slides": 1033
+      },
+      "model": "Gemma-4-31B",
+      "pair": "MM-TX",
+      "task": "concepts"
+    },
+    {
+      "IMG_contained_in_MM": {
+        "ci_high": 0.6022435277845083,
+        "ci_low": 0.5427954162072038,
+        "mean": 0.5736851026642383,
+        "n_clusters": 22,
+        "n_slides": 1016
+      },
+      "MM_contained_in_IMG": {
+        "ci_high": 0.4167588602911618,
+        "ci_low": 0.35396646068313875,
+        "mean": 0.386942780539635,
+        "n_clusters": 22,
+        "n_slides": 1030
+      },
+      "N_IMG_denominator_nonempty": 1016,
+      "N_MM_denominator_nonempty": 1030,
+      "N_pair_valid": 1042,
+      "jaccard": {
+        "ci_high": 0.3528590307236022,
+        "ci_low": 0.29992657250117266,
+        "mean": 0.3276468799078825,
+        "n_clusters": 22,
+        "n_slides": 1032
+      },
+      "model": "Gemma-4-31B",
+      "pair": "MM-IMG",
+      "task": "concepts"
+    },
+    {
+      "IMG_contained_in_TX": {
+        "ci_high": 0.2938687832278918,
+        "ci_low": 0.23521643807838613,
+        "mean": 0.26542522608246943,
+        "n_clusters": 22,
+        "n_slides": 1010
+      },
+      "N_IMG_denominator_nonempty": 1010,
+      "N_TX_denominator_nonempty": 1013,
+      "N_pair_valid": 1036,
+      "TX_contained_in_IMG": {
+        "ci_high": 0.18696663550622597,
+        "ci_low": 0.14743089027808776,
+        "mean": 0.1670318579189786,
+        "n_clusters": 22,
+        "n_slides": 1013
+      },
+      "jaccard": {
+        "ci_high": 0.1301926480730543,
+        "ci_low": 0.10227433300156764,
+        "mean": 0.11633828589527433,
+        "n_clusters": 22,
+        "n_slides": 1027
+      },
+      "model": "Gemma-4-31B",
+      "pair": "TX-IMG",
+      "task": "concepts"
+    },
+    {
+      "MM_contained_in_TX": {
+        "ci_high": 0.28602811709130904,
+        "ci_low": 0.24838079018492734,
+        "mean": 0.26692207618745273,
+        "n_clusters": 22,
+        "n_slides": 1053
+      },
+      "N_MM_denominator_nonempty": 1053,
+      "N_TX_denominator_nonempty": 1040,
+      "N_pair_valid": 1057,
+      "TX_contained_in_MM": {
+        "ci_high": 0.26177575557852956,
+        "ci_low": 0.228793993643054,
+        "mean": 0.24438787070441928,
+        "n_clusters": 22,
+        "n_slides": 1040
+      },
+      "jaccard": {
+        "ci_high": 0.18114392887639288,
+        "ci_low": 0.15387452876201052,
+        "mean": 0.16659370639258467,
+        "n_clusters": 22,
+        "n_slides": 1056
+      },
+      "model": "Gemma-4-31B",
+      "pair": "MM-TX",
+      "task": "relations"
+    },
+    {
+      "IMG_contained_in_MM": {
+        "ci_high": 0.2819228200193834,
+        "ci_low": 0.1972174450374976,
+        "mean": 0.23817100761944854,
+        "n_clusters": 22,
+        "n_slides": 1006
+      },
+      "MM_contained_in_IMG": {
+        "ci_high": 0.2189005115362187,
+        "ci_low": 0.14471364345120674,
+        "mean": 0.18146974605766286,
+        "n_clusters": 22,
+        "n_slides": 1046
+      },
+      "N_IMG_denominator_nonempty": 1006,
+      "N_MM_denominator_nonempty": 1046,
+      "N_pair_valid": 1050,
+      "jaccard": {
+        "ci_high": 0.18041874636903166,
+        "ci_low": 0.11610190497676152,
+        "mean": 0.14778908470936053,
+        "n_clusters": 22,
+        "n_slides": 1046
+      },
+      "model": "Gemma-4-31B",
+      "pair": "MM-IMG",
+      "task": "relations"
+    },
+    {
+      "IMG_contained_in_TX": {
+        "ci_high": 0.00870569476364904,
+        "ci_low": 0.004132591764064502,
+        "mean": 0.006302560398886119,
+        "n_clusters": 22,
+        "n_slides": 1007
+      },
+      "N_IMG_denominator_nonempty": 1007,
+      "N_TX_denominator_nonempty": 1034,
+      "N_pair_valid": 1051,
+      "TX_contained_in_IMG": {
+        "ci_high": 0.00460130612605706,
+        "ci_low": 0.0023253565853149825,
+        "mean": 0.003434142421086328,
+        "n_clusters": 22,
+        "n_slides": 1034
+      },
+      "jaccard": {
+        "ci_high": 0.002948522524554041,
+        "ci_low": 0.0015024974873413363,
+        "mean": 0.002202423801902364,
+        "n_clusters": 22,
+        "n_slides": 1048
+      },
+      "model": "Gemma-4-31B",
+      "pair": "TX-IMG",
+      "task": "relations"
+    },
+    {
+      "MM_contained_in_TX": {
+        "ci_high": 0.41367558741924826,
+        "ci_low": 0.3483762271937505,
+        "mean": 0.38075524000832195,
+        "n_clusters": 22,
+        "n_slides": 1008
+      },
+      "N_MM_denominator_nonempty": 1008,
+      "N_TX_denominator_nonempty": 958,
+      "N_pair_valid": 1028,
+      "TX_contained_in_MM": {
+        "ci_high": 0.4744709222717589,
+        "ci_low": 0.41662105164644797,
+        "mean": 0.44566165910804517,
+        "n_clusters": 22,
+        "n_slides": 958
+      },
+      "jaccard": {
+        "ci_high": 0.305984735463942,
+        "ci_low": 0.2532374949663172,
+        "mean": 0.27974067662684965,
+        "n_clusters": 22,
+        "n_slides": 1010
+      },
+      "model": "Qwen3-VL-32B-Instruct",
+      "pair": "MM-TX",
+      "task": "concepts"
+    },
+    {
+      "IMG_contained_in_MM": {
+        "ci_high": 0.4156418219113752,
+        "ci_low": 0.36167550873350346,
+        "mean": 0.3888113991358238,
+        "n_clusters": 22,
+        "n_slides": 911
+      },
+      "MM_contained_in_IMG": {
+        "ci_high": 0.2940134638276961,
+        "ci_low": 0.25133522053086255,
+        "mean": 0.2732626146209201,
+        "n_clusters": 22,
+        "n_slides": 1013
+      },
+      "N_IMG_denominator_nonempty": 911,
+      "N_MM_denominator_nonempty": 1013,
+      "N_pair_valid": 1033,
+      "jaccard": {
+        "ci_high": 0.21968125118111423,
+        "ci_low": 0.18241645230893352,
+        "mean": 0.20134251250035115,
+        "n_clusters": 22,
+        "n_slides": 1014
+      },
+      "model": "Qwen3-VL-32B-Instruct",
+      "pair": "MM-IMG",
+      "task": "concepts"
+    },
+    {
+      "IMG_contained_in_TX": {
+        "ci_high": 0.17190815790144032,
+        "ci_low": 0.12531257800687598,
+        "mean": 0.14854540368529534,
+        "n_clusters": 22,
+        "n_slides": 913
+      },
+      "N_IMG_denominator_nonempty": 913,
+      "N_TX_denominator_nonempty": 965,
+      "N_pair_valid": 1036,
+      "TX_contained_in_IMG": {
+        "ci_high": 0.13620748834139584,
+        "ci_low": 0.10400040414269135,
+        "mean": 0.1205640854811745,
+        "n_clusters": 22,
+        "n_slides": 965
+      },
+      "jaccard": {
+        "ci_high": 0.07980929315005912,
+        "ci_low": 0.058475880032772126,
+        "mean": 0.06927614296156488,
+        "n_clusters": 22,
+        "n_slides": 1002
+      },
+      "model": "Qwen3-VL-32B-Instruct",
+      "pair": "TX-IMG",
+      "task": "concepts"
+    },
+    {
+      "MM_contained_in_TX": {
+        "ci_high": 0.23190671182699915,
+        "ci_low": 0.1953742352783404,
+        "mean": 0.21378348999017519,
+        "n_clusters": 22,
+        "n_slides": 1036
+      },
+      "N_MM_denominator_nonempty": 1036,
+      "N_TX_denominator_nonempty": 994,
+      "N_pair_valid": 1045,
+      "TX_contained_in_MM": {
+        "ci_high": 0.22509183680243597,
+        "ci_low": 0.18883796806178663,
+        "mean": 0.20728477899251027,
+        "n_clusters": 22,
+        "n_slides": 994
+      },
+      "jaccard": {
+        "ci_high": 0.14439847171177841,
+        "ci_low": 0.11814190071222741,
+        "mean": 0.1315216528755633,
+        "n_clusters": 22,
+        "n_slides": 1039
+      },
+      "model": "Qwen3-VL-32B-Instruct",
+      "pair": "MM-TX",
+      "task": "relations"
+    },
+    {
+      "IMG_contained_in_MM": {
+        "ci_high": 0.0710589396133471,
+        "ci_low": 0.05010578426644425,
+        "mean": 0.06022912563793067,
+        "n_clusters": 22,
+        "n_slides": 477
+      },
+      "MM_contained_in_IMG": {
+        "ci_high": 0.023218170085726166,
+        "ci_low": 0.01465173080338041,
+        "mean": 0.018761861157371024,
+        "n_clusters": 22,
+        "n_slides": 1040
+      },
+      "N_IMG_denominator_nonempty": 477,
+      "N_MM_denominator_nonempty": 1040,
+      "N_pair_valid": 1049,
+      "jaccard": {
+        "ci_high": 0.015971136303073827,
+        "ci_low": 0.010075506473598048,
+        "mean": 0.012920867958269367,
+        "n_clusters": 22,
+        "n_slides": 1040
+      },
+      "model": "Qwen3-VL-32B-Instruct",
+      "pair": "MM-IMG",
+      "task": "relations"
+    },
+    {
+      "IMG_contained_in_TX": {
+        "ci_high": 0.005413014586922431,
+        "ci_low": 0.0016413451111512744,
+        "mean": 0.0034395078605604923,
+        "n_clusters": 22,
+        "n_slides": 475
+      },
+      "N_IMG_denominator_nonempty": 475,
+      "N_TX_denominator_nonempty": 997,
+      "N_pair_valid": 1053,
+      "TX_contained_in_IMG": {
+        "ci_high": 0.0013944690694938956,
+        "ci_low": 0.0003773816891032147,
+        "mean": 0.0008400131017984579,
+        "n_clusters": 22,
+        "n_slides": 997
+      },
+      "jaccard": {
+        "ci_high": 0.0009182049119371108,
+        "ci_low": 0.0002548366887529732,
+        "mean": 0.0005609882842025699,
+        "n_clusters": 22,
+        "n_slides": 1008
+      },
+      "model": "Qwen3-VL-32B-Instruct",
+      "pair": "TX-IMG",
+      "task": "relations"
+    }
+  ],
+  "normalized_unique_item_yield": [
+    {
+      "N_universe": 1062,
+      "N_valid": 1061,
+      "mean_unique_items": 8.301602262016965,
+      "median_unique_items": 8,
+      "model": "InternVL3-14B",
+      "q25": 6.0,
+      "q75": 10.0,
+      "source": "MM",
+      "task": "concepts",
+      "zero_rate_pct_valid": 0.7540056550424128
+    },
+    {
+      "N_universe": 1062,
+      "N_valid": 1058,
+      "mean_unique_items": 8.331758034026466,
+      "median_unique_items": 8.0,
+      "model": "InternVL3-14B",
+      "q25": 6.0,
+      "q75": 10.0,
+      "source": "TX",
+      "task": "concepts",
+      "zero_rate_pct_valid": 3.6862003780718338
+    },
+    {
+      "N_universe": 1062,
+      "N_valid": 1061,
+      "mean_unique_items": 5.623939679547597,
+      "median_unique_items": 5,
+      "model": "InternVL3-14B",
+      "q25": 4.0,
+      "q75": 7.0,
+      "source": "IMG",
+      "task": "concepts",
+      "zero_rate_pct_valid": 3.770028275212064
+    },
+    {
+      "N_universe": 1062,
+      "N_valid": 1061,
+      "mean_unique_items": 8.572101790763432,
+      "median_unique_items": 8,
+      "model": "InternVL3-14B",
+      "q25": 6.0,
+      "q75": 10.0,
+      "source": "MM",
+      "task": "relations",
+      "zero_rate_pct_valid": 0.5655042412818096
+    },
+    {
+      "N_universe": 1062,
+      "N_valid": 1061,
+      "mean_unique_items": 9.661639962299716,
+      "median_unique_items": 9,
+      "model": "InternVL3-14B",
+      "q25": 7.0,
+      "q75": 12.0,
+      "source": "TX",
+      "task": "relations",
+      "zero_rate_pct_valid": 2.639019792648445
+    },
+    {
+      "N_universe": 1062,
+      "N_valid": 1057,
+      "mean_unique_items": 5.0368968779564804,
+      "median_unique_items": 4,
+      "model": "InternVL3-14B",
+      "q25": 2.0,
+      "q75": 7.0,
+      "source": "IMG",
+      "task": "relations",
+      "zero_rate_pct_valid": 18.543046357615893
+    },
+    {
+      "N_universe": 1062,
+      "N_valid": 1053,
+      "mean_unique_items": 8.37037037037037,
+      "median_unique_items": 8,
+      "model": "Gemma-4-31B",
+      "q25": 6.0,
+      "q75": 10.0,
+      "source": "MM",
+      "task": "concepts",
+      "zero_rate_pct_valid": 1.1396011396011396
+    },
+    {
+      "N_universe": 1062,
+      "N_valid": 1050,
+      "mean_unique_items": 8.32095238095238,
+      "median_unique_items": 8.0,
+      "model": "Gemma-4-31B",
+      "q25": 6.0,
+      "q75": 11.0,
+      "source": "TX",
+      "task": "concepts",
+      "zero_rate_pct_valid": 2.2857142857142856
+    },
+    {
+      "N_universe": 1062,
+      "N_valid": 1047,
+      "mean_unique_items": 5.74116523400191,
+      "median_unique_items": 5,
+      "model": "Gemma-4-31B",
+      "q25": 3.0,
+      "q75": 8.0,
+      "source": "IMG",
+      "task": "concepts",
+      "zero_rate_pct_valid": 2.483285577841452
+    },
+    {
+      "N_universe": 1062,
+      "N_valid": 1057,
+      "mean_unique_items": 7.941343424787133,
+      "median_unique_items": 7,
+      "model": "Gemma-4-31B",
+      "q25": 5.0,
+      "q75": 10.0,
+      "source": "MM",
+      "task": "relations",
+      "zero_rate_pct_valid": 0.3784295175023652
+    },
+    {
+      "N_universe": 1062,
+      "N_valid": 1062,
+      "mean_unique_items": 8.596986817325801,
+      "median_unique_items": 8.0,
+      "model": "Gemma-4-31B",
+      "q25": 6.0,
+      "q75": 11.0,
+      "source": "TX",
+      "task": "relations",
+      "zero_rate_pct_valid": 1.60075329566855
+    },
+    {
+      "N_universe": 1062,
+      "N_valid": 1051,
+      "mean_unique_items": 5.524262607040914,
+      "median_unique_items": 4,
+      "model": "Gemma-4-31B",
+      "q25": 2.0,
+      "q75": 7.0,
+      "source": "IMG",
+      "task": "relations",
+      "zero_rate_pct_valid": 4.186489058039962
+    },
+    {
+      "N_universe": 1062,
+      "N_valid": 1037,
+      "mean_unique_items": 11.521697203471552,
+      "median_unique_items": 11,
+      "model": "Qwen3-VL-32B-Instruct",
+      "q25": 9.0,
+      "q75": 14.0,
+      "source": "MM",
+      "task": "concepts",
+      "zero_rate_pct_valid": 1.9286403085824493
+    },
+    {
+      "N_universe": 1062,
+      "N_valid": 1044,
+      "mean_unique_items": 9.919540229885058,
+      "median_unique_items": 10.0,
+      "model": "Qwen3-VL-32B-Instruct",
+      "q25": 7.0,
+      "q75": 13.0,
+      "source": "TX",
+      "task": "concepts",
+      "zero_rate_pct_valid": 6.800766283524904
+    },
+    {
+      "N_universe": 1062,
+      "N_valid": 1050,
+      "mean_unique_items": 8.732380952380952,
+      "median_unique_items": 8.0,
+      "model": "Qwen3-VL-32B-Instruct",
+      "q25": 6.0,
+      "q75": 11.0,
+      "source": "IMG",
+      "task": "concepts",
+      "zero_rate_pct_valid": 11.714285714285714
+    },
+    {
+      "N_universe": 1062,
+      "N_valid": 1051,
+      "mean_unique_items": 11.383444338725024,
+      "median_unique_items": 11,
+      "model": "Qwen3-VL-32B-Instruct",
+      "q25": 8.0,
+      "q75": 14.0,
+      "source": "MM",
+      "task": "relations",
+      "zero_rate_pct_valid": 0.8563273073263559
+    },
+    {
+      "N_universe": 1062,
+      "N_valid": 1055,
+      "mean_unique_items": 12.35829383886256,
+      "median_unique_items": 12,
+      "model": "Qwen3-VL-32B-Instruct",
+      "q25": 9.0,
+      "q75": 16.0,
+      "source": "TX",
+      "task": "relations",
+      "zero_rate_pct_valid": 5.308056872037914
+    },
+    {
+      "N_universe": 1062,
+      "N_valid": 1060,
+      "mean_unique_items": 3.952830188679245,
+      "median_unique_items": 0.0,
+      "model": "Qwen3-VL-32B-Instruct",
+      "q25": 0.0,
+      "q75": 8.0,
+      "source": "IMG",
+      "task": "relations",
+      "zero_rate_pct_valid": 54.716981132075475
+    }
+  ],
+  "paired_source_vs_model": [
+    {
+      "N_common_scored": 1027,
+      "N_model_scored": 1028,
+      "N_source_scored": 1052,
+      "bootstrap_p_delta_gt_0": 0.1364,
+      "bootstrap_p_delta_lt_0": 0.8636,
+      "ci_high": 0.009583338302867896,
+      "ci_low": -0.037061298306758805,
+      "common_slide_delta": {
+        "ci_high": 0.01043617966773583,
+        "ci_low": -0.037076277896197794,
+        "mean": -0.012303311972340032,
+        "n_clusters": 22,
+        "n_slides": 1027
+      },
+      "delta_source_minus_model": -0.012777182401527976,
+      "model": "InternVL3-14B",
+      "model_agreement": 0.2656428363628651,
+      "model_comparison": "InternVL3-14B vs Qwen3-VL-32B-Instruct: MM",
+      "source_agreement": 0.25286565396133714,
+      "source_comparison": "InternVL3-14B: MM vs IMG",
+      "task": "concepts",
+      "verdict": "UNRESOLVED"
+    },
+    {
+      "N_common_scored": 1040,
+      "N_model_scored": 1046,
+      "N_source_scored": 1054,
+      "bootstrap_p_delta_gt_0": 0.7317,
+      "bootstrap_p_delta_lt_0": 0.2683,
+      "ci_high": 0.023497803126044034,
+      "ci_low": -0.013797437314683273,
+      "common_slide_delta": {
+        "ci_high": 0.02051874636353204,
+        "ci_low": -0.0165179924336361,
+        "mean": 0.0027064847730964006,
+        "n_clusters": 22,
+        "n_slides": 1040
+      },
+      "delta_source_minus_model": 0.0056702749072017194,
+      "model": "InternVL3-14B",
+      "model_agreement": 0.07618953023687622,
+      "model_comparison": "InternVL3-14B vs Qwen3-VL-32B-Instruct: MM",
+      "source_agreement": 0.08185980514407794,
+      "source_comparison": "InternVL3-14B: MM vs IMG",
+      "task": "relations",
+      "verdict": "UNRESOLVED"
+    },
+    {
+      "N_common_scored": 1014,
+      "N_model_scored": 1026,
+      "N_source_scored": 1032,
+      "bootstrap_p_delta_gt_0": 0.9992,
+      "bootstrap_p_delta_lt_0": 0.0008,
+      "ci_high": 0.08583571390076049,
+      "ci_low": 0.02143855695519164,
+      "common_slide_delta": {
+        "ci_high": 0.08888389000048329,
+        "ci_low": 0.022140807093627844,
+        "mean": 0.056782146301563426,
+        "n_clusters": 22,
+        "n_slides": 1014
+      },
+      "delta_source_minus_model": 0.05497937681386467,
+      "model": "Gemma-4-31B",
+      "model_agreement": 0.2726675030940178,
+      "model_comparison": "Gemma-4-31B vs Qwen3-VL-32B-Instruct: MM",
+      "source_agreement": 0.3276468799078825,
+      "source_comparison": "Gemma-4-31B: MM vs IMG",
+      "task": "concepts",
+      "verdict": "MODEL_MORE_DISRUPTIVE"
+    },
+    {
+      "N_common_scored": 1036,
+      "N_model_scored": 1044,
+      "N_source_scored": 1046,
+      "bootstrap_p_delta_gt_0": 1.0,
+      "bootstrap_p_delta_lt_0": 0.0,
+      "ci_high": 0.1110151200949607,
+      "ci_low": 0.052332598875990274,
+      "common_slide_delta": {
+        "ci_high": 0.11143403712898954,
+        "ci_low": 0.052054098356636574,
+        "mean": 0.08145206731618608,
+        "n_clusters": 22,
+        "n_slides": 1036
+      },
+      "delta_source_minus_model": 0.08133347202001669,
+      "model": "Gemma-4-31B",
+      "model_agreement": 0.06645561268934384,
+      "model_comparison": "Gemma-4-31B vs Qwen3-VL-32B-Instruct: MM",
+      "source_agreement": 0.14778908470936053,
+      "source_comparison": "Gemma-4-31B: MM vs IMG",
+      "task": "relations",
+      "verdict": "MODEL_MORE_DISRUPTIVE"
+    },
+    {
+      "N_common_scored": 1013,
+      "N_model_scored": 1028,
+      "N_source_scored": 1014,
+      "bootstrap_p_delta_gt_0": 0.0,
+      "bootstrap_p_delta_lt_0": 1.0,
+      "ci_high": -0.04077824915395464,
+      "ci_low": -0.08763684335964597,
+      "common_slide_delta": {
+        "ci_high": -0.04284702699397256,
+        "ci_low": -0.0923677243392983,
+        "mean": -0.06772758012752209,
+        "n_clusters": 22,
+        "n_slides": 1013
+      },
+      "delta_source_minus_model": -0.06430032386251397,
+      "model": "Qwen3-VL-32B-Instruct",
+      "model_agreement": 0.2656428363628651,
+      "model_comparison": "Qwen3-VL-32B-Instruct vs InternVL3-14B: MM",
+      "source_agreement": 0.20134251250035115,
+      "source_comparison": "Qwen3-VL-32B-Instruct: MM vs IMG",
+      "task": "concepts",
+      "verdict": "SOURCE_MORE_DISRUPTIVE"
+    },
+    {
+      "N_common_scored": 1036,
+      "N_model_scored": 1044,
+      "N_source_scored": 1040,
+      "bootstrap_p_delta_gt_0": 0.0,
+      "bootstrap_p_delta_lt_0": 1.0,
+      "ci_high": -0.04519964916803515,
+      "ci_low": -0.06265974321178523,
+      "common_slide_delta": {
+        "ci_high": -0.04543630519962972,
+        "ci_low": -0.06302121527587812,
+        "mean": -0.05387347945271266,
+        "n_clusters": 22,
+        "n_slides": 1036
+      },
+      "delta_source_minus_model": -0.053534744731074474,
+      "model": "Qwen3-VL-32B-Instruct",
+      "model_agreement": 0.06645561268934384,
+      "model_comparison": "Qwen3-VL-32B-Instruct vs Gemma-4-31B: MM",
+      "source_agreement": 0.012920867958269367,
+      "source_comparison": "Qwen3-VL-32B-Instruct: MM vs IMG",
+      "task": "relations",
+      "verdict": "SOURCE_MORE_DISRUPTIVE"
+    }
+  ],
+  "qwen_deterministic_repeat": [
+    {
+      "N_common": 1062,
+      "N_raw_identical": 1062,
+      "N_structural_set_identical": 1037,
+      "raw_identical_pct": 100.0,
+      "structural_set_identical_pct": 97.64595103578155,
+      "task": "concepts"
+    },
+    {
+      "N_common": 1062,
+      "N_raw_identical": 1062,
+      "N_structural_set_identical": 1051,
+      "raw_identical_pct": 100.0,
+      "structural_set_identical_pct": 98.96421845574388,
+      "task": "relations"
+    }
+  ],
+  "three_model_prompt_vs_stochastic": [
+    {
+      "N_prompt_pairwise": 3,
+      "N_stochastic_seed_pairwise": 3,
+      "mean_prompt_agreement": 0.5573125339339243,
+      "mean_stochastic_agreement": 0.42063292575655886,
+      "model": "InternVL3-14B",
+      "prompt_minus_stochastic_agreement": 0.13667960817736546,
+      "task": "concepts",
+      "verdict": "STOCHASTIC_MORE_DISRUPTIVE"
+    },
+    {
+      "N_prompt_pairwise": 3,
+      "N_stochastic_seed_pairwise": 3,
+      "mean_prompt_agreement": 0.3307824005916065,
+      "mean_stochastic_agreement": 0.1336801922558275,
+      "model": "InternVL3-14B",
+      "prompt_minus_stochastic_agreement": 0.19710220833577902,
+      "task": "relations",
+      "verdict": "STOCHASTIC_MORE_DISRUPTIVE"
+    },
+    {
+      "N_prompt_pairwise": 3,
+      "N_stochastic_seed_pairwise": 3,
+      "mean_prompt_agreement": 0.7312620119716893,
+      "mean_stochastic_agreement": 0.7784655480823536,
+      "model": "Gemma-4-31B",
+      "prompt_minus_stochastic_agreement": -0.0472035361106643,
+      "task": "concepts",
+      "verdict": "PROMPT_MORE_DISRUPTIVE"
+    },
+    {
+      "N_prompt_pairwise": 3,
+      "N_stochastic_seed_pairwise": 3,
+      "mean_prompt_agreement": 0.3403045671779029,
+      "mean_stochastic_agreement": 0.42272279488563247,
+      "model": "Gemma-4-31B",
+      "prompt_minus_stochastic_agreement": -0.08241822770772955,
+      "task": "relations",
+      "verdict": "PROMPT_MORE_DISRUPTIVE"
+    },
+    {
+      "N_prompt_pairwise": 3,
+      "N_stochastic_seed_pairwise": 3,
+      "mean_prompt_agreement": 0.47714417139152604,
+      "mean_stochastic_agreement": 0.541412542543701,
+      "model": "Qwen3-VL-32B-Instruct",
+      "prompt_minus_stochastic_agreement": -0.06426837115217493,
+      "task": "concepts",
+      "verdict": "PROMPT_MORE_DISRUPTIVE"
+    },
+    {
+      "N_prompt_pairwise": 3,
+      "N_stochastic_seed_pairwise": 3,
+      "mean_prompt_agreement": 0.27704840951870474,
+      "mean_stochastic_agreement": 0.2749795057569121,
+      "model": "Qwen3-VL-32B-Instruct",
+      "prompt_minus_stochastic_agreement": 0.00206890376179264,
+      "task": "relations",
+      "verdict": "STOCHASTIC_MORE_DISRUPTIVE"
+    }
+  ]
+}

@@ -1,0 +1,178 @@
+{
+ "checks": {
+  "mpnet | p95 | variant": {
+   "concepts": {
+    "slide_pairs": 12954,
+    "matched_item_pairs": 63713,
+    "category_differs": 0,
+    "term_pairs_at_or_above_tau_blocked_by_category": 127747
+   },
+   "relations": {
+    "slide_pairs": 13172,
+    "matched_item_pairs": 35985,
+    "component_below_tau": 0,
+    "component_within_1e-12_below_tau_on_recomputation (floating-point tie)": 0
+   }
+  },
+  "mpnet | p95 | primary": {
+   "concepts": {
+    "slide_pairs": 12954,
+    "matched_item_pairs": 82433,
+    "category_differs": 0,
+    "note": "primary concept items are term-only (E1): categories are not part of the item"
+   },
+   "relations": {
+    "slide_pairs": 13172,
+    "matched_item_pairs": 77530,
+    "component_below_tau": 44631,
+    "component_within_1e-12_below_tau_on_recomputation (floating-point tie)": 0
+   }
+  },
+  "mpnet | p99 | variant": {
+   "concepts": {
+    "slide_pairs": 12954,
+    "matched_item_pairs": 58126,
+    "category_differs": 0,
+    "term_pairs_at_or_above_tau_blocked_by_category": 47381
+   },
+   "relations": {
+    "slide_pairs": 13172,
+    "matched_item_pairs": 24021,
+    "component_below_tau": 0,
+    "component_within_1e-12_below_tau_on_recomputation (floating-point tie)": 0
+   }
+  },
+  "mpnet | p99 | primary": {
+   "concepts": {
+    "slide_pairs": 12954,
+    "matched_item_pairs": 74814,
+    "category_differs": 0,
+    "note": "primary concept items are term-only (E1): categories are not part of the item"
+   },
+   "relations": {
+    "slide_pairs": 13172,
+    "matched_item_pairs": 71666,
+    "component_below_tau": 48916,
+    "component_within_1e-12_below_tau_on_recomputation (floating-point tie)": 0
+   }
+  },
+  "mpnet | p999 | variant": {
+   "concepts": {
+    "slide_pairs": 12954,
+    "matched_item_pairs": 46352,
+    "category_differs": 0,
+    "term_pairs_at_or_above_tau_blocked_by_category": 13177
+   },
+   "relations": {
+    "slide_pairs": 13172,
+    "matched_item_pairs": 18217,
+    "component_below_tau": 0,
+    "component_within_1e-12_below_tau_on_recomputation (floating-point tie)": 0
+   }
+  },
+  "mpnet | p999 | primary": {
+   "concepts": {
+    "slide_pairs": 12954,
+    "matched_item_pairs": 58449,
+    "category_differs": 0,
+    "note": "primary concept items are term-only (E1): categories are not part of the item"
+   },
+   "relations": {
+    "slide_pairs": 13172,
+    "matched_item_pairs": 54766,
+    "component_below_tau": 36939,
+    "component_within_1e-12_below_tau_on_recomputation (floating-point tie)": 0
+   }
+  },
+  "bge | p95 | variant": {
+   "concepts": {
+    "slide_pairs": 12954,
+    "matched_item_pairs": 63640,
+    "category_differs": 0,
+    "term_pairs_at_or_above_tau_blocked_by_category": 120814
+   },
+   "relations": {
+    "slide_pairs": 13172,
+    "matched_item_pairs": 35272,
+    "component_below_tau": 0,
+    "component_within_1e-12_below_tau_on_recomputation (floating-point tie)": 1
+   }
+  },
+  "bge | p95 | primary": {
+   "concepts": {
+    "slide_pairs": 12954,
+    "matched_item_pairs": 82588,
+    "category_differs": 0,
+    "note": "primary concept items are term-only (E1): categories are not part of the item"
+   },
+   "relations": {
+    "slide_pairs": 13172,
+    "matched_item_pairs": 76734,
+    "component_below_tau": 44632,
+    "component_within_1e-12_below_tau_on_recomputation (floating-point tie)": 0
+   }
+  },
+  "bge | p99 | variant": {
+   "concepts": {
+    "slide_pairs": 12954,
+    "matched_item_pairs": 58411,
+    "category_differs": 0,
+    "term_pairs_at_or_above_tau_blocked_by_category": 48132
+   },
+   "relations": {
+    "slide_pairs": 13172,
+    "matched_item_pairs": 24390,
+    "component_below_tau": 0,
+    "component_within_1e-12_below_tau_on_recomputation (floating-point tie)": 0
+   }
+  },
+  "bge | p99 | primary": {
+   "concepts": {
+    "slide_pairs": 12954,
+    "matched_item_pairs": 75203,
+    "category_differs": 0,
+    "note": "primary concept items are term-only (E1): categories are not part of the item"
+   },
+   "relations": {
+    "slide_pairs": 13172,
+    "matched_item_pairs": 70897,
+    "component_below_tau": 48002,
+    "component_within_1e-12_below_tau_on_recomputation (floating-point tie)": 0
+   }
+  },
+  "bge | p999 | variant": {
+   "concepts": {
+    "slide_pairs": 12954,
+    "matched_item_pairs": 46530,
+    "category_differs": 0,
+    "term_pairs_at_or_above_tau_blocked_by_category": 13432
+   },
+   "relations": {
+    "slide_pairs": 13172,
+    "matched_item_pairs": 18513,
+    "component_below_tau": 0,
+    "component_within_1e-12_below_tau_on_recomputation (floating-point tie)": 0
+   }
+  },
+  "bge | p999 | primary": {
+   "concepts": {
+    "slide_pairs": 12954,
+    "matched_item_pairs": 58805,
+    "category_differs": 0,
+    "note": "primary concept items are term-only (E1): categories are not part of the item"
+   },
+   "relations": {
+    "slide_pairs": 13172,
+    "matched_item_pairs": 55372,
+    "component_below_tau": 37319,
+    "component_within_1e-12_below_tau_on_recomputation (floating-point tie)": 0
+   }
+  }
+ },
+ "verdict": {
+  "variant_concepts_never_match_across_categories": true,
+  "variant_relations_every_component_reaches_tau": true,
+  "positive_control_primary_relations_has_component_failures": true,
+  "positive_control_variant_concepts_category_rule_blocks_pairs": true
+ }
+}

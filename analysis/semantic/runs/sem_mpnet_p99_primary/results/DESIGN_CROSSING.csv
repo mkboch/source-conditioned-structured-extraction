@@ -1,0 +1,18 @@
+factor_a,factor_b,cohort,status,note
+source,model,full1117,CROSSED,"3 sources x 3 models x 2 tasks at P0, greedy, final budget"
+source,prompt,-,NOT CROSSED,P1/P2 exist only for MM input
+source,seed,-,NOT CROSSED,seeds exist only for MM input
+source,budget,full1117,CROSSED (relations only),"512 vs 1,024 for all 3 sources x 3 models, relations only"
+source,temperature,-,NOT CROSSED,"T1.0 only MM, 100 slides"
+model,prompt,full1117,CROSSED,MM only
+model,seed,full1117,CROSSED,"MM, P0, T0.7 only"
+model,budget,full1117,CROSSED (relations only),concept budget only as a targeted census
+model,temperature,Human-100,CROSSED (100 slides),"MM, P0, seeds S1/S2 only"
+prompt,seed,-,NOT CROSSED,sampled runs use P0 only; prompt runs are greedy only
+prompt,budget,-,NOT CROSSED,prompt variants only at the final budget
+prompt,temperature,-,NOT CROSSED,T1.0 only with P0
+seed,temperature,Human-100,"CROSSED (2 seeds, 100 slides)","T0.7 has 3 seeds on 1,117; T1.0 has 2 seeds on Human-100"
+seed,budget,-,NOT CROSSED,seeds only at the final budget
+budget,temperature,-,NOT CROSSED,temperature runs only at the final budget
+task,any,full1117,DIFFERENT ENDPOINT,"concept and relation item sets are different units; task is a stratifier, not a variance factor"
+model scale (Qwen3.5-122B),any,Human-100,OBSERVATIONAL,different family/generation/serving stack; not a parameter-count manipulation

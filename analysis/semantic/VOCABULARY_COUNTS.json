@@ -1,0 +1,11 @@
+{
+ "n_unique_strings": 210168,
+ "n_empty_string": 1,
+ "by_role": {
+  "concepts:item": 24007,
+  "relations:item": 112434,
+  "relations:o": 57129,
+  "relations:p": 15452,
+  "relations:s": 21324
+ }
+}

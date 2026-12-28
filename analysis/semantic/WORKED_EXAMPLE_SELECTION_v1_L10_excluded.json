@@ -1,0 +1,609 @@
+{
+ "rule": "see the docstring of 14_worked_example.py",
+ "steps": [
+  {
+   "step": "all slides of the 1,117 cohort",
+   "remaining": 1117
+  },
+  {
+   "step": "all 18 records (3 models x MM/TX/IMG x 2 tasks) valid, non-empty, P0 greedy at 512/1,024",
+   "remaining": 420
+  },
+  {
+   "step": "Lecture 10 excluded",
+   "remaining": 405
+  },
+  {
+   "step": "no e-mail address in transcript, slide text (OCR) or any of the 18 outputs",
+   "remaining": 398
+  },
+  {
+   "step": "no URL in transcript, slide text (OCR) or any of the 18 outputs",
+   "remaining": 373
+  },
+  {
+   "step": "no phone number in transcript, slide text (OCR) or any of the 18 outputs",
+   "remaining": 367
+  },
+  {
+   "step": "no copyright/permission notice in transcript, slide text (OCR) or any of the 18 outputs",
+   "remaining": 344
+  },
+  {
+   "step": "no institution name in transcript, slide text (OCR) or any of the 18 outputs",
+   "remaining": 290
+  },
+  {
+   "step": "no course code in transcript, slide text (OCR) or any of the 18 outputs",
+   "remaining": 290
+  },
+  {
+   "step": "no person name from the dataset list (51 name tokens) and no honorific, degree or 'et al'",
+   "remaining": 243
+  },
+  {
+   "step": "no proper noun from the dictionary lexicon (9438 capitalized-only entries: given names, surnames incl. eponyms, places, organizations)",
+   "remaining": 156
+  }
+ ],
+ "removed_by_pattern": {
+  "e-mail address": 7,
+  "URL": 25,
+  "phone number": 6,
+  "copyright/permission notice": 23,
+  "institution name": 54,
+  "course code": 0
+ },
+ "dataset_name_tokens_count": 51,
+ "proper_noun_lexicon_size": 9438,
+ "wordlist_sha256": "9f513f1ceadb6a01c5485b7dbdfd5118dc66cd70b59cae2851292112d4066a32",
+ "ocr_engine_at_export": "tesseract 5.5.1",
+ "cohort_median_Q_concepts_MM_IMG": 0.14285714285714285,
+ "cohort_N": 1059,
+ "chosen": {
+  "lecture": "Lecture4",
+  "slide_id": "Slide35",
+  "manifest_row": 175,
+  "J_Q_concepts_MM_IMG": 0.14285714285714285,
+  "abs_distance_to_median": 0.0,
+  "n_tied_candidates": 6
+ },
+ "pairs": [
+  {
+   "task": "concepts",
+   "kind": "source",
+   "pair": "MM-TX",
+   "model": "InternVL3-14B",
+   "J_lexical": 0.4,
+   "J_semantic_mpnet_p99_primary": 0.75,
+   "n_a_lexical": 7,
+   "n_b_lexical": 7,
+   "n_a_semantic": 7,
+   "n_b_semantic": 7,
+   "m_semantic": 6,
+   "n_lexical_exact_matches": 4,
+   "n_semantic_identical_item_matches": 6,
+   "n_semantic_only_matches": 0
+  },
+  {
+   "task": "concepts",
+   "kind": "source",
+   "pair": "MM-IMG",
+   "model": "InternVL3-14B",
+   "J_lexical": 0.0,
+   "J_semantic_mpnet_p99_primary": 0.3333333333333333,
+   "n_a_lexical": 7,
+   "n_b_lexical": 5,
+   "n_a_semantic": 7,
+   "n_b_semantic": 5,
+   "m_semantic": 3,
+   "n_lexical_exact_matches": 0,
+   "n_semantic_identical_item_matches": 0,
+   "n_semantic_only_matches": 3
+  },
+  {
+   "task": "concepts",
+   "kind": "source",
+   "pair": "TX-IMG",
+   "model": "InternVL3-14B",
+   "J_lexical": 0.0,
+   "J_semantic_mpnet_p99_primary": 0.3333333333333333,
+   "n_a_lexical": 7,
+   "n_b_lexical": 5,
+   "n_a_semantic": 7,
+   "n_b_semantic": 5,
+   "m_semantic": 3,
+   "n_lexical_exact_matches": 0,
+   "n_semantic_identical_item_matches": 0,
+   "n_semantic_only_matches": 3
+  },
+  {
+   "task": "concepts",
+   "kind": "source",
+   "pair": "MM-TX",
+   "model": "Gemma-4-31B",
+   "J_lexical": 1.0,
+   "J_semantic_mpnet_p99_primary": 1.0,
+   "n_a_lexical": 6,
+   "n_b_lexical": 6,
+   "n_a_semantic": 6,
+   "n_b_semantic": 6,
+   "m_semantic": 6,
+   "n_lexical_exact_matches": 6,
+   "n_semantic_identical_item_matches": 6,
+   "n_semantic_only_matches": 0
+  },
+  {
+   "task": "concepts",
+   "kind": "source",
+   "pair": "MM-IMG",
+   "model": "Gemma-4-31B",
+   "J_lexical": 0.0,
+   "J_semantic_mpnet_p99_primary": 0.375,
+   "n_a_lexical": 6,
+   "n_b_lexical": 5,
+   "n_a_semantic": 6,
+   "n_b_semantic": 5,
+   "m_semantic": 3,
+   "n_lexical_exact_matches": 0,
+   "n_semantic_identical_item_matches": 0,
+   "n_semantic_only_matches": 3
+  },
+  {
+   "task": "concepts",
+   "kind": "source",
+   "pair": "TX-IMG",
+   "model": "Gemma-4-31B",
+   "J_lexical": 0.0,
+   "J_semantic_mpnet_p99_primary": 0.375,
+   "n_a_lexical": 6,
+   "n_b_lexical": 5,
+   "n_a_semantic": 6,
+   "n_b_semantic": 5,
+   "m_semantic": 3,
+   "n_lexical_exact_matches": 0,
+   "n_semantic_identical_item_matches": 0,
+   "n_semantic_only_matches": 3
+  },
+  {
+   "task": "concepts",
+   "kind": "source",
+   "pair": "MM-TX",
+   "model": "Qwen3-VL-32B-Instruct",
+   "J_lexical": 0.05555555555555555,
+   "J_semantic_mpnet_p99_primary": 0.7272727272727273,
+   "n_a_lexical": 9,
+   "n_b_lexical": 10,
+   "n_a_semantic": 9,
+   "n_b_semantic": 10,
+   "m_semantic": 8,
+   "n_lexical_exact_matches": 1,
+   "n_semantic_identical_item_matches": 6,
+   "n_semantic_only_matches": 2
+  },
+  {
+   "task": "concepts",
+   "kind": "source",
+   "pair": "MM-IMG",
+   "model": "Qwen3-VL-32B-Instruct",
+   "J_lexical": 0.14285714285714285,
+   "J_semantic_mpnet_p99_primary": 0.45454545454545453,
+   "n_a_lexical": 9,
+   "n_b_lexical": 7,
+   "n_a_semantic": 9,
+   "n_b_semantic": 7,
+   "m_semantic": 5,
+   "n_lexical_exact_matches": 2,
+   "n_semantic_identical_item_matches": 2,
+   "n_semantic_only_matches": 3
+  },
+  {
+   "task": "concepts",
+   "kind": "source",
+   "pair": "TX-IMG",
+   "model": "Qwen3-VL-32B-Instruct",
+   "J_lexical": 0.0,
+   "J_semantic_mpnet_p99_primary": 0.4166666666666667,
+   "n_a_lexical": 10,
+   "n_b_lexical": 7,
+   "n_a_semantic": 10,
+   "n_b_semantic": 7,
+   "m_semantic": 5,
+   "n_lexical_exact_matches": 0,
+   "n_semantic_identical_item_matches": 1,
+   "n_semantic_only_matches": 4
+  },
+  {
+   "task": "concepts",
+   "kind": "model pair (MM)",
+   "pair": "I-G",
+   "model": null,
+   "J_lexical": 0.08333333333333333,
+   "J_semantic_mpnet_p99_primary": 0.8571428571428571,
+   "n_a_lexical": 7,
+   "n_b_lexical": 6,
+   "n_a_semantic": 7,
+   "n_b_semantic": 6,
+   "m_semantic": 6,
+   "n_lexical_exact_matches": 1,
+   "n_semantic_identical_item_matches": 6,
+   "n_semantic_only_matches": 0
+  },
+  {
+   "task": "concepts",
+   "kind": "model pair (MM)",
+   "pair": "I-Q",
+   "model": null,
+   "J_lexical": 0.0,
+   "J_semantic_mpnet_p99_primary": 0.6,
+   "n_a_lexical": 7,
+   "n_b_lexical": 9,
+   "n_a_semantic": 7,
+   "n_b_semantic": 9,
+   "m_semantic": 6,
+   "n_lexical_exact_matches": 0,
+   "n_semantic_identical_item_matches": 4,
+   "n_semantic_only_matches": 2
+  },
+  {
+   "task": "concepts",
+   "kind": "model pair (MM)",
+   "pair": "G-Q",
+   "model": null,
+   "J_lexical": 0.15384615384615385,
+   "J_semantic_mpnet_p99_primary": 0.6666666666666666,
+   "n_a_lexical": 6,
+   "n_b_lexical": 9,
+   "n_a_semantic": 6,
+   "n_b_semantic": 9,
+   "m_semantic": 6,
+   "n_lexical_exact_matches": 2,
+   "n_semantic_identical_item_matches": 4,
+   "n_semantic_only_matches": 2
+  },
+  {
+   "task": "relations",
+   "kind": "source",
+   "pair": "MM-TX",
+   "model": "InternVL3-14B",
+   "J_lexical": 0.1111111111111111,
+   "J_semantic_mpnet_p99_primary": 0.5789473684210527,
+   "n_a_lexical": 14,
+   "n_b_lexical": 16,
+   "n_a_semantic": 14,
+   "n_b_semantic": 16,
+   "m_semantic": 11,
+   "n_lexical_exact_matches": 3,
+   "n_semantic_identical_item_matches": 3,
+   "n_semantic_only_matches": 8
+  },
+  {
+   "task": "relations",
+   "kind": "source",
+   "pair": "MM-IMG",
+   "model": "InternVL3-14B",
+   "J_lexical": 0.0,
+   "J_semantic_mpnet_p99_primary": 0.21428571428571427,
+   "n_a_lexical": 14,
+   "n_b_lexical": 3,
+   "n_a_semantic": 14,
+   "n_b_semantic": 3,
+   "m_semantic": 3,
+   "n_lexical_exact_matches": 0,
+   "n_semantic_identical_item_matches": 0,
+   "n_semantic_only_matches": 3
+  },
+  {
+   "task": "relations",
+   "kind": "source",
+   "pair": "TX-IMG",
+   "model": "InternVL3-14B",
+   "J_lexical": 0.0,
+   "J_semantic_mpnet_p99_primary": 0.1875,
+   "n_a_lexical": 16,
+   "n_b_lexical": 3,
+   "n_a_semantic": 16,
+   "n_b_semantic": 3,
+   "m_semantic": 3,
+   "n_lexical_exact_matches": 0,
+   "n_semantic_identical_item_matches": 0,
+   "n_semantic_only_matches": 3
+  },
+  {
+   "task": "relations",
+   "kind": "source",
+   "pair": "MM-TX",
+   "model": "Gemma-4-31B",
+   "J_lexical": 0.2,
+   "J_semantic_mpnet_p99_primary": 0.8,
+   "n_a_lexical": 8,
+   "n_b_lexical": 10,
+   "n_a_semantic": 8,
+   "n_b_semantic": 10,
+   "m_semantic": 8,
+   "n_lexical_exact_matches": 3,
+   "n_semantic_identical_item_matches": 3,
+   "n_semantic_only_matches": 5
+  },
+  {
+   "task": "relations",
+   "kind": "source",
+   "pair": "MM-IMG",
+   "model": "Gemma-4-31B",
+   "J_lexical": 0.0,
+   "J_semantic_mpnet_p99_primary": 0.5,
+   "n_a_lexical": 8,
+   "n_b_lexical": 4,
+   "n_a_semantic": 8,
+   "n_b_semantic": 4,
+   "m_semantic": 4,
+   "n_lexical_exact_matches": 0,
+   "n_semantic_identical_item_matches": 0,
+   "n_semantic_only_matches": 4
+  },
+  {
+   "task": "relations",
+   "kind": "source",
+   "pair": "TX-IMG",
+   "model": "Gemma-4-31B",
+   "J_lexical": 0.0,
+   "J_semantic_mpnet_p99_primary": 0.4,
+   "n_a_lexical": 10,
+   "n_b_lexical": 4,
+   "n_a_semantic": 10,
+   "n_b_semantic": 4,
+   "m_semantic": 4,
+   "n_lexical_exact_matches": 0,
+   "n_semantic_identical_item_matches": 0,
+   "n_semantic_only_matches": 4
+  },
+  {
+   "task": "relations",
+   "kind": "source",
+   "pair": "MM-TX",
+   "model": "Qwen3-VL-32B-Instruct",
+   "J_lexical": 0.03333333333333333,
+   "J_semantic_mpnet_p99_primary": 0.7222222222222222,
+   "n_a_lexical": 13,
+   "n_b_lexical": 18,
+   "n_a_semantic": 13,
+   "n_b_semantic": 18,
+   "m_semantic": 13,
+   "n_lexical_exact_matches": 1,
+   "n_semantic_identical_item_matches": 0,
+   "n_semantic_only_matches": 13
+  },
+  {
+   "task": "relations",
+   "kind": "source",
+   "pair": "MM-IMG",
+   "model": "Qwen3-VL-32B-Instruct",
+   "J_lexical": 0.0,
+   "J_semantic_mpnet_p99_primary": 0.6153846153846154,
+   "n_a_lexical": 13,
+   "n_b_lexical": 8,
+   "n_a_semantic": 13,
+   "n_b_semantic": 8,
+   "m_semantic": 8,
+   "n_lexical_exact_matches": 0,
+   "n_semantic_identical_item_matches": 0,
+   "n_semantic_only_matches": 8
+  },
+  {
+   "task": "relations",
+   "kind": "source",
+   "pair": "TX-IMG",
+   "model": "Qwen3-VL-32B-Instruct",
+   "J_lexical": 0.0,
+   "J_semantic_mpnet_p99_primary": 0.4444444444444444,
+   "n_a_lexical": 18,
+   "n_b_lexical": 8,
+   "n_a_semantic": 18,
+   "n_b_semantic": 8,
+   "m_semantic": 8,
+   "n_lexical_exact_matches": 0,
+   "n_semantic_identical_item_matches": 0,
+   "n_semantic_only_matches": 8
+  },
+  {
+   "task": "relations",
+   "kind": "model pair (MM)",
+   "pair": "I-G",
+   "model": null,
+   "J_lexical": 0.15789473684210525,
+   "J_semantic_mpnet_p99_primary": 0.5714285714285714,
+   "n_a_lexical": 14,
+   "n_b_lexical": 8,
+   "n_a_semantic": 14,
+   "n_b_semantic": 8,
+   "m_semantic": 8,
+   "n_lexical_exact_matches": 3,
+   "n_semantic_identical_item_matches": 2,
+   "n_semantic_only_matches": 6
+  },
+  {
+   "task": "relations",
+   "kind": "model pair (MM)",
+   "pair": "I-Q",
+   "model": null,
+   "J_lexical": 0.0,
+   "J_semantic_mpnet_p99_primary": 0.5882352941176471,
+   "n_a_lexical": 14,
+   "n_b_lexical": 13,
+   "n_a_semantic": 14,
+   "n_b_semantic": 13,
+   "m_semantic": 10,
+   "n_lexical_exact_matches": 0,
+   "n_semantic_identical_item_matches": 0,
+   "n_semantic_only_matches": 10
+  },
+  {
+   "task": "relations",
+   "kind": "model pair (MM)",
+   "pair": "G-Q",
+   "model": null,
+   "J_lexical": 0.0,
+   "J_semantic_mpnet_p99_primary": 0.6153846153846154,
+   "n_a_lexical": 8,
+   "n_b_lexical": 13,
+   "n_a_semantic": 8,
+   "n_b_semantic": 13,
+   "m_semantic": 8,
+   "n_lexical_exact_matches": 0,
+   "n_semantic_identical_item_matches": 0,
+   "n_semantic_only_matches": 8
+  }
+ ],
+ "record_item_counts": [
+  {
+   "model": "InternVL3-14B",
+   "task": "concepts",
+   "source": "MM",
+   "n_raw_items": 7,
+   "n_lexical_items": 7,
+   "n_semantic_primary_items": 7
+  },
+  {
+   "model": "InternVL3-14B",
+   "task": "concepts",
+   "source": "TX",
+   "n_raw_items": 7,
+   "n_lexical_items": 7,
+   "n_semantic_primary_items": 7
+  },
+  {
+   "model": "InternVL3-14B",
+   "task": "concepts",
+   "source": "IMG",
+   "n_raw_items": 5,
+   "n_lexical_items": 5,
+   "n_semantic_primary_items": 5
+  },
+  {
+   "model": "InternVL3-14B",
+   "task": "relations",
+   "source": "MM",
+   "n_raw_items": 14,
+   "n_lexical_items": 14,
+   "n_semantic_primary_items": 14
+  },
+  {
+   "model": "InternVL3-14B",
+   "task": "relations",
+   "source": "TX",
+   "n_raw_items": 16,
+   "n_lexical_items": 16,
+   "n_semantic_primary_items": 16
+  },
+  {
+   "model": "InternVL3-14B",
+   "task": "relations",
+   "source": "IMG",
+   "n_raw_items": 3,
+   "n_lexical_items": 3,
+   "n_semantic_primary_items": 3
+  },
+  {
+   "model": "Gemma-4-31B",
+   "task": "concepts",
+   "source": "MM",
+   "n_raw_items": 6,
+   "n_lexical_items": 6,
+   "n_semantic_primary_items": 6
+  },
+  {
+   "model": "Gemma-4-31B",
+   "task": "concepts",
+   "source": "TX",
+   "n_raw_items": 6,
+   "n_lexical_items": 6,
+   "n_semantic_primary_items": 6
+  },
+  {
+   "model": "Gemma-4-31B",
+   "task": "concepts",
+   "source": "IMG",
+   "n_raw_items": 5,
+   "n_lexical_items": 5,
+   "n_semantic_primary_items": 5
+  },
+  {
+   "model": "Gemma-4-31B",
+   "task": "relations",
+   "source": "MM",
+   "n_raw_items": 8,
+   "n_lexical_items": 8,
+   "n_semantic_primary_items": 8
+  },
+  {
+   "model": "Gemma-4-31B",
+   "task": "relations",
+   "source": "TX",
+   "n_raw_items": 10,
+   "n_lexical_items": 10,
+   "n_semantic_primary_items": 10
+  },
+  {
+   "model": "Gemma-4-31B",
+   "task": "relations",
+   "source": "IMG",
+   "n_raw_items": 4,
+   "n_lexical_items": 4,
+   "n_semantic_primary_items": 4
+  },
+  {
+   "model": "Qwen3-VL-32B-Instruct",
+   "task": "concepts",
+   "source": "MM",
+   "n_raw_items": 9,
+   "n_lexical_items": 9,
+   "n_semantic_primary_items": 9
+  },
+  {
+   "model": "Qwen3-VL-32B-Instruct",
+   "task": "concepts",
+   "source": "TX",
+   "n_raw_items": 10,
+   "n_lexical_items": 10,
+   "n_semantic_primary_items": 10
+  },
+  {
+   "model": "Qwen3-VL-32B-Instruct",
+   "task": "concepts",
+   "source": "IMG",
+   "n_raw_items": 7,
+   "n_lexical_items": 7,
+   "n_semantic_primary_items": 7
+  },
+  {
+   "model": "Qwen3-VL-32B-Instruct",
+   "task": "relations",
+   "source": "MM",
+   "n_raw_items": 13,
+   "n_lexical_items": 13,
+   "n_semantic_primary_items": 13
+  },
+  {
+   "model": "Qwen3-VL-32B-Instruct",
+   "task": "relations",
+   "source": "TX",
+   "n_raw_items": 18,
+   "n_lexical_items": 18,
+   "n_semantic_primary_items": 18
+  },
+  {
+   "model": "Qwen3-VL-32B-Instruct",
+   "task": "relations",
+   "source": "IMG",
+   "n_raw_items": 8,
+   "n_lexical_items": 8,
+   "n_semantic_primary_items": 8
+  }
+ ],
+ "sanity_check": {
+  "per_slide_lexical_J_equal_published_maps": true,
+  "map_means_equal_published_table": true,
+  "pairs_checked": 24,
+  "table_cells_checked": 18
+ }
+}

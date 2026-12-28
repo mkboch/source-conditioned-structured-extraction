@@ -1,0 +1,286 @@
+model,code_path,condition,lecture,slide_id,mode,task,exact_prompt_identical,raw_output_identical,record_seed_identical,generation_error,original_len,regenerated_len
+InternVL3-14B,v2_runner,v2_full1062_P0_512,Lecture1,Slide1,TX,concepts,True,True,n/a (greedy v2 record),,20,20
+InternVL3-14B,v2_runner,v2_full1062_P0_512,Lecture1,Slide1,TX,triples,True,True,n/a (greedy v2 record),,548,548
+InternVL3-14B,v2_runner,v2_full1062_P0_512,Lecture1,Slide1,MM,concepts,True,True,n/a (greedy v2 record),,279,279
+InternVL3-14B,v2_runner,v2_full1062_P0_512,Lecture1,Slide1,MM,triples,True,True,n/a (greedy v2 record),,749,749
+InternVL3-14B,v2_runner,v2_full1062_P0_512,Lecture1,Slide1,IMG,concepts,True,True,n/a (greedy v2 record),,32,32
+InternVL3-14B,v2_runner,v2_full1062_P0_512,Lecture1,Slide1,IMG,triples,True,True,n/a (greedy v2 record),,474,474
+InternVL3-14B,v2_runner,v2_full1062_P0_512,Lecture1,Slide11,TX,concepts,True,True,n/a (greedy v2 record),,468,468
+InternVL3-14B,v2_runner,v2_full1062_P0_512,Lecture1,Slide11,TX,triples,True,True,n/a (greedy v2 record),,1033,1033
+InternVL3-14B,v2_runner,v2_full1062_P0_512,Lecture1,Slide11,MM,concepts,True,True,n/a (greedy v2 record),,641,641
+InternVL3-14B,v2_runner,v2_full1062_P0_512,Lecture1,Slide11,MM,triples,True,True,n/a (greedy v2 record),,814,814
+InternVL3-14B,v2_runner,v2_full1062_P0_512,Lecture1,Slide11,IMG,concepts,True,True,n/a (greedy v2 record),,329,329
+InternVL3-14B,v2_runner,v2_full1062_P0_512,Lecture1,Slide11,IMG,triples,True,True,n/a (greedy v2 record),,331,331
+InternVL3-14B,v2_runner,v2_full1062_P0_512,Lecture1,Slide21,TX,concepts,True,True,n/a (greedy v2 record),,20,20
+InternVL3-14B,v2_runner,v2_full1062_P0_512,Lecture1,Slide21,TX,triples,True,True,n/a (greedy v2 record),,681,681
+InternVL3-14B,v2_runner,v2_full1062_P0_512,Lecture1,Slide21,MM,concepts,True,True,n/a (greedy v2 record),,498,498
+InternVL3-14B,v2_runner,v2_full1062_P0_512,Lecture1,Slide21,MM,triples,True,True,n/a (greedy v2 record),,688,688
+InternVL3-14B,v2_runner,v2_full1062_P0_512,Lecture1,Slide21,IMG,concepts,True,True,n/a (greedy v2 record),,32,32
+InternVL3-14B,v2_runner,v2_full1062_P0_512,Lecture1,Slide21,IMG,triples,True,True,n/a (greedy v2 record),,1845,1845
+InternVL3-14B,v2_runner,v2_full1062_P0_512,Lecture1,Slide31,TX,concepts,True,True,n/a (greedy v2 record),,20,20
+InternVL3-14B,v2_runner,v2_full1062_P0_512,Lecture1,Slide31,TX,triples,True,True,n/a (greedy v2 record),,755,755
+InternVL3-14B,v2_runner,v2_full1062_P0_512,Lecture1,Slide31,MM,concepts,True,True,n/a (greedy v2 record),,413,413
+InternVL3-14B,v2_runner,v2_full1062_P0_512,Lecture1,Slide31,MM,triples,True,True,n/a (greedy v2 record),,757,757
+InternVL3-14B,v2_runner,v2_full1062_P0_512,Lecture1,Slide31,IMG,concepts,True,True,n/a (greedy v2 record),,32,32
+InternVL3-14B,v2_runner,v2_full1062_P0_512,Lecture1,Slide31,IMG,triples,True,True,n/a (greedy v2 record),,841,841
+InternVL3-14B,v2_runner,v2_full1062_P0_512,Lecture1,Slide41,TX,concepts,True,True,n/a (greedy v2 record),,1050,1050
+InternVL3-14B,v2_runner,v2_full1062_P0_512,Lecture1,Slide41,TX,triples,True,True,n/a (greedy v2 record),,2067,2067
+InternVL3-14B,v2_runner,v2_full1062_P0_512,Lecture1,Slide41,MM,concepts,True,True,n/a (greedy v2 record),,1032,1032
+InternVL3-14B,v2_runner,v2_full1062_P0_512,Lecture1,Slide41,MM,triples,True,True,n/a (greedy v2 record),,2000,2000
+InternVL3-14B,v2_runner,v2_full1062_P0_512,Lecture1,Slide41,IMG,concepts,True,True,n/a (greedy v2 record),,414,414
+InternVL3-14B,v2_runner,v2_full1062_P0_512,Lecture1,Slide41,IMG,triples,True,True,n/a (greedy v2 record),,503,503
+InternVL3-14B,v3_runner,final_P0_rel1024,Lecture1,Slide1,MM,triples,True,True,True,,749,749
+InternVL3-14B,v3_runner,final_P0_rel1024,Lecture1,Slide1,TX,triples,True,True,True,,548,548
+InternVL3-14B,v3_runner,final_P0_rel1024,Lecture1,Slide1,IMG,triples,True,True,True,,474,474
+InternVL3-14B,v3_runner,final_P0_rel1024,Lecture1,Slide11,MM,triples,True,True,True,,814,814
+InternVL3-14B,v3_runner,final_P0_rel1024,Lecture1,Slide11,TX,triples,True,True,True,,1033,1033
+InternVL3-14B,v3_runner,final_P0_rel1024,Lecture1,Slide11,IMG,triples,True,True,True,,331,331
+InternVL3-14B,v3_runner,final_P0_rel1024,Lecture1,Slide21,MM,triples,True,True,True,,688,688
+InternVL3-14B,v3_runner,final_P0_rel1024,Lecture1,Slide21,TX,triples,True,True,True,,681,681
+InternVL3-14B,v3_runner,final_P0_rel1024,Lecture1,Slide21,IMG,triples,True,True,True,,3659,3659
+InternVL3-14B,v3_runner,final_P0_rel1024,Lecture1,Slide31,MM,triples,True,True,True,,757,757
+InternVL3-14B,v3_runner,final_P0_rel1024,Lecture1,Slide31,TX,triples,True,True,True,,755,755
+InternVL3-14B,v3_runner,final_P0_rel1024,Lecture1,Slide31,IMG,triples,True,True,True,,841,841
+InternVL3-14B,v3_runner,final_P0_rel1024,Lecture1,Slide41,MM,triples,True,True,True,,2000,2000
+InternVL3-14B,v3_runner,final_P0_rel1024,Lecture1,Slide41,TX,triples,True,True,True,,2477,2477
+InternVL3-14B,v3_runner,final_P0_rel1024,Lecture1,Slide41,IMG,triples,True,True,True,,503,503
+InternVL3-14B,v3_runner,p1_mm,Lecture1,Slide1,MM,concepts,True,True,True,,106,106
+InternVL3-14B,v3_runner,p1_mm,Lecture1,Slide11,MM,concepts,True,True,True,,561,561
+InternVL3-14B,v3_runner,p1_mm,Lecture1,Slide21,MM,concepts,True,True,True,,430,430
+InternVL3-14B,v3_runner,p1_mm,Lecture1,Slide31,MM,concepts,True,True,True,,201,201
+InternVL3-14B,v3_runner,p1_mm,Lecture1,Slide41,MM,concepts,True,True,True,,1062,1062
+InternVL3-14B,v3_runner,final_P1_rel1024,Lecture1,Slide1,MM,triples,True,True,True,,627,627
+InternVL3-14B,v3_runner,final_P1_rel1024,Lecture1,Slide11,MM,triples,True,True,True,,1015,1015
+InternVL3-14B,v3_runner,final_P1_rel1024,Lecture1,Slide21,MM,triples,True,True,True,,700,700
+InternVL3-14B,v3_runner,final_P1_rel1024,Lecture1,Slide31,MM,triples,True,True,True,,632,632
+InternVL3-14B,v3_runner,final_P1_rel1024,Lecture1,Slide41,MM,triples,True,True,True,,1425,1425
+InternVL3-14B,v3_runner,p2_mm,Lecture1,Slide1,MM,concepts,True,True,True,,106,106
+InternVL3-14B,v3_runner,p2_mm,Lecture1,Slide11,MM,concepts,True,True,True,,556,556
+InternVL3-14B,v3_runner,p2_mm,Lecture1,Slide21,MM,concepts,True,True,True,,492,492
+InternVL3-14B,v3_runner,p2_mm,Lecture1,Slide31,MM,concepts,True,True,True,,505,505
+InternVL3-14B,v3_runner,p2_mm,Lecture1,Slide41,MM,concepts,True,True,True,,1036,1036
+InternVL3-14B,v3_runner,final_P2_rel1024,Lecture1,Slide1,MM,triples,True,True,True,,1251,1251
+InternVL3-14B,v3_runner,final_P2_rel1024,Lecture1,Slide11,MM,triples,True,True,True,,1051,1051
+InternVL3-14B,v3_runner,final_P2_rel1024,Lecture1,Slide21,MM,triples,True,True,True,,700,700
+InternVL3-14B,v3_runner,final_P2_rel1024,Lecture1,Slide31,MM,triples,True,True,True,,641,641
+InternVL3-14B,v3_runner,final_P2_rel1024,Lecture1,Slide41,MM,triples,True,True,True,,2236,2236
+InternVL3-14B,v3_runner,stoch_seed20260821,Lecture1,Slide1,MM,concepts,True,True,True,,380,380
+InternVL3-14B,v3_runner,stoch_seed20260821,Lecture1,Slide11,MM,concepts,True,True,True,,571,571
+InternVL3-14B,v3_runner,stoch_seed20260821,Lecture1,Slide21,MM,concepts,True,True,True,,486,486
+InternVL3-14B,v3_runner,stoch_seed20260821,Lecture1,Slide31,MM,concepts,True,True,True,,485,485
+InternVL3-14B,v3_runner,stoch_seed20260821,Lecture1,Slide41,MM,concepts,True,True,True,,1041,1041
+InternVL3-14B,v3_runner,final_stoch_s20260821_rel1024,Lecture1,Slide1,MM,triples,True,True,True,,802,802
+InternVL3-14B,v3_runner,final_stoch_s20260821_rel1024,Lecture1,Slide11,MM,triples,True,True,True,,1101,1101
+InternVL3-14B,v3_runner,final_stoch_s20260821_rel1024,Lecture1,Slide21,MM,triples,True,True,True,,642,642
+InternVL3-14B,v3_runner,final_stoch_s20260821_rel1024,Lecture1,Slide31,MM,triples,True,True,True,,513,513
+InternVL3-14B,v3_runner,final_stoch_s20260821_rel1024,Lecture1,Slide41,MM,triples,True,True,True,,1739,1739
+InternVL3-14B,v3_runner,stoch_seed20260822,Lecture1,Slide1,MM,concepts,True,True,True,,32,32
+InternVL3-14B,v3_runner,stoch_seed20260822,Lecture1,Slide11,MM,concepts,True,True,True,,577,577
+InternVL3-14B,v3_runner,stoch_seed20260822,Lecture1,Slide21,MM,concepts,True,True,True,,580,580
+InternVL3-14B,v3_runner,stoch_seed20260822,Lecture1,Slide31,MM,concepts,True,True,True,,32,32
+InternVL3-14B,v3_runner,stoch_seed20260822,Lecture1,Slide41,MM,concepts,True,True,True,,1033,1033
+InternVL3-14B,v3_runner,final_stoch_s20260822_rel1024,Lecture1,Slide1,MM,triples,True,True,True,,820,820
+InternVL3-14B,v3_runner,final_stoch_s20260822_rel1024,Lecture1,Slide11,MM,triples,True,True,True,,773,773
+InternVL3-14B,v3_runner,final_stoch_s20260822_rel1024,Lecture1,Slide21,MM,triples,True,True,True,,421,421
+InternVL3-14B,v3_runner,final_stoch_s20260822_rel1024,Lecture1,Slide31,MM,triples,True,True,True,,944,944
+InternVL3-14B,v3_runner,final_stoch_s20260822_rel1024,Lecture1,Slide41,MM,triples,True,True,True,,2168,2168
+InternVL3-14B,v3_runner,stoch_seed20260823,Lecture1,Slide1,MM,concepts,True,True,True,,363,363
+InternVL3-14B,v3_runner,stoch_seed20260823,Lecture1,Slide11,MM,concepts,True,True,True,,639,639
+InternVL3-14B,v3_runner,stoch_seed20260823,Lecture1,Slide21,MM,concepts,True,True,True,,566,566
+InternVL3-14B,v3_runner,stoch_seed20260823,Lecture1,Slide31,MM,concepts,True,True,True,,381,381
+InternVL3-14B,v3_runner,stoch_seed20260823,Lecture1,Slide41,MM,concepts,True,True,True,,1050,1050
+InternVL3-14B,v3_runner,final_stoch_s20260823_rel1024,Lecture1,Slide1,MM,triples,True,True,True,,1002,1002
+InternVL3-14B,v3_runner,final_stoch_s20260823_rel1024,Lecture1,Slide11,MM,triples,True,True,True,,1145,1145
+InternVL3-14B,v3_runner,final_stoch_s20260823_rel1024,Lecture1,Slide21,MM,triples,True,True,True,,691,691
+InternVL3-14B,v3_runner,final_stoch_s20260823_rel1024,Lecture1,Slide31,MM,triples,True,True,True,,839,839
+InternVL3-14B,v3_runner,final_stoch_s20260823_rel1024,Lecture1,Slide41,MM,triples,True,True,True,,1868,1868
+Gemma-4-31B,v2_runner,v2_full1062_P0_512,Lecture1,Slide1,TX,concepts,True,True,n/a (greedy v2 record),,94,94
+Gemma-4-31B,v2_runner,v2_full1062_P0_512,Lecture1,Slide1,TX,triples,True,True,n/a (greedy v2 record),,282,282
+Gemma-4-31B,v2_runner,v2_full1062_P0_512,Lecture1,Slide1,MM,concepts,True,True,n/a (greedy v2 record),,94,94
+Gemma-4-31B,v2_runner,v2_full1062_P0_512,Lecture1,Slide1,MM,triples,True,True,n/a (greedy v2 record),,848,848
+Gemma-4-31B,v2_runner,v2_full1062_P0_512,Lecture1,Slide1,IMG,concepts,True,True,n/a (greedy v2 record),,109,109
+Gemma-4-31B,v2_runner,v2_full1062_P0_512,Lecture1,Slide1,IMG,triples,True,True,n/a (greedy v2 record),,630,630
+Gemma-4-31B,v2_runner,v2_full1062_P0_512,Lecture1,Slide11,TX,concepts,True,True,n/a (greedy v2 record),,548,548
+Gemma-4-31B,v2_runner,v2_full1062_P0_512,Lecture1,Slide11,TX,triples,True,True,n/a (greedy v2 record),,719,719
+Gemma-4-31B,v2_runner,v2_full1062_P0_512,Lecture1,Slide11,MM,concepts,True,True,n/a (greedy v2 record),,555,555
+Gemma-4-31B,v2_runner,v2_full1062_P0_512,Lecture1,Slide11,MM,triples,True,True,n/a (greedy v2 record),,824,824
+Gemma-4-31B,v2_runner,v2_full1062_P0_512,Lecture1,Slide11,IMG,concepts,True,True,n/a (greedy v2 record),,307,307
+Gemma-4-31B,v2_runner,v2_full1062_P0_512,Lecture1,Slide11,IMG,triples,True,True,n/a (greedy v2 record),,88,88
+Gemma-4-31B,v2_runner,v2_full1062_P0_512,Lecture1,Slide21,TX,concepts,True,True,n/a (greedy v2 record),,328,328
+Gemma-4-31B,v2_runner,v2_full1062_P0_512,Lecture1,Slide21,TX,triples,True,True,n/a (greedy v2 record),,1115,1115
+Gemma-4-31B,v2_runner,v2_full1062_P0_512,Lecture1,Slide21,MM,concepts,True,True,n/a (greedy v2 record),,254,254
+Gemma-4-31B,v2_runner,v2_full1062_P0_512,Lecture1,Slide21,MM,triples,True,True,n/a (greedy v2 record),,1756,1756
+Gemma-4-31B,v2_runner,v2_full1062_P0_512,Lecture1,Slide21,IMG,concepts,True,True,n/a (greedy v2 record),,669,669
+Gemma-4-31B,v2_runner,v2_full1062_P0_512,Lecture1,Slide21,IMG,triples,True,True,n/a (greedy v2 record),,1755,1755
+Gemma-4-31B,v2_runner,v2_full1062_P0_512,Lecture1,Slide31,TX,concepts,True,True,n/a (greedy v2 record),,20,20
+Gemma-4-31B,v2_runner,v2_full1062_P0_512,Lecture1,Slide31,TX,triples,True,True,n/a (greedy v2 record),,636,636
+Gemma-4-31B,v2_runner,v2_full1062_P0_512,Lecture1,Slide31,MM,concepts,True,True,n/a (greedy v2 record),,32,32
+Gemma-4-31B,v2_runner,v2_full1062_P0_512,Lecture1,Slide31,MM,triples,True,True,n/a (greedy v2 record),,1230,1230
+Gemma-4-31B,v2_runner,v2_full1062_P0_512,Lecture1,Slide31,IMG,concepts,True,True,n/a (greedy v2 record),,502,502
+Gemma-4-31B,v2_runner,v2_full1062_P0_512,Lecture1,Slide31,IMG,triples,True,True,n/a (greedy v2 record),,1530,1530
+Gemma-4-31B,v2_runner,v2_full1062_P0_512,Lecture1,Slide41,TX,concepts,True,True,n/a (greedy v2 record),,1071,1071
+Gemma-4-31B,v2_runner,v2_full1062_P0_512,Lecture1,Slide41,TX,triples,True,True,n/a (greedy v2 record),,1129,1129
+Gemma-4-31B,v2_runner,v2_full1062_P0_512,Lecture1,Slide41,MM,concepts,True,True,n/a (greedy v2 record),,1071,1071
+Gemma-4-31B,v2_runner,v2_full1062_P0_512,Lecture1,Slide41,MM,triples,True,True,n/a (greedy v2 record),,1268,1268
+Gemma-4-31B,v2_runner,v2_full1062_P0_512,Lecture1,Slide41,IMG,concepts,True,True,n/a (greedy v2 record),,237,237
+Gemma-4-31B,v2_runner,v2_full1062_P0_512,Lecture1,Slide41,IMG,triples,True,True,n/a (greedy v2 record),,103,103
+Gemma-4-31B,v3_runner,final_P0_rel1024,Lecture1,Slide1,MM,triples,True,True,True,,848,848
+Gemma-4-31B,v3_runner,final_P0_rel1024,Lecture1,Slide1,TX,triples,True,True,True,,282,282
+Gemma-4-31B,v3_runner,final_P0_rel1024,Lecture1,Slide1,IMG,triples,True,True,True,,630,630
+Gemma-4-31B,v3_runner,final_P0_rel1024,Lecture1,Slide11,MM,triples,True,True,True,,824,824
+Gemma-4-31B,v3_runner,final_P0_rel1024,Lecture1,Slide11,TX,triples,True,True,True,,719,719
+Gemma-4-31B,v3_runner,final_P0_rel1024,Lecture1,Slide11,IMG,triples,True,True,True,,88,88
+Gemma-4-31B,v3_runner,final_P0_rel1024,Lecture1,Slide21,MM,triples,True,True,True,,3437,3437
+Gemma-4-31B,v3_runner,final_P0_rel1024,Lecture1,Slide21,TX,triples,True,True,True,,1115,1115
+Gemma-4-31B,v3_runner,final_P0_rel1024,Lecture1,Slide21,IMG,triples,True,True,True,,3430,3430
+Gemma-4-31B,v3_runner,final_P0_rel1024,Lecture1,Slide31,MM,triples,True,True,True,,1230,1230
+Gemma-4-31B,v3_runner,final_P0_rel1024,Lecture1,Slide31,TX,triples,True,True,True,,636,636
+Gemma-4-31B,v3_runner,final_P0_rel1024,Lecture1,Slide31,IMG,triples,True,True,True,,1530,1530
+Gemma-4-31B,v3_runner,final_P0_rel1024,Lecture1,Slide41,MM,triples,True,True,True,,1268,1268
+Gemma-4-31B,v3_runner,final_P0_rel1024,Lecture1,Slide41,TX,triples,True,True,True,,1129,1129
+Gemma-4-31B,v3_runner,final_P0_rel1024,Lecture1,Slide41,IMG,triples,True,True,True,,103,103
+Gemma-4-31B,v3_runner,p1_mm,Lecture1,Slide1,MM,concepts,True,True,True,,106,106
+Gemma-4-31B,v3_runner,p1_mm,Lecture1,Slide11,MM,concepts,True,True,True,,560,560
+Gemma-4-31B,v3_runner,p1_mm,Lecture1,Slide21,MM,concepts,True,True,True,,1000,1000
+Gemma-4-31B,v3_runner,p1_mm,Lecture1,Slide31,MM,concepts,True,True,True,,32,32
+Gemma-4-31B,v3_runner,p1_mm,Lecture1,Slide41,MM,concepts,True,True,True,,883,883
+Gemma-4-31B,v3_runner,final_P1_rel1024,Lecture1,Slide1,MM,triples,True,True,True,,811,811
+Gemma-4-31B,v3_runner,final_P1_rel1024,Lecture1,Slide11,MM,triples,True,True,True,,366,366
+Gemma-4-31B,v3_runner,final_P1_rel1024,Lecture1,Slide21,MM,triples,True,True,True,,3327,3327
+Gemma-4-31B,v3_runner,final_P1_rel1024,Lecture1,Slide31,MM,triples,True,True,True,,1060,1060
+Gemma-4-31B,v3_runner,final_P1_rel1024,Lecture1,Slide41,MM,triples,True,True,True,,968,968
+Gemma-4-31B,v3_runner,p2_mm,Lecture1,Slide1,MM,concepts,True,True,True,,94,94
+Gemma-4-31B,v3_runner,p2_mm,Lecture1,Slide11,MM,concepts,True,True,True,,566,566
+Gemma-4-31B,v3_runner,p2_mm,Lecture1,Slide21,MM,concepts,True,True,True,,254,254
+Gemma-4-31B,v3_runner,p2_mm,Lecture1,Slide31,MM,concepts,True,True,True,,178,178
+Gemma-4-31B,v3_runner,p2_mm,Lecture1,Slide41,MM,concepts,True,True,True,,1071,1071
+Gemma-4-31B,v3_runner,final_P2_rel1024,Lecture1,Slide1,MM,triples,True,True,True,,685,685
+Gemma-4-31B,v3_runner,final_P2_rel1024,Lecture1,Slide11,MM,triples,True,True,True,,477,477
+Gemma-4-31B,v3_runner,final_P2_rel1024,Lecture1,Slide21,MM,triples,True,True,True,,3437,3437
+Gemma-4-31B,v3_runner,final_P2_rel1024,Lecture1,Slide31,MM,triples,True,True,True,,903,903
+Gemma-4-31B,v3_runner,final_P2_rel1024,Lecture1,Slide41,MM,triples,True,True,True,,1490,1490
+Gemma-4-31B,v3_runner,stoch_seed20260821,Lecture1,Slide1,MM,concepts,True,True,True,,94,94
+Gemma-4-31B,v3_runner,stoch_seed20260821,Lecture1,Slide11,MM,concepts,True,True,True,,555,555
+Gemma-4-31B,v3_runner,stoch_seed20260821,Lecture1,Slide21,MM,concepts,True,True,True,,254,254
+Gemma-4-31B,v3_runner,stoch_seed20260821,Lecture1,Slide31,MM,concepts,True,True,True,,32,32
+Gemma-4-31B,v3_runner,stoch_seed20260821,Lecture1,Slide41,MM,concepts,True,True,True,,1071,1071
+Gemma-4-31B,v3_runner,final_stoch_s20260821_rel1024,Lecture1,Slide1,MM,triples,True,True,True,,634,634
+Gemma-4-31B,v3_runner,final_stoch_s20260821_rel1024,Lecture1,Slide11,MM,triples,True,True,True,,603,603
+Gemma-4-31B,v3_runner,final_stoch_s20260821_rel1024,Lecture1,Slide21,MM,triples,True,True,True,,3427,3427
+Gemma-4-31B,v3_runner,final_stoch_s20260821_rel1024,Lecture1,Slide31,MM,triples,True,True,True,,1187,1187
+Gemma-4-31B,v3_runner,final_stoch_s20260821_rel1024,Lecture1,Slide41,MM,triples,True,True,True,,1290,1290
+Gemma-4-31B,v3_runner,stoch_seed20260822,Lecture1,Slide1,MM,concepts,True,True,True,,94,94
+Gemma-4-31B,v3_runner,stoch_seed20260822,Lecture1,Slide11,MM,concepts,True,True,True,,555,555
+Gemma-4-31B,v3_runner,stoch_seed20260822,Lecture1,Slide21,MM,concepts,True,True,True,,266,266
+Gemma-4-31B,v3_runner,stoch_seed20260822,Lecture1,Slide31,MM,concepts,True,True,True,,32,32
+Gemma-4-31B,v3_runner,stoch_seed20260822,Lecture1,Slide41,MM,concepts,True,True,True,,1071,1071
+Gemma-4-31B,v3_runner,final_stoch_s20260822_rel1024,Lecture1,Slide1,MM,triples,True,True,True,,765,765
+Gemma-4-31B,v3_runner,final_stoch_s20260822_rel1024,Lecture1,Slide11,MM,triples,True,True,True,,983,983
+Gemma-4-31B,v3_runner,final_stoch_s20260822_rel1024,Lecture1,Slide21,MM,triples,True,True,True,,3455,3455
+Gemma-4-31B,v3_runner,final_stoch_s20260822_rel1024,Lecture1,Slide31,MM,triples,True,True,True,,1230,1230
+Gemma-4-31B,v3_runner,final_stoch_s20260822_rel1024,Lecture1,Slide41,MM,triples,True,True,True,,1277,1277
+Gemma-4-31B,v3_runner,stoch_seed20260823,Lecture1,Slide1,MM,concepts,True,True,True,,94,94
+Gemma-4-31B,v3_runner,stoch_seed20260823,Lecture1,Slide11,MM,concepts,True,True,True,,555,555
+Gemma-4-31B,v3_runner,stoch_seed20260823,Lecture1,Slide21,MM,concepts,True,True,True,,264,264
+Gemma-4-31B,v3_runner,stoch_seed20260823,Lecture1,Slide31,MM,concepts,True,True,True,,32,32
+Gemma-4-31B,v3_runner,stoch_seed20260823,Lecture1,Slide41,MM,concepts,True,True,True,,871,871
+Gemma-4-31B,v3_runner,final_stoch_s20260823_rel1024,Lecture1,Slide1,MM,triples,True,True,True,,643,643
+Gemma-4-31B,v3_runner,final_stoch_s20260823_rel1024,Lecture1,Slide11,MM,triples,True,True,True,,347,347
+Gemma-4-31B,v3_runner,final_stoch_s20260823_rel1024,Lecture1,Slide21,MM,triples,True,True,True,,3427,3427
+Gemma-4-31B,v3_runner,final_stoch_s20260823_rel1024,Lecture1,Slide31,MM,triples,True,True,True,,1230,1230
+Gemma-4-31B,v3_runner,final_stoch_s20260823_rel1024,Lecture1,Slide41,MM,triples,True,True,True,,1276,1276
+Qwen3-VL-32B-Instruct,v3_runner,final_P0_con512,Lecture1,Slide1,MM,concepts,True,True,True,,16,16
+Qwen3-VL-32B-Instruct,v3_runner,final_P0_con512,Lecture1,Slide1,TX,concepts,True,True,True,,16,16
+Qwen3-VL-32B-Instruct,v3_runner,final_P0_con512,Lecture1,Slide1,IMG,concepts,True,True,True,,16,16
+Qwen3-VL-32B-Instruct,v3_runner,final_P0_con512,Lecture1,Slide11,MM,concepts,True,True,True,,774,774
+Qwen3-VL-32B-Instruct,v3_runner,final_P0_con512,Lecture1,Slide11,TX,concepts,True,True,True,,558,558
+Qwen3-VL-32B-Instruct,v3_runner,final_P0_con512,Lecture1,Slide11,IMG,concepts,True,True,True,,926,926
+Qwen3-VL-32B-Instruct,v3_runner,final_P0_con512,Lecture1,Slide21,MM,concepts,True,True,True,,16,16
+Qwen3-VL-32B-Instruct,v3_runner,final_P0_con512,Lecture1,Slide21,TX,concepts,True,True,True,,16,16
+Qwen3-VL-32B-Instruct,v3_runner,final_P0_con512,Lecture1,Slide21,IMG,concepts,True,True,True,,16,16
+Qwen3-VL-32B-Instruct,v3_runner,final_P0_con512,Lecture1,Slide31,MM,concepts,True,True,True,,629,629
+Qwen3-VL-32B-Instruct,v3_runner,final_P0_con512,Lecture1,Slide31,TX,concepts,True,True,True,,16,16
+Qwen3-VL-32B-Instruct,v3_runner,final_P0_con512,Lecture1,Slide31,IMG,concepts,True,True,True,,16,16
+Qwen3-VL-32B-Instruct,v3_runner,final_P0_con512,Lecture1,Slide41,MM,concepts,True,True,True,,1368,1368
+Qwen3-VL-32B-Instruct,v3_runner,final_P0_con512,Lecture1,Slide41,TX,concepts,True,True,True,,1080,1080
+Qwen3-VL-32B-Instruct,v3_runner,final_P0_con512,Lecture1,Slide41,IMG,concepts,True,True,True,,1405,1405
+Qwen3-VL-32B-Instruct,v3_runner,final_P0_rel1024,Lecture1,Slide1,MM,triples,True,True,True,,806,806
+Qwen3-VL-32B-Instruct,v3_runner,final_P0_rel1024,Lecture1,Slide1,TX,triples,True,True,True,,15,15
+Qwen3-VL-32B-Instruct,v3_runner,final_P0_rel1024,Lecture1,Slide1,IMG,triples,True,True,True,,1307,1307
+Qwen3-VL-32B-Instruct,v3_runner,final_P0_rel1024,Lecture1,Slide11,MM,triples,True,True,True,,1518,1518
+Qwen3-VL-32B-Instruct,v3_runner,final_P0_rel1024,Lecture1,Slide11,TX,triples,True,True,True,,1116,1116
+Qwen3-VL-32B-Instruct,v3_runner,final_P0_rel1024,Lecture1,Slide11,IMG,triples,True,True,True,,1248,1248
+Qwen3-VL-32B-Instruct,v3_runner,final_P0_rel1024,Lecture1,Slide21,MM,triples,True,True,True,,704,704
+Qwen3-VL-32B-Instruct,v3_runner,final_P0_rel1024,Lecture1,Slide21,TX,triples,True,True,True,,688,688
+Qwen3-VL-32B-Instruct,v3_runner,final_P0_rel1024,Lecture1,Slide21,IMG,triples,True,True,True,,15,15
+Qwen3-VL-32B-Instruct,v3_runner,final_P0_rel1024,Lecture1,Slide31,MM,triples,True,True,True,,781,781
+Qwen3-VL-32B-Instruct,v3_runner,final_P0_rel1024,Lecture1,Slide31,TX,triples,True,True,True,,1064,1064
+Qwen3-VL-32B-Instruct,v3_runner,final_P0_rel1024,Lecture1,Slide31,IMG,triples,True,True,True,,15,15
+Qwen3-VL-32B-Instruct,v3_runner,final_P0_rel1024,Lecture1,Slide41,MM,triples,True,True,True,,2181,2181
+Qwen3-VL-32B-Instruct,v3_runner,final_P0_rel1024,Lecture1,Slide41,TX,triples,True,True,True,,1950,1950
+Qwen3-VL-32B-Instruct,v3_runner,final_P0_rel1024,Lecture1,Slide41,IMG,triples,True,True,True,,936,936
+Qwen3-VL-32B-Instruct,v3_runner,qwen_P1_concepts512_MM,Lecture1,Slide1,MM,concepts,True,True,True,,482,482
+Qwen3-VL-32B-Instruct,v3_runner,qwen_P1_concepts512_MM,Lecture1,Slide11,MM,concepts,True,True,True,,748,748
+Qwen3-VL-32B-Instruct,v3_runner,qwen_P1_concepts512_MM,Lecture1,Slide21,MM,concepts,True,True,True,,488,488
+Qwen3-VL-32B-Instruct,v3_runner,qwen_P1_concepts512_MM,Lecture1,Slide31,MM,concepts,True,True,True,,470,470
+Qwen3-VL-32B-Instruct,v3_runner,qwen_P1_concepts512_MM,Lecture1,Slide41,MM,concepts,True,True,True,,1412,1412
+Qwen3-VL-32B-Instruct,v3_runner,qwen_P2_concepts512_MM,Lecture1,Slide1,MM,concepts,True,True,True,,20,20
+Qwen3-VL-32B-Instruct,v3_runner,qwen_P2_concepts512_MM,Lecture1,Slide11,MM,concepts,True,True,True,,773,773
+Qwen3-VL-32B-Instruct,v3_runner,qwen_P2_concepts512_MM,Lecture1,Slide21,MM,concepts,True,True,True,,16,16
+Qwen3-VL-32B-Instruct,v3_runner,qwen_P2_concepts512_MM,Lecture1,Slide31,MM,concepts,True,True,True,,683,683
+Qwen3-VL-32B-Instruct,v3_runner,qwen_P2_concepts512_MM,Lecture1,Slide41,MM,concepts,True,True,True,,1246,1246
+Qwen3-VL-32B-Instruct,v3_runner,qwen_S20260821_concepts512_MM,Lecture1,Slide1,MM,concepts,True,True,True,,16,16
+Qwen3-VL-32B-Instruct,v3_runner,qwen_S20260821_concepts512_MM,Lecture1,Slide11,MM,concepts,True,True,True,,717,717
+Qwen3-VL-32B-Instruct,v3_runner,qwen_S20260821_concepts512_MM,Lecture1,Slide21,MM,concepts,True,True,True,,16,16
+Qwen3-VL-32B-Instruct,v3_runner,qwen_S20260821_concepts512_MM,Lecture1,Slide31,MM,concepts,True,True,True,,721,721
+Qwen3-VL-32B-Instruct,v3_runner,qwen_S20260821_concepts512_MM,Lecture1,Slide41,MM,concepts,True,True,True,,1331,1331
+Qwen3-VL-32B-Instruct,v3_runner,qwen_S20260822_concepts512_MM,Lecture1,Slide1,MM,concepts,True,True,True,,16,16
+Qwen3-VL-32B-Instruct,v3_runner,qwen_S20260822_concepts512_MM,Lecture1,Slide11,MM,concepts,True,True,True,,783,783
+Qwen3-VL-32B-Instruct,v3_runner,qwen_S20260822_concepts512_MM,Lecture1,Slide21,MM,concepts,True,True,True,,16,16
+Qwen3-VL-32B-Instruct,v3_runner,qwen_S20260822_concepts512_MM,Lecture1,Slide31,MM,concepts,True,True,True,,640,640
+Qwen3-VL-32B-Instruct,v3_runner,qwen_S20260822_concepts512_MM,Lecture1,Slide41,MM,concepts,True,True,True,,1451,1451
+Qwen3-VL-32B-Instruct,v3_runner,qwen_S20260823_concepts512_MM,Lecture1,Slide1,MM,concepts,True,True,True,,491,491
+Qwen3-VL-32B-Instruct,v3_runner,qwen_S20260823_concepts512_MM,Lecture1,Slide11,MM,concepts,True,True,True,,737,737
+Qwen3-VL-32B-Instruct,v3_runner,qwen_S20260823_concepts512_MM,Lecture1,Slide21,MM,concepts,True,True,True,,16,16
+Qwen3-VL-32B-Instruct,v3_runner,qwen_S20260823_concepts512_MM,Lecture1,Slide31,MM,concepts,True,True,True,,629,629
+Qwen3-VL-32B-Instruct,v3_runner,qwen_S20260823_concepts512_MM,Lecture1,Slide41,MM,concepts,True,True,True,,1220,1220
+Qwen3-VL-32B-Instruct,v3_runner,qwen_P0_repeat_concepts512_MM,Lecture1,Slide1,MM,concepts,True,True,True,,16,16
+Qwen3-VL-32B-Instruct,v3_runner,qwen_P0_repeat_concepts512_MM,Lecture1,Slide11,MM,concepts,True,True,True,,774,774
+Qwen3-VL-32B-Instruct,v3_runner,qwen_P0_repeat_concepts512_MM,Lecture1,Slide21,MM,concepts,True,True,True,,16,16
+Qwen3-VL-32B-Instruct,v3_runner,qwen_P0_repeat_concepts512_MM,Lecture1,Slide31,MM,concepts,True,True,True,,629,629
+Qwen3-VL-32B-Instruct,v3_runner,qwen_P0_repeat_concepts512_MM,Lecture1,Slide41,MM,concepts,True,True,True,,1368,1368
+Qwen3-VL-32B-Instruct,v3_runner,qwen_P1_relations1024_MM,Lecture1,Slide1,MM,triples,True,True,True,,1036,1036
+Qwen3-VL-32B-Instruct,v3_runner,qwen_P1_relations1024_MM,Lecture1,Slide11,MM,triples,True,True,True,,1031,1031
+Qwen3-VL-32B-Instruct,v3_runner,qwen_P1_relations1024_MM,Lecture1,Slide21,MM,triples,True,True,True,,611,611
+Qwen3-VL-32B-Instruct,v3_runner,qwen_P1_relations1024_MM,Lecture1,Slide31,MM,triples,True,True,True,,1058,1058
+Qwen3-VL-32B-Instruct,v3_runner,qwen_P1_relations1024_MM,Lecture1,Slide41,MM,triples,True,True,True,,1889,1889
+Qwen3-VL-32B-Instruct,v3_runner,qwen_P2_relations1024_MM,Lecture1,Slide1,MM,triples,True,True,True,,1159,1159
+Qwen3-VL-32B-Instruct,v3_runner,qwen_P2_relations1024_MM,Lecture1,Slide11,MM,triples,True,True,True,,1180,1180
+Qwen3-VL-32B-Instruct,v3_runner,qwen_P2_relations1024_MM,Lecture1,Slide21,MM,triples,True,True,True,,980,980
+Qwen3-VL-32B-Instruct,v3_runner,qwen_P2_relations1024_MM,Lecture1,Slide31,MM,triples,True,True,True,,854,854
+Qwen3-VL-32B-Instruct,v3_runner,qwen_P2_relations1024_MM,Lecture1,Slide41,MM,triples,True,True,True,,2089,2089
+Qwen3-VL-32B-Instruct,v3_runner,qwen_S20260821_relations1024_MM,Lecture1,Slide1,MM,triples,True,True,True,,1072,1072
+Qwen3-VL-32B-Instruct,v3_runner,qwen_S20260821_relations1024_MM,Lecture1,Slide11,MM,triples,True,True,True,,1419,1419
+Qwen3-VL-32B-Instruct,v3_runner,qwen_S20260821_relations1024_MM,Lecture1,Slide21,MM,triples,True,True,True,,615,615
+Qwen3-VL-32B-Instruct,v3_runner,qwen_S20260821_relations1024_MM,Lecture1,Slide31,MM,triples,True,True,True,,783,783
+Qwen3-VL-32B-Instruct,v3_runner,qwen_S20260821_relations1024_MM,Lecture1,Slide41,MM,triples,True,True,True,,2140,2140
+Qwen3-VL-32B-Instruct,v3_runner,qwen_S20260822_relations1024_MM,Lecture1,Slide1,MM,triples,True,True,True,,994,994
+Qwen3-VL-32B-Instruct,v3_runner,qwen_S20260822_relations1024_MM,Lecture1,Slide11,MM,triples,True,True,True,,1634,1634
+Qwen3-VL-32B-Instruct,v3_runner,qwen_S20260822_relations1024_MM,Lecture1,Slide21,MM,triples,True,True,True,,704,704
+Qwen3-VL-32B-Instruct,v3_runner,qwen_S20260822_relations1024_MM,Lecture1,Slide31,MM,triples,True,True,True,,765,765
+Qwen3-VL-32B-Instruct,v3_runner,qwen_S20260822_relations1024_MM,Lecture1,Slide41,MM,triples,True,True,True,,2171,2171
+Qwen3-VL-32B-Instruct,v3_runner,qwen_S20260823_relations1024_MM,Lecture1,Slide1,MM,triples,True,True,True,,825,825
+Qwen3-VL-32B-Instruct,v3_runner,qwen_S20260823_relations1024_MM,Lecture1,Slide11,MM,triples,True,True,True,,1446,1446
+Qwen3-VL-32B-Instruct,v3_runner,qwen_S20260823_relations1024_MM,Lecture1,Slide21,MM,triples,True,True,True,,656,656
+Qwen3-VL-32B-Instruct,v3_runner,qwen_S20260823_relations1024_MM,Lecture1,Slide31,MM,triples,True,True,True,,781,781
+Qwen3-VL-32B-Instruct,v3_runner,qwen_S20260823_relations1024_MM,Lecture1,Slide41,MM,triples,True,True,True,,2158,2158
+Qwen3-VL-32B-Instruct,v3_runner,qwen_P0_repeat_relations1024_MM,Lecture1,Slide1,MM,triples,True,True,True,,806,806
+Qwen3-VL-32B-Instruct,v3_runner,qwen_P0_repeat_relations1024_MM,Lecture1,Slide11,MM,triples,True,True,True,,1518,1518
+Qwen3-VL-32B-Instruct,v3_runner,qwen_P0_repeat_relations1024_MM,Lecture1,Slide21,MM,triples,True,True,True,,704,704
+Qwen3-VL-32B-Instruct,v3_runner,qwen_P0_repeat_relations1024_MM,Lecture1,Slide31,MM,triples,True,True,True,,781,781
+Qwen3-VL-32B-Instruct,v3_runner,qwen_P0_repeat_relations1024_MM,Lecture1,Slide41,MM,triples,True,True,True,,2181,2181
+Qwen3-VL-32B-Instruct,stage3_wrapper,A_qwen_rel512_MM,Lecture1,Slide1,MM,triples,True,True,True,,806,806
+Qwen3-VL-32B-Instruct,stage3_wrapper,A_qwen_rel512_MM,Lecture1,Slide11,MM,triples,True,True,True,,1518,1518
+Qwen3-VL-32B-Instruct,stage3_wrapper,A_qwen_rel512_MM,Lecture1,Slide21,MM,triples,True,True,True,,704,704
+Qwen3-VL-32B-Instruct,stage3_wrapper,A_qwen_rel512_MM,Lecture1,Slide31,MM,triples,True,True,True,,781,781
+Qwen3-VL-32B-Instruct,stage3_wrapper,A_qwen_rel512_MM,Lecture1,Slide41,MM,triples,True,True,True,,2004,2004

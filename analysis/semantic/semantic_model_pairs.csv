@@ -1,0 +1,9 @@
+task,model_pair,J_sem,N,J_sem_chance,J_lex_N0_published,J_exact_same_item_set,J_lex_N0_chance
+concepts,I-G,0.636,1098,0.0264,0.3009,0.4465,0.0028
+concepts,I-Q,0.6011,1075,0.0242,0.2613,0.3876,0.0016
+concepts,G-Q,0.5673,1071,0.0241,0.2686,0.3636,0.0017
+concepts,all-pairs mean,0.6015,1098/1075/1071,0.0249,0.2769,0.3993,0.002
+relations,I-G,0.6686,1109,0.0131,0.0933,0.0903,0.0
+relations,I-Q,0.65,1100,0.0144,0.0763,0.0728,0.0
+relations,G-Q,0.5854,1097,0.0113,0.0674,0.0647,0.0
+relations,all-pairs mean,0.6347,1109/1100/1097,0.013,0.079,0.0759,0.0

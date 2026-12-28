@@ -1,0 +1,101 @@
+{
+ "MM-TX | all_pairs_mean": {
+  "marginal_SMU": "0:5:1",
+  "simultaneous_SMU": "0:5:1",
+  "common_slide_SMU": "0:5:1",
+  "LOLO": [
+   "23/23",
+   "23/23",
+   "23/23",
+   "23/23",
+   "21/23",
+   "23/23"
+  ]
+ },
+ "MM-TX | extremal_sensitivity": {
+  "marginal_SMU": "0:6:0",
+  "simultaneous_SMU": "0:5:1"
+ },
+ "MM-TX | mean_focal_pairs": {
+  "marginal_SMU": "0:6:0"
+ },
+ "MM-TX | pair_IG": {
+  "marginal_SMU": "0:5:1"
+ },
+ "MM-TX | pair_IQ": {
+  "marginal_SMU": "0:6:0"
+ },
+ "MM-TX | pair_GQ": {
+  "marginal_SMU": "0:6:0"
+ },
+ "MM-IMG | all_pairs_mean": {
+  "marginal_SMU": "4:0:2",
+  "simultaneous_SMU": "3:0:3",
+  "common_slide_SMU": "5:0:1",
+  "LOLO": [
+   "23/23",
+   "17/23",
+   "23/23",
+   "23/23",
+   "23/23",
+   "23/23"
+  ]
+ },
+ "MM-IMG | extremal_sensitivity": {
+  "marginal_SMU": "3:0:3",
+  "simultaneous_SMU": "2:0:4"
+ },
+ "MM-IMG | mean_focal_pairs": {
+  "marginal_SMU": "4:0:2"
+ },
+ "MM-IMG | pair_IG": {
+  "marginal_SMU": "4:0:2"
+ },
+ "MM-IMG | pair_IQ": {
+  "marginal_SMU": "4:0:2"
+ },
+ "MM-IMG | pair_GQ": {
+  "marginal_SMU": "4:0:2"
+ },
+ "TX-IMG | all_pairs_mean": {
+  "marginal_SMU": "6:0:0",
+  "simultaneous_SMU": "6:0:0",
+  "common_slide_SMU": "6:0:0",
+  "LOLO": [
+   "23/23",
+   "23/23",
+   "23/23",
+   "23/23",
+   "23/23",
+   "23/23"
+  ]
+ },
+ "TX-IMG | extremal_sensitivity": {
+  "marginal_SMU": "6:0:0",
+  "simultaneous_SMU": "6:0:0"
+ },
+ "TX-IMG | mean_focal_pairs": {
+  "marginal_SMU": "6:0:0"
+ },
+ "TX-IMG | pair_IG": {
+  "marginal_SMU": "6:0:0"
+ },
+ "TX-IMG | pair_IQ": {
+  "marginal_SMU": "6:0:0"
+ },
+ "TX-IMG | pair_GQ": {
+  "marginal_SMU": "6:0:0"
+ },
+ "model_pair_J_full_cohort": {
+  "concepts": {
+   "IG": 0.4592,
+   "IQ": 0.4317,
+   "GQ": 0.4426
+  },
+  "triples": {
+   "IG": 0.2687,
+   "IQ": 0.295,
+   "GQ": 0.2615
+  }
+ }
+}

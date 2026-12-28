@@ -1,0 +1,26 @@
+{
+ "cohort": "1117",
+ "script": "15_comparator_eligibility_check.py",
+ "calls": [
+  {
+   "caller": "15_comparator_eligibility_check.py:41:ci",
+   "frame": "23-lecture frame (complete 1,117-slide cohort)",
+   "n_calls": 36
+  },
+  {
+   "caller": "15_comparator_eligibility_check.py:65:<module>",
+   "frame": "23-lecture frame (complete 1,117-slide cohort)",
+   "n_calls": 54
+  },
+  {
+   "caller": "15_comparator_eligibility_check.py:74:<module>",
+   "frame": "23-lecture frame (complete 1,117-slide cohort)",
+   "n_calls": 54
+  },
+  {
+   "caller": "15_comparator_eligibility_check.py:78:<module>",
+   "frame": "23-lecture frame (complete 1,117-slide cohort)",
+   "n_calls": 18
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "cohort": "1117",
+ "script": "04_verify_experiments.py",
+ "calls": [
+  {
+   "caller": "04_verify_experiments.py:29:ci_of",
+   "frame": "22-lecture frame (original; items from the 1,062-slide cohort only)",
+   "n_calls": 12
+  },
+  {
+   "caller": "04_verify_experiments.py:29:ci_of",
+   "frame": "23-lecture frame (complete 1,117-slide cohort)",
+   "n_calls": 18
+  }
+ ]
+}

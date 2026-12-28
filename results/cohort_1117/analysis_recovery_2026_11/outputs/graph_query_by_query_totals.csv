@@ -1,0 +1,91 @@
+query,query_type,comparisons_changed,comparisons_scored
+aliasing,CR,26,30
+aliasing,RN,30,30
+aliasing,RR,30,30
+attenuation,CR,30,30
+attenuation,RN,30,30
+attenuation,RR,30,30
+backprojection,CR,25,30
+backprojection,RN,30,30
+backprojection,RR,26,30
+computed tomography,CR,30,30
+computed tomography,RN,30,30
+computed tomography,RR,30,30
+contrast,CR,30,30
+contrast,RN,30,30
+contrast,RR,30,30
+convolution,CR,27,30
+convolution,RN,30,30
+convolution,RR,30,30
+ct,CR,30,30
+ct,RN,30,30
+ct,RR,30,30
+deep learning,CR,20,30
+deep learning,RN,30,30
+deep learning,RR,28,30
+detector,CR,30,30
+detector,RN,30,30
+detector,RR,30,30
+doppler,CR,18,30
+doppler,RN,30,30
+doppler,RR,27,30
+filter,CR,30,30
+filter,RN,30,30
+filter,RR,30,30
+fourier transform,CR,30,30
+fourier transform,RN,30,30
+fourier transform,RR,30,30
+gradient,CR,30,30
+gradient,RN,30,30
+gradient,RR,30,30
+image reconstruction,CR,30,30
+image reconstruction,RN,30,30
+image reconstruction,RR,30,30
+k space,CR,19,30
+k space,RN,30,30
+k space,RR,27,30
+magnetic resonance,CR,28,30
+magnetic resonance,RN,30,30
+magnetic resonance,RR,30,30
+mri,CR,30,30
+mri,RN,30,30
+mri,RR,30,30
+neural network,CR,24,30
+neural network,RN,30,30
+neural network,RR,27,30
+noise,CR,30,30
+noise,RN,30,30
+noise,RR,30,30
+pet,CR,30,30
+pet,RN,30,30
+pet,RR,30,30
+point spread function,CR,11,30
+point spread function,RN,30,30
+point spread function,RR,20,30
+projection,CR,30,30
+projection,RN,30,30
+projection,RR,30,30
+radon transform,CR,26,30
+radon transform,RN,30,30
+radon transform,RR,26,30
+sampling,CR,30,30
+sampling,RN,30,30
+sampling,RR,30,30
+signal to noise ratio,CR,28,30
+signal to noise ratio,RN,30,30
+signal to noise ratio,RR,29,30
+spatial resolution,CR,30,30
+spatial resolution,RN,30,30
+spatial resolution,RR,30,30
+spect,CR,30,30
+spect,RN,30,30
+spect,RR,30,30
+tomography,CR,30,30
+tomography,RN,30,30
+tomography,RR,30,30
+ultrasound,CR,30,30
+ultrasound,RN,30,30
+ultrasound,RR,30,30
+x ray,CR,30,30
+x ray,RN,30,30
+x ray,RR,30,30

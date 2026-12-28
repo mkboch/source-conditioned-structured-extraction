@@ -1,0 +1,12 @@
+{
+ "script": "13_primary_comparator.py",
+ "matcher": "exact",
+ "items": "E1",
+ "encoder": null,
+ "percentile": null,
+ "tau": null,
+ "raw_dot": false,
+ "seconds": 24.0,
+ "set_index_calls": 18,
+ "jacc_calls": null
+}
